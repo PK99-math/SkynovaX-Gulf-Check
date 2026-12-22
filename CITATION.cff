@@ -1,0 +1,26 @@
+cff-version: 1.2.0
+message: "If you use this work, please cite it as below."
+type: software
+title: "SkynovaX: an honest check of an adaptive facade's claims in Gulf conditions"
+version: "v1.0"
+date-released: "2026-12-22"
+authors:
+  - family-names: "Khopkar"
+    given-names: "Pratham Sumeet"
+repository-code: "https://github.com/PK99-math/SkynovaX-Gulf-Check"
+license: CC-BY-4.0
+abstract: >-
+  EnergyPlus 26.2.0 check of the energy, water and CO2 claims made for the SkynovaX
+  adaptive building facade, using real weather for six Gulf cities (Bahrain, Doha, Dubai,
+  Kuwait, Muscat, Riyadh), future climates and real window products. Includes the report,
+  a one-page summary, a table of 107 rated claims, all inputs with their sources, scripts
+  and results. All energy numbers are modelled, not measured. Report, figures and results
+  are licensed CC BY 4.0; the code is licensed MIT (see LICENSE).
+keywords:
+  - building energy simulation
+  - EnergyPlus
+  - adaptive facade
+  - window film
+  - Gulf climate
+  - Bahrain
+  - heat safety
