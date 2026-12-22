@@ -1,0 +1,19 @@
+inputs,facing,variant,h_median,dew_on_wire_h,wire_minus_air_night_mean_C,wire_minus_air_night_min_C,wire_minus_air_day_max_C
+bad,N,as in script,433.5,0,-0.115,-0.251,0.3
+bad,N,calm: free convection only when wind*factor<0.5,433.5,0,-0.171,-0.675,0.8
+bad,N,wire sees full sky of plane (1+cos)/2,433.5,0,-0.197,-0.428,0.19
+bad,S,as in script,433.5,0,-0.115,-0.251,0.6
+bad,S,calm: free convection only when wind*factor<0.5,433.5,0,-0.171,-0.675,1.54
+bad,S,wire sees full sky of plane (1+cos)/2,433.5,0,-0.197,-0.428,0.45
+likely,N,as in script,511.0,0,-0.067,-0.213,0.28
+likely,N,calm: free convection only when wind*factor<0.5,511.0,0,-0.074,-0.551,0.46
+likely,N,wire sees full sky of plane (1+cos)/2,511.0,0,-0.119,-0.376,0.21
+likely,S,as in script,511.0,0,-0.068,-0.213,0.56
+likely,S,calm: free convection only when wind*factor<0.5,511.0,0,-0.074,-0.551,1.77
+likely,S,wire sees full sky of plane (1+cos)/2,511.0,0,-0.12,-0.376,0.45
+good,N,as in script,481.7,0,-0.036,-0.149,0.31
+good,N,calm: free convection only when wind*factor<0.5,481.7,0,-0.038,-0.414,0.31
+good,N,wire sees full sky of plane (1+cos)/2,481.7,0,-0.067,-0.271,0.27
+good,S,as in script,481.7,0,-0.037,-0.149,0.55
+good,S,calm: free convection only when wind*factor<0.5,481.7,0,-0.038,-0.414,0.59
+good,S,wire sees full sky of plane (1+cos)/2,481.7,0,-0.067,-0.271,0.49

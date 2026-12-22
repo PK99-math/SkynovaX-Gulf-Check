@@ -1,0 +1,11 @@
+check,value,passed
+original: best-fit centre of sunlight (h from file hour),-1.0,
+original: impossible hours at the standard timing,240,
+original: morning / afternoon clearness at the standard timing,0.543 / 0.748,
+corrected: best-fit centre of sunlight (h from file hour),-0.5,True
+corrected: impossible hours at the standard timing,114,
+corrected: morning / afternoon clearness at the standard timing,0.643 / 0.64,
+"largest daily-total change of any changed field (days with sun), %",0.356,True
+"annual total global horizontal, original -> corrected (kWh/m2)",2145.6 -> 2145.7,
+no negative values,0,True
+all other fields and header lines unchanged (except COMMENTS 2),True,True

@@ -1,0 +1,11 @@
+name,value,unit,type,source,note
+target_low,250,kWh/m2/yr,DECISION (Pratham 12 Dec 21:27),"lower cluster of measured offices: 232.4 Saudi; 234, 251 Kuwait; 257.1 UAE (gap3_benchmarks.csv)",
+target_high,400,kWh/m2/yr,DECISION (Pratham 12 Dec 21:27),"median of the 9 measured Kuwait offices = 403 (computed from gap3_benchmarks.csv)",
+tolerance,0.05,fraction of target,ASSUMPTION,"level match accepted within +/- 5 %",
+plug_lo,10.76,W/m2,PUBLISHED,"DOE 2004 reference large office, Day 2/4A existing tower",start of the search
+plug_cap,32.28,W/m2,DECISION (Pratham 12 Dec 21:27) + ASSUMPTION,"3 x 10.76: highest plausible office equipment density (ASSUMPTION)",
+max_tries,5,EnergyPlus runs per tower x route x target,DECISION (plan),"lo, cap, then halving",
+route_L,plug loads only,-,PLAN,"stands in for all extra equipment (IT, data rooms, kitchens)",
+route_H,AC and fans 24 h x 7 d at occupied setpoints + plug loads if needed,-,ASSUMPTION scenario,"round-the-clock HVAC reported in hot-climate audits (e.g. ESL-IC-10-10-82); prototype runs 06-22 weekdays, 06-18 Saturday",
+calibration_case,"Bahrain, today (TMYx), double tinted glass, electric reheat",-,PLAN,same base as Day 4A,
+robust_rule,"|matched % saving - Day 4A % saving| <= 0.5 points in >= 90 % of 96 comparisons (PR70X and PR40X)",-,DECISION (Pratham 12 Dec 21:27),,

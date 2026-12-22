@@ -1,0 +1,13 @@
+tower,case,air_boxes,source,base_EUI_kWh_m2,max_unmet_cooling_h,PR70X_pct_median,PR70X_pct_min,PR70X_pct_max,PR40X_pct_median,PR40X_pct_min,PR40X_pct_max,SN4023_pct_median,SN4023_pct_min,SN4023_pct_max
+skynovax,"AC 24/7, ~250",electric reheat,g3,233.1,96.33,0.36,0.28,0.5,0.34,0.23,0.54,0.59,0.29,1.01
+skynovax,"AC 24/7, ~250",cooling-only,nr,220.5,96.33,1.17,1.12,1.29,1.45,1.38,1.59,1.86,1.69,2.03
+skynovax,"AC 24/7, high",electric reheat,g3,331.9,73.83,0.41,0.37,0.51,0.47,0.4,0.59,0.69,0.48,0.95
+skynovax,"AC 24/7, high",cooling-only,nr,319.1,73.83,0.91,0.87,0.94,1.14,1.09,1.18,1.38,1.3,1.48
+skynovax,Day 4A model,electric reheat,d4a,180.1,247.5,2.34,1.94,2.69,2.97,2.37,3.45,4.15,3.9,4.83
+skynovax,Day 4A model,cooling-only,d4ae,173.5,245.33,2.34,2.1,2.53,3.02,2.67,3.25,3.95,3.6,4.37
+slender_glass,"AC 24/7, ~250",electric reheat,g3,304.8,52.83,0.38,-0.43,0.87,-0.12,-1.3,0.44,-0.33,-1.4,1.49
+slender_glass,"AC 24/7, ~250",cooling-only,nr,253.1,52.17,4.4,4.08,5.01,5.34,4.85,6.21,6.72,5.73,7.54
+slender_glass,"AC 24/7, high",electric reheat,g3,401.0,41.67,0.96,0.43,1.36,0.81,0.05,1.3,1.04,0.33,2.29
+slender_glass,"AC 24/7, high",cooling-only,nr,351.6,41.67,3.5,3.38,3.74,4.28,4.08,4.63,5.34,4.48,5.67
+slender_glass,Day 4A model,electric reheat,d4a,242.7,186.83,3.17,2.21,3.81,3.61,2.24,4.42,5.78,5.19,6.53
+slender_glass,Day 4A model,cooling-only,d4ae,228.2,188.17,5.74,5.59,6.18,7.28,6.87,7.61,9.6,8.49,10.36

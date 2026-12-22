@@ -1,0 +1,7 @@
+city,Ann Htg 99.6% Condns DB,Ann Clg .4% Condns DB=>MWB,Ann Clg .4% Condns WB=>MDB,January .4% Condns DB=>MCWB,February .4% Condns DB=>MCWB,March .4% Condns DB=>MCWB,April .4% Condns DB=>MCWB,May .4% Condns DB=>MCWB,June .4% Condns DB=>MCWB,August .4% Condns DB=>MCWB,September .4% Condns DB=>MCWB,October .4% Condns DB=>MCWB,November .4% Condns DB=>MCWB,December .4% Condns DB=>MCWB,clg_04pct_DB_C,clg_04pct_MCWB_C,clg_04pct_WB_C,clg_04pct_WB_MDB_C,htg_99_6pct_DB_C,ddy_vs_epw_location_km,design_DB_above_chiller_curve_limit,all_design_days_found
+Bahrain,yes,yes,yes,yes,yes,yes,yes,yes,yes,yes,yes,yes,yes,yes,41.70,23.60,31.30,35.50,12.60,0.39,no,True
+Doha,yes,yes,yes,yes,yes,yes,yes,yes,yes,yes,yes,yes,yes,yes,44.70,22.50,31.30,35.40,12.60,0.51,no,True
+Dubai,yes,yes,yes,yes,yes,yes,yes,yes,yes,yes,yes,yes,yes,yes,43.50,23.60,30.50,35.90,14.10,0.69,no,True
+Kuwait,yes,yes,yes,yes,yes,yes,yes,yes,yes,yes,yes,yes,yes,yes,48.30,21.60,29.00,35.50,4.30,0.35,YES,True
+Muscat,yes,yes,yes,yes,yes,yes,yes,yes,yes,yes,yes,yes,yes,yes,42.50,22.40,30.90,34.10,15.50,0.21,no,True
+Riyadh,yes,yes,yes,yes,yes,yes,yes,yes,yes,yes,yes,yes,yes,yes,45.00,19.20,21.80,39.40,4.70,0.24,no,True

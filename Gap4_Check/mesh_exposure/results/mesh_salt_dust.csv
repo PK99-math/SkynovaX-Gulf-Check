@@ -1,0 +1,13 @@
+deposition_case,chloride_mg_m2_day,period,days,salt_dose_ug_cm2,vs_600_bound_case,dust_g_m2_case,dust_over_period_g_m2
+bad,60.0,"longest dry spell, median of MC",205.0,1230.0,2.05,bad,330.4
+bad,60.0,"longest dry spell, 90th percentile of MC",245.0,1470.0,2.45,bad,394.9
+bad,60.0,average gap between washing rains,32.9,197.2,0.33,bad,53.0
+bad,60.0,longest dry spell in the weather file (bad: file under-represents rain),245.0,1470.0,2.45,bad,394.9
+likely,18.0,"longest dry spell, median of MC",205.0,369.0,0.61,likely,107.9
+likely,18.0,"longest dry spell, 90th percentile of MC",245.0,441.0,0.73,likely,128.9
+likely,18.0,average gap between washing rains,32.9,59.2,0.1,likely,17.3
+likely,18.0,longest dry spell in the weather file (bad: file under-represents rain),245.0,441.0,0.73,likely,128.9
+good,5.0,"longest dry spell, median of MC",205.0,102.5,0.17,good,40.5
+good,5.0,"longest dry spell, 90th percentile of MC",245.0,122.5,0.2,good,48.4
+good,5.0,average gap between washing rains,32.9,16.4,0.03,good,6.5
+good,5.0,longest dry spell in the weather file (bad: file under-represents rain),245.0,122.5,0.2,good,48.4

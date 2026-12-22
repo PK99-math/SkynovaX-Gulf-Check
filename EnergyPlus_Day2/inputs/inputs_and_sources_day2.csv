@@ -1,0 +1,48 @@
+group,input,value used,unit,status,source,note
+All,Everything not listed here,same as Day 1,-,see Day 1,EnergyPlus_Day1/inputs/inputs_and_sources.csv,
+Tower method,Floor groups,"ground floor + 1 typical middle floor x (N-2) zone multiplier + top floor",-,STANDARD,Same multiplier method as DOE/PNNL prototype tower models,Each group has its own VAV system; one chiller plant
+Tower method,Ground floor use,office (same loads as other floors),-,ASSUMPTION,-,A real lobby has higher ceilings and more glass
+Tower method,Ground under slab,EPW 2 m-depth monthly ground temperatures (22.2-33.8 C),C,ASSUMPTION,Bahrain TMYx EPW header,Ground floor is 2% of floor area
+Roof,Roof U-value (new),0.24,W/m2K,STANDARD,Bahrain EWA revised insulation values (roof <= 0.3),
+Roof,Roof solar absorptance (new),0.45,-,STANDARD,ASHRAE 90.1-2019 high-albedo roof requirement in climate zones 0-3 (solar reflectance >= 0.55),
+Lifts,Elevator design power,5.28 W per m2 of floor x elevator schedule,W/m2,STANDARD,DOE/PNNL 90.1-2019 Large Office prototype (scaled by floor area),Range 3-8 W/m2 to test on Day 3
+Existing tower,Wall U-value,0.74,W/m2K,STANDARD,Bahrain Thermal Insulation Order 8/1999 (walls <= 0.75),
+Existing tower,Roof U-value,0.54 (absorptance 0.70),W/m2K,STANDARD,Bahrain Thermal Insulation Order 8/1999 (roof <= 0.6),
+Existing tower,Glass,"U 2.84, SHGC 0.40, VT 0.30",-,ASSUMPTION,Tinted/reflective double glazing common in older Gulf towers,
+Existing tower,Lighting / plug loads,10.76 / 10.76,W/m2,STANDARD,DOE 2004 commercial reference large office,
+Existing tower,Air leakage,x2 prototype value,-,ASSUMPTION,-,
+Existing tower,Cooling setpoint,22.5,C,ASSUMPTION,Over-cooling reported in Qatar office field studies,
+Existing tower,Daylight dimming,none,-,ASSUMPTION,-,
+Existing tower,Chiller COP,2.80,W/W,STANDARD,ASHRAE 90.1-2004 air-cooled chiller minimum (EER 9.562),
+Slender tower,Floor plate,40 m x 40 m (1600 m2),m,ASSUMPTION,Typical slender Gulf office tower,Comparison case only
+Slender tower,Window-to-wall ratio,60,%,ASSUMPTION,Glass curtain-wall towers common in the Gulf,
+Coating preview,Coated wall,"solar absorptance 0.30, thermal emittance 0.95",-,PROJECT,SkynovaX doc 01 (emittance 0.95) + doc 00 B1 (SRI 80-90 -> absorptance 0.28-0.35),Opaque walls only; windows and roof tested on Day 2
+All towers (Day 2),Timestep,20 per hour,-,CHECKED,Needed by the PCM solver; 6 vs 20 compared in Part A,
+All towers (Day 2),Furniture thermal mass,"InternalMass 'Std Wood 6inch' (150 mm, 540 kg/m3): 2.0 m2 per m2 floor (office), 1.64 (apartments)",-,STANDARD,DOE/PNNL 90.1-2019 Large Office and High-rise Apartment prototypes,Matters for the power-cut test
+Residential tower,Size,"36 m x 36 m, 40 floors x 3.2 m, 35% glass, apartments 9 m deep around a central core",m,ASSUMPTION,Typical Gulf residential tower,
+Residential tower,Loads,"2.5 people per 107.7 m2; lighting 9.36 W/m2; plugs 6.67 W/m2; corridor lighting 5.30 W/m2; outdoor air 0.294 L/s per m2",-,STANDARD,DOE/PNNL ASHRAE 90.1-2019 High-rise Apartment prototype (apartment M S1 and corridor),
+Residential tower,Schedules,"OCC_APT_SCH, LTG_APT_SCH, EQP_APT_SCH, INF_APT_SCH, LTG_COR_SCH (every day)",-,STANDARD,DOE/PNNL High-rise Apartment prototype,
+Residential tower,Setpoints,"24.4 C cooling, 21.7 C heating, 24/7",C,STANDARD,DOE/PNNL High-rise Apartment prototype,
+Residential tower,Lifts,2.6 W per m2 floor x elevator schedule,W/m2,STANDARD,Prototype: one 20.37 kW elevator per 7836 m2,
+Residential tower,HVAC,"Chilled-water fan-coil unit in every zone (outdoor air through the FCU), same air-cooled chiller plant",-,ASSUMPTION,Common in Gulf residential towers,
+Residential tower,FCU fan power,0.635 W per L/s (318 Pa at 0.5 efficiency),-,STANDARD,ASHRAE 90.1-2019 Appendix G zone-unit fan power (0.3 W/cfm),
+Residential tower,Existing era,"older envelope, glass, leakage and chiller as office 'existing'; loads and setpoints unchanged",-,ASSUMPTION,-,
+Known limit,Residential summer peak,146 h/yr too warm (under the 300 h limit); middle/top floors reach up to 26.5 C on summer afternoons,-,LIMIT,-,FCU coils slightly small at the humid peak; cooling energy may be slightly low for this tower
+Part B coating,New coating (walls and roof),"solar absorptance 0.30, thermal emittance 0.95",-,PROJECT,SkynovaX doc 01 (emittance 0.95) + doc 00 B1 (SRI 80-90 -> absorptance 0.28-0.35),Range 0.28-0.35 to test on Day 3
+Part B coating,Aged coating on walls,solar absorptance 0.47 (reflectance 0.70 x 0.758),-,PUBLISHED,"3-year outdoor ageing of cool coatings in the UAE (Buildings, 2022): 75.8 % of reflectance kept on 45-degree racks",One hot-humid-dusty study; real ageing depends on product and cleaning
+Part B coating,Aged coating on roof,solar absorptance 0.52 (reflectance 0.70 x 0.685),-,PUBLISHED,"Same UAE study: 68.5 % of reflectance kept on near-flat (5-degree) racks",Flat roofs collect more dust than walls
+Part B coating,Black wall comparison case,"solar absorptance 0.95, emittance 0.90",-,PROJECT,doc 00 B2-B3 (ASTM E1980 black reference),Only to reproduce the doc's own comparison; real Gulf towers are not black
+Part B windows,Window film / coating on glass,"SHGC x 0.75, visible transmittance x 0.85",-,ASSUMPTION,"Informed by GSA/LBNL window-film field data (spectrally selective films cut SHGC by roughly 20-35 % on clear glass)",An opaque SRI 80-90 coating cannot be put on windows; this is the realistic version. Range on Day 3
+Part B PCM,PCM product,"Rubitherm RT25HC: melting 22-26 C (peak 25 C), latent heat 180 kJ/kg in the composite",-,PUBLISHED + PROJECT,Rubitherm RT25HC datasheet; doc 03 (shape-stabilised paraffin with 5-12 wt% expanded graphite),Composite = 90 % RT25HC + 10 % expanded graphite
+Part B PCM,PCM layer,"10 mm, density 850 kg/m3, solid specific heat 1.87 kJ/kgK, conductivity 0.8 W/mK",-,PROJECT,doc 03 (10-20 mm SS-PCM panels; target k >= 0.8 W/mK),"Low end of the doc's thickness: stores 0.42 kWh/m2 (doc says 0.6-1.0, which needs about 15-25 mm)"
+Part B PCM,How the 180 kJ/kg is spread over 22-26 C,"9 / 22.5 / 63 / 85.5 kJ/kg in 22-23 / 23-24 / 24-25 / 25-26 C",-,ASSUMPTION,Shape follows the RT25HC partial-enthalpy chart (most heat taken near 25 C),No hysteresis or sub-cooling modelled
+Part B PCM,PCM position,"'outer' = outside the insulation behind the render (doc 03 facade panel); 'inner' = room side, behind the gypsum",-,PROJECT + TEST,doc 03 + common practice for PCM wallboard,Both tested
+Part B PCM,Solver,"EnergyPlus conduction finite difference, fully implicit, space constant 3, 20 timesteps/h",-,CHECKED,EnergyPlus Engineering Reference (CondFD); grid checked against space constant 0.25 (July),
+Part B PCM,Where PCM temperatures are read,"Typical middle floor, 4 perimeter walls, mean of the CondFD nodes inside the PCM layer",-,METHOD,Node numbers from EnergyPlus's own node rule; checked against the number of nodes it reports,
+Part B,Night-purge test,"outdoor air <= 22 C at night (doc 03: T_ext <= T_int - 2 C, and RT25HC must drop below 22 C to fully re-solidify)",C,PROJECT,doc 03 section 6,Weather check only; vents are not modelled
+Part C,Power-cut day,"hottest Sun-Thu day in the Bahrain TMYx 2011-2025 file (picked by the script: 16 July, max 43.0 C, daily mean 38.1 C, dew point up to 34 C)",-,DATA,Bahrain TMYx 2011-2025 weather file,A real heatwave can be hotter; future weather on Day 4
+Part C,Power cut,"12:00-20:00 (8 h); AC, fans, fan-coils, lights, plugs and lifts off (EnergyPlus EMS schedule override; VAV night-cycle manager disabled during the cut)",-,ASSUMPTION,-,Afternoon = hottest time and highest grid stress
+Part C,People during the cut,"stay inside at their normal schedule, windows closed",-,ASSUMPTION,-,Worst case for heat; towers have sealed windows
+Part C,Run period,"7 normal days before the cut day (so walls, floors and furniture start at a realistic temperature)",-,METHOD,-,
+Part C,Heat-index categories,"Caution >= 26.7 C, Extreme caution >= 32.2, Danger >= 39.4, Extreme danger >= 51.7",C,STANDARD,US NOAA / National Weather Service heat index (same as the EnergyPlus thermal resilience report),
+Part C,Zone moisture buffering,"EnergyPlus default (x1) and a check with x10 (ZoneCapacitanceMultiplier:ResearchSpecial)",-,SENSITIVITY,-,Furniture and walls absorb moisture; x1 over-states the humidity rise so heat index is given as a range. Temperature is the main result

@@ -1,0 +1,5 @@
+rule,points,n,mean_distance_to_5_nearest_training_pairs,mean_base_SHGC,mean_new_SHGC,share_cooling_only
+R1 lower new SHGC never lowers the saving,breaks the rule,9,5.358140088211462,0.6163000000000001,0.6163000000000001,0.0
+R1 lower new SHGC never lowers the saving,obeys the rule,191,5.145573966341514,0.5021123560209425,0.5021123560209425,0.5602094240837696
+R2 hotter old glass never lowers the saving,breaks the rule,21,4.862043707614215,0.3610814939961905,0.15679223404761908,0.0
+R2 hotter old glass never lowers the saving,obeys the rule,179,5.041207797139944,0.42517874146301676,0.338743186377095,0.5977653631284916

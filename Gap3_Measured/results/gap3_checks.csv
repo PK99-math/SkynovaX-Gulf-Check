@@ -1,0 +1,6 @@
+check,value,must_reach,result
+reproduces Day 4A (none): electricity kWh,191777925.0,= 191777925.0,PASS
+reproduces Day 4A (PR70X): electricity kWh,187220277.7777778,= 187220277.8,PASS
+calibration cases matched within +/-5 %,4.0,8 of 8,PARTLY (see gap3_calibration.csv)
+headline comparisons available,96.0,96,PASS
+ROBUST rule: share of headline comparisons within +/-0.5 points,0.22916666666666666,>= 0.90,NOT ROBUST -> report the matched range

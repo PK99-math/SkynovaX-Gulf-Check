@@ -1,0 +1,7 @@
+tower,era,saved_pct_resized,saved_pct_retrofit,retrofit_vs_resized,unmet_h_base,unmet_h_retrofit
+residential,existing,4.9358,4.9055,0.9939,134.33,55.67
+residential,new,3.0898,3.5371,1.1448,141.0,76.5
+skynovax,existing,1.9635,1.762,0.8974,115.67,90.67
+skynovax,new,1.4458,1.3262,0.9173,101.17,82.33
+slender_glass,existing,4.8944,2.0682,0.4226,156.33,111.67
+slender_glass,new,3.6657,2.0299,0.5538,125.67,97.67

@@ -1,0 +1,5 @@
+test,MAE_pct_points,note
+GP predicts % saving directly (reference),0.4129599017564869,same as above
+"GP predicts kWh/m2 saved, divided by the building's energy use (from its base EnergyPlus run)",0.5254150943188222,in real life the energy use would come from the building's bills
+GP predicts % saving with the building's energy use as an extra input,0.43247208526683717,same remark
+GP trained separately for each air system,0.43075762608685053,own grouped 5-fold split inside each air system

@@ -1,0 +1,1010 @@
+Version,26.2;
+
+Building,SkynovaX_TypicalFloor,0.0,City,0.04,0.4,FullInteriorAndExterior,25,6;
+
+Timestep,6;
+
+HeatBalanceAlgorithm,ConductionTransferFunction,200;
+
+SurfaceConvectionAlgorithm:Inside,TARP;
+SurfaceConvectionAlgorithm:Outside,DOE-2;
+
+GlobalGeometryRules,UpperLeftCorner,Counterclockwise,World;
+
+SimulationControl,Yes,Yes,Yes,No,Yes,No,1;
+
+RunPeriod,FullYear,1,1,,12,31,,Sunday,No,No,No,Yes,Yes;
+
+Site:Location,Bahrain.Intl.AP,26.2618,50.6433,3.0,1.8;
+
+SizingPeriod:DesignDay,
+  Bahrain.Intl.AP Ann Htg 99.6% Condns DB,     
+          1,      
+         21,      
+  WinterDesignDay,
+       12.6,      
+        0.0,      
+ DefaultMultipliers, 
+           ,      
+    Wetbulb,      
+       12.6,      
+           ,      
+           ,      
+           ,      
+           ,      
+    101303.,      
+        6.0,      
+        290,      
+         No,      
+         No,      
+         No,      
+  ASHRAEClearSky, 
+           ,      
+           ,      
+           ,      
+           ,      
+       0.00;
+SizingPeriod:DesignDay,
+  Bahrain.Intl.AP Ann Clg .4% Condns DB=>MWB,     
+          7,      
+         21,      
+  SummerDesignDay,
+       41.7,      
+        8.7,      
+ DefaultMultipliers, 
+           ,      
+    Wetbulb,      
+       23.6,      
+           ,      
+           ,      
+           ,      
+        6.3,      
+    101303.,      
+        4.3,      
+        330,      
+         No,      
+         No,      
+         No,      
+   ASHRAETau2017, 
+           ,      
+           ,      
+      0.752,      
+      1.534;
+SizingPeriod:DesignDay,
+  Bahrain.Intl.AP Ann Clg .4% Condns WB=>MDB,     
+          7,      
+         21,      
+  SummerDesignDay,
+       35.5,      
+        7.2,      
+ DefaultMultipliers, 
+           ,      
+    Wetbulb,      
+       31.3,      
+           ,      
+           ,      
+           ,      
+        5.5,      
+    101303.,      
+        4.3,      
+        330,      
+         No,      
+         No,      
+         No,      
+   ASHRAETau2017, 
+           ,      
+           ,      
+      0.752,      
+      1.534;
+SizingPeriod:DesignDay,
+  Bahrain.Intl.AP January .4% Condns DB=>MCWB,     
+          1,      
+         21,      
+  SummerDesignDay,
+       25.4,      
+        5.0,      
+ DefaultMultipliers, 
+           ,      
+    Wetbulb,      
+       16.5,      
+           ,      
+           ,      
+           ,      
+           ,      
+    101303.,      
+        4.9,      
+        330,      
+         No,      
+         No,      
+         No,      
+   ASHRAETau2017, 
+           ,      
+           ,      
+      0.508,      
+      1.945;
+SizingPeriod:DesignDay,
+  Bahrain.Intl.AP February .4% Condns DB=>MCWB,     
+          2,      
+         21,      
+  SummerDesignDay,
+       27.3,      
+        5.4,      
+ DefaultMultipliers, 
+           ,      
+    Wetbulb,      
+       16.9,      
+           ,      
+           ,      
+           ,      
+           ,      
+    101303.,      
+        5.1,      
+        330,      
+         No,      
+         No,      
+         No,      
+   ASHRAETau2017, 
+           ,      
+           ,      
+      0.554,      
+      1.840;
+SizingPeriod:DesignDay,
+  Bahrain.Intl.AP March .4% Condns DB=>MCWB,     
+          3,      
+         21,      
+  SummerDesignDay,
+       33.4,      
+        6.4,      
+ DefaultMultipliers, 
+           ,      
+    Wetbulb,      
+       18.2,      
+           ,      
+           ,      
+           ,      
+           ,      
+    101303.,      
+        4.9,      
+        330,      
+         No,      
+         No,      
+         No,      
+   ASHRAETau2017, 
+           ,      
+           ,      
+      0.675,      
+      1.608;
+SizingPeriod:DesignDay,
+  Bahrain.Intl.AP April .4% Condns DB=>MCWB,     
+          4,      
+         21,      
+  SummerDesignDay,
+       37.2,      
+        7.1,      
+ DefaultMultipliers, 
+           ,      
+    Wetbulb,      
+       20.0,      
+           ,      
+           ,      
+           ,      
+           ,      
+    101303.,      
+        4.5,      
+        330,      
+         No,      
+         No,      
+         No,      
+   ASHRAETau2017, 
+           ,      
+           ,      
+      0.765,      
+      1.495;
+SizingPeriod:DesignDay,
+  Bahrain.Intl.AP May .4% Condns DB=>MCWB,     
+          5,      
+         21,      
+  SummerDesignDay,
+       41.3,      
+        7.5,      
+ DefaultMultipliers, 
+           ,      
+    Wetbulb,      
+       20.8,      
+           ,      
+           ,      
+           ,      
+           ,      
+    101303.,      
+        4.6,      
+        330,      
+         No,      
+         No,      
+         No,      
+   ASHRAETau2017, 
+           ,      
+           ,      
+      0.739,      
+      1.535;
+SizingPeriod:DesignDay,
+  Bahrain.Intl.AP June .4% Condns DB=>MCWB,     
+          6,      
+         21,      
+  SummerDesignDay,
+       42.9,      
+        7.1,      
+ DefaultMultipliers, 
+           ,      
+    Wetbulb,      
+       21.5,      
+           ,      
+           ,      
+           ,      
+           ,      
+    101303.,      
+        5.2,      
+        330,      
+         No,      
+         No,      
+         No,      
+   ASHRAETau2017, 
+           ,      
+           ,      
+      0.667,      
+      1.637;
+SizingPeriod:DesignDay,
+  Bahrain.Intl.AP August .4% Condns DB=>MCWB,     
+          8,      
+         21,      
+  SummerDesignDay,
+       43.0,      
+        6.7,      
+ DefaultMultipliers, 
+           ,      
+    Wetbulb,      
+       23.5,      
+           ,      
+           ,      
+           ,      
+           ,      
+    101303.,      
+        3.8,      
+        330,      
+         No,      
+         No,      
+         No,      
+   ASHRAETau2017, 
+           ,      
+           ,      
+      0.688,      
+      1.655;
+SizingPeriod:DesignDay,
+  Bahrain.Intl.AP September .4% Condns DB=>MCWB,     
+          9,      
+         21,      
+  SummerDesignDay,
+       41.1,      
+        6.6,      
+ DefaultMultipliers, 
+           ,      
+    Wetbulb,      
+       23.5,      
+           ,      
+           ,      
+           ,      
+           ,      
+    101303.,      
+        3.8,      
+        330,      
+         No,      
+         No,      
+         No,      
+   ASHRAETau2017, 
+           ,      
+           ,      
+      0.595,      
+      1.805;
+SizingPeriod:DesignDay,
+  Bahrain.Intl.AP October .4% Condns DB=>MCWB,     
+         10,      
+         21,      
+  SummerDesignDay,
+       37.5,      
+        6.2,      
+ DefaultMultipliers, 
+           ,      
+    Wetbulb,      
+       23.1,      
+           ,      
+           ,      
+           ,      
+           ,      
+    101303.,      
+        3.7,      
+        330,      
+         No,      
+         No,      
+         No,      
+   ASHRAETau2017, 
+           ,      
+           ,      
+      0.553,      
+      1.883;
+SizingPeriod:DesignDay,
+  Bahrain.Intl.AP November .4% Condns DB=>MCWB,     
+         11,      
+         21,      
+  SummerDesignDay,
+       33.2,      
+        5.0,      
+ DefaultMultipliers, 
+           ,      
+    Wetbulb,      
+       20.6,      
+           ,      
+           ,      
+           ,      
+           ,      
+    101303.,      
+        4.4,      
+        330,      
+         No,      
+         No,      
+         No,      
+   ASHRAETau2017, 
+           ,      
+           ,      
+      0.528,      
+      1.956;
+SizingPeriod:DesignDay,
+  Bahrain.Intl.AP December .4% Condns DB=>MCWB,     
+         12,      
+         21,      
+  SummerDesignDay,
+       27.2,      
+        4.8,      
+ DefaultMultipliers, 
+           ,      
+    Wetbulb,      
+       19.9,      
+           ,      
+           ,      
+           ,      
+           ,      
+    101303.,      
+        4.7,      
+        330,      
+         No,      
+         No,      
+         No,      
+   ASHRAETau2017, 
+           ,      
+           ,      
+      0.486,      
+      2.019;
+Site:GroundTemperature:BuildingSurface,24,24,24,24,24,24,24,24,24,24,24,24;
+
+Material,CementRender_20mm,MediumRough,0.020,0.72,1860,840,0.9,0.7,0.7;
+
+Material,HollowConcreteBlock_200mm,MediumRough,0.200,1.00,1100,840,0.9,0.7,0.7;
+
+Material,XPS_Insulation,Rough,0.04,0.029,35,1400,0.9,0.7,0.7;
+
+Material,Gypsum_13mm,Smooth,0.0127,0.16,800,1090,0.9,0.4,0.4;
+
+Material,Concrete_HalfSlab_100mm,MediumRough,0.100,1.95,2240,900,0.9,0.7,0.7;
+
+Material,Carpet_10mm,VeryRough,0.010,0.06,200,1300,0.9,0.7,0.7;
+
+Material,AcousticTile_19mm,MediumSmooth,0.019,0.06,368,590,0.9,0.3,0.3;
+
+Material:AirGap,CeilingVoid,0.18;
+
+Material:AirGap,PartitionGap,0.15;
+
+WindowMaterial:SimpleGlazingSystem,Glz_Baseline,2.84,0.22,0.35;
+
+Construction,ExtWall_Baseline,CementRender_20mm,HollowConcreteBlock_200mm,XPS_Insulation,Gypsum_13mm;
+
+Construction,Glazing_Baseline,Glz_Baseline;
+
+Construction,Floor_Mid,Concrete_HalfSlab_100mm,Carpet_10mm;
+
+Construction,Ceiling_Mid,Concrete_HalfSlab_100mm,CeilingVoid,AcousticTile_19mm;
+
+Construction,Partition,Gypsum_13mm,PartitionGap,Gypsum_13mm;
+
+Zone,Perim_S,0,0,0,0,1,1,3.5,autocalculate;
+
+Zone,Perim_E,0,0,0,0,1,1,3.5,autocalculate;
+
+Zone,Perim_N,0,0,0,0,1,1,3.5,autocalculate;
+
+Zone,Perim_W,0,0,0,0,1,1,3.5,autocalculate;
+
+Zone,Core,0,0,0,0,1,1,3.5,autocalculate;
+
+BuildingSurface:Detailed,
+    Perim_S_ExtWall,Wall,ExtWall_Baseline,Perim_S,,Outdoors,,SunExposed,WindExposed,autocalculate,4,
+    0.0000,0.0000,91.0000,
+    0.0000,0.0000,87.5000,
+    142.8570,0.0000,87.5000,
+    142.8570,0.0000,91.0000;
+
+FenestrationSurface:Detailed,
+    Perim_S_Win,Window,Glazing_Baseline,Perim_S_ExtWall,,autocalculate,,1,4,
+    0.0500,0.0000,89.8010,
+    0.0500,0.0000,88.4000,
+    142.8070,0.0000,88.4000,
+    142.8070,0.0000,89.8010;
+
+BuildingSurface:Detailed,
+    Perim_S_ToCore,Wall,Partition,Perim_S,,Surface,Core_ToPerim_S,NoSun,NoWind,autocalculate,4,
+    138.2850,4.5720,91.0000,
+    138.2850,4.5720,87.5000,
+    4.5720,4.5720,87.5000,
+    4.5720,4.5720,91.0000;
+
+BuildingSurface:Detailed,
+    Core_ToPerim_S,Wall,Partition,Core,,Surface,Perim_S_ToCore,NoSun,NoWind,autocalculate,4,
+    4.5720,4.5720,91.0000,
+    4.5720,4.5720,87.5000,
+    138.2850,4.5720,87.5000,
+    138.2850,4.5720,91.0000;
+
+BuildingSurface:Detailed,
+    Perim_S_ToPerim_W,Wall,Partition,Perim_S,,Surface,Perim_W_ToPerim_S,NoSun,NoWind,autocalculate,4,
+    4.5720,4.5720,91.0000,
+    4.5720,4.5720,87.5000,
+    0.0000,0.0000,87.5000,
+    0.0000,0.0000,91.0000;
+
+BuildingSurface:Detailed,
+    Perim_W_ToPerim_S,Wall,Partition,Perim_W,,Surface,Perim_S_ToPerim_W,NoSun,NoWind,autocalculate,4,
+    0.0000,0.0000,91.0000,
+    0.0000,0.0000,87.5000,
+    4.5720,4.5720,87.5000,
+    4.5720,4.5720,91.0000;
+
+BuildingSurface:Detailed,
+    Perim_S_Floor,Floor,Floor_Mid,Perim_S,,Adiabatic,,NoSun,NoWind,autocalculate,4,
+    4.5720,4.5720,87.5000,
+    138.2850,4.5720,87.5000,
+    142.8570,0.0000,87.5000,
+    0.0000,0.0000,87.5000;
+
+BuildingSurface:Detailed,
+    Perim_S_Ceiling,Ceiling,Ceiling_Mid,Perim_S,,Adiabatic,,NoSun,NoWind,autocalculate,4,
+    0.0000,0.0000,91.0000,
+    142.8570,0.0000,91.0000,
+    138.2850,4.5720,91.0000,
+    4.5720,4.5720,91.0000;
+
+BuildingSurface:Detailed,
+    Perim_E_ExtWall,Wall,ExtWall_Baseline,Perim_E,,Outdoors,,SunExposed,WindExposed,autocalculate,4,
+    142.8570,0.0000,91.0000,
+    142.8570,0.0000,87.5000,
+    142.8570,142.8570,87.5000,
+    142.8570,142.8570,91.0000;
+
+FenestrationSurface:Detailed,
+    Perim_E_Win,Window,Glazing_Baseline,Perim_E_ExtWall,,autocalculate,,1,4,
+    142.8570,0.0500,89.8010,
+    142.8570,0.0500,88.4000,
+    142.8570,142.8070,88.4000,
+    142.8570,142.8070,89.8010;
+
+BuildingSurface:Detailed,
+    Perim_E_ToCore,Wall,Partition,Perim_E,,Surface,Core_ToPerim_E,NoSun,NoWind,autocalculate,4,
+    138.2850,138.2850,91.0000,
+    138.2850,138.2850,87.5000,
+    138.2850,4.5720,87.5000,
+    138.2850,4.5720,91.0000;
+
+BuildingSurface:Detailed,
+    Core_ToPerim_E,Wall,Partition,Core,,Surface,Perim_E_ToCore,NoSun,NoWind,autocalculate,4,
+    138.2850,4.5720,91.0000,
+    138.2850,4.5720,87.5000,
+    138.2850,138.2850,87.5000,
+    138.2850,138.2850,91.0000;
+
+BuildingSurface:Detailed,
+    Perim_E_ToPerim_S,Wall,Partition,Perim_E,,Surface,Perim_S_ToPerim_E,NoSun,NoWind,autocalculate,4,
+    138.2850,4.5720,91.0000,
+    138.2850,4.5720,87.5000,
+    142.8570,0.0000,87.5000,
+    142.8570,0.0000,91.0000;
+
+BuildingSurface:Detailed,
+    Perim_S_ToPerim_E,Wall,Partition,Perim_S,,Surface,Perim_E_ToPerim_S,NoSun,NoWind,autocalculate,4,
+    142.8570,0.0000,91.0000,
+    142.8570,0.0000,87.5000,
+    138.2850,4.5720,87.5000,
+    138.2850,4.5720,91.0000;
+
+BuildingSurface:Detailed,
+    Perim_E_Floor,Floor,Floor_Mid,Perim_E,,Adiabatic,,NoSun,NoWind,autocalculate,4,
+    138.2850,4.5720,87.5000,
+    138.2850,138.2850,87.5000,
+    142.8570,142.8570,87.5000,
+    142.8570,0.0000,87.5000;
+
+BuildingSurface:Detailed,
+    Perim_E_Ceiling,Ceiling,Ceiling_Mid,Perim_E,,Adiabatic,,NoSun,NoWind,autocalculate,4,
+    142.8570,0.0000,91.0000,
+    142.8570,142.8570,91.0000,
+    138.2850,138.2850,91.0000,
+    138.2850,4.5720,91.0000;
+
+BuildingSurface:Detailed,
+    Perim_N_ExtWall,Wall,ExtWall_Baseline,Perim_N,,Outdoors,,SunExposed,WindExposed,autocalculate,4,
+    142.8570,142.8570,91.0000,
+    142.8570,142.8570,87.5000,
+    0.0000,142.8570,87.5000,
+    0.0000,142.8570,91.0000;
+
+FenestrationSurface:Detailed,
+    Perim_N_Win,Window,Glazing_Baseline,Perim_N_ExtWall,,autocalculate,,1,4,
+    142.8070,142.8570,89.8010,
+    142.8070,142.8570,88.4000,
+    0.0500,142.8570,88.4000,
+    0.0500,142.8570,89.8010;
+
+BuildingSurface:Detailed,
+    Perim_N_ToCore,Wall,Partition,Perim_N,,Surface,Core_ToPerim_N,NoSun,NoWind,autocalculate,4,
+    4.5720,138.2850,91.0000,
+    4.5720,138.2850,87.5000,
+    138.2850,138.2850,87.5000,
+    138.2850,138.2850,91.0000;
+
+BuildingSurface:Detailed,
+    Core_ToPerim_N,Wall,Partition,Core,,Surface,Perim_N_ToCore,NoSun,NoWind,autocalculate,4,
+    138.2850,138.2850,91.0000,
+    138.2850,138.2850,87.5000,
+    4.5720,138.2850,87.5000,
+    4.5720,138.2850,91.0000;
+
+BuildingSurface:Detailed,
+    Perim_N_ToPerim_E,Wall,Partition,Perim_N,,Surface,Perim_E_ToPerim_N,NoSun,NoWind,autocalculate,4,
+    138.2850,138.2850,91.0000,
+    138.2850,138.2850,87.5000,
+    142.8570,142.8570,87.5000,
+    142.8570,142.8570,91.0000;
+
+BuildingSurface:Detailed,
+    Perim_E_ToPerim_N,Wall,Partition,Perim_E,,Surface,Perim_N_ToPerim_E,NoSun,NoWind,autocalculate,4,
+    142.8570,142.8570,91.0000,
+    142.8570,142.8570,87.5000,
+    138.2850,138.2850,87.5000,
+    138.2850,138.2850,91.0000;
+
+BuildingSurface:Detailed,
+    Perim_N_Floor,Floor,Floor_Mid,Perim_N,,Adiabatic,,NoSun,NoWind,autocalculate,4,
+    138.2850,138.2850,87.5000,
+    4.5720,138.2850,87.5000,
+    0.0000,142.8570,87.5000,
+    142.8570,142.8570,87.5000;
+
+BuildingSurface:Detailed,
+    Perim_N_Ceiling,Ceiling,Ceiling_Mid,Perim_N,,Adiabatic,,NoSun,NoWind,autocalculate,4,
+    142.8570,142.8570,91.0000,
+    0.0000,142.8570,91.0000,
+    4.5720,138.2850,91.0000,
+    138.2850,138.2850,91.0000;
+
+BuildingSurface:Detailed,
+    Perim_W_ExtWall,Wall,ExtWall_Baseline,Perim_W,,Outdoors,,SunExposed,WindExposed,autocalculate,4,
+    0.0000,142.8570,91.0000,
+    0.0000,142.8570,87.5000,
+    0.0000,0.0000,87.5000,
+    0.0000,0.0000,91.0000;
+
+FenestrationSurface:Detailed,
+    Perim_W_Win,Window,Glazing_Baseline,Perim_W_ExtWall,,autocalculate,,1,4,
+    0.0000,142.8070,89.8010,
+    0.0000,142.8070,88.4000,
+    0.0000,0.0500,88.4000,
+    0.0000,0.0500,89.8010;
+
+BuildingSurface:Detailed,
+    Perim_W_ToCore,Wall,Partition,Perim_W,,Surface,Core_ToPerim_W,NoSun,NoWind,autocalculate,4,
+    4.5720,4.5720,91.0000,
+    4.5720,4.5720,87.5000,
+    4.5720,138.2850,87.5000,
+    4.5720,138.2850,91.0000;
+
+BuildingSurface:Detailed,
+    Core_ToPerim_W,Wall,Partition,Core,,Surface,Perim_W_ToCore,NoSun,NoWind,autocalculate,4,
+    4.5720,138.2850,91.0000,
+    4.5720,138.2850,87.5000,
+    4.5720,4.5720,87.5000,
+    4.5720,4.5720,91.0000;
+
+BuildingSurface:Detailed,
+    Perim_W_ToPerim_N,Wall,Partition,Perim_W,,Surface,Perim_N_ToPerim_W,NoSun,NoWind,autocalculate,4,
+    4.5720,138.2850,91.0000,
+    4.5720,138.2850,87.5000,
+    0.0000,142.8570,87.5000,
+    0.0000,142.8570,91.0000;
+
+BuildingSurface:Detailed,
+    Perim_N_ToPerim_W,Wall,Partition,Perim_N,,Surface,Perim_W_ToPerim_N,NoSun,NoWind,autocalculate,4,
+    0.0000,142.8570,91.0000,
+    0.0000,142.8570,87.5000,
+    4.5720,138.2850,87.5000,
+    4.5720,138.2850,91.0000;
+
+BuildingSurface:Detailed,
+    Perim_W_Floor,Floor,Floor_Mid,Perim_W,,Adiabatic,,NoSun,NoWind,autocalculate,4,
+    4.5720,138.2850,87.5000,
+    4.5720,4.5720,87.5000,
+    0.0000,0.0000,87.5000,
+    0.0000,142.8570,87.5000;
+
+BuildingSurface:Detailed,
+    Perim_W_Ceiling,Ceiling,Ceiling_Mid,Perim_W,,Adiabatic,,NoSun,NoWind,autocalculate,4,
+    0.0000,142.8570,91.0000,
+    0.0000,0.0000,91.0000,
+    4.5720,4.5720,91.0000,
+    4.5720,138.2850,91.0000;
+
+BuildingSurface:Detailed,
+    Core_Floor,Floor,Floor_Mid,Core,,Adiabatic,,NoSun,NoWind,autocalculate,4,
+    4.5720,138.2850,87.5000,
+    138.2850,138.2850,87.5000,
+    138.2850,4.5720,87.5000,
+    4.5720,4.5720,87.5000;
+
+BuildingSurface:Detailed,
+    Core_Ceiling,Ceiling,Ceiling_Mid,Core,,Adiabatic,,NoSun,NoWind,autocalculate,4,
+    4.5720,4.5720,91.0000,
+    138.2850,4.5720,91.0000,
+    138.2850,138.2850,91.0000,
+    4.5720,138.2850,91.0000;
+
+ScheduleTypeLimits,
+    Any Number;
+ScheduleTypeLimits,
+    Fraction,                
+    0.0,                     
+    1.0,                     
+    Continuous;
+ScheduleTypeLimits,
+    Temperature,             
+    -60,                     
+    200,                     
+    Continuous;
+ScheduleTypeLimits,
+    On/Off,                  
+    0,                       
+    1,                       
+    Discrete;
+Schedule:Compact,
+    HVACOperationSchd,       
+    on/off,                  
+    Through: 12/31,          
+    For: Sunday Monday Tuesday Wednesday Thursday SummerDesignDay, 
+    Until: 06:00,0.0,        
+    Until: 22:00,1.0,        
+    Until: 24:00,0.0,        
+    For: Saturday WinterDesignDay, 
+    Until: 06:00,0.0,        
+    Until: 18:00,1.0,        
+    Until: 24:00,0.0,        
+    For: Friday Holidays AllOtherDays, 
+    Until: 24:00,0.0;
+Schedule:Compact,
+    BLDG_LIGHT_SCH,          
+    Fraction,                
+    Through: 12/31,          
+    For: Sunday Monday Tuesday Wednesday Thursday,           
+    Until: 5:00,0.05,        
+    Until: 6:00,0.1,         
+    Until: 7:00,0.090560114, 
+    Until: 8:00,0.271680342, 
+    Until: 17:00,0.815041026,
+    Until: 18:00,0.45280057, 
+    Until: 20:00,0.271680342,
+    Until: 22:00,0.181120228,
+    Until: 23:00,0.090560114,
+    Until: 24:00,0.045280057,
+    For: SummerDesignDay,    
+    Until: 24:00,1,          
+    For: Saturday,           
+    Until: 6:00,0.05,        
+    Until: 8:00,0.090560114, 
+    Until: 12:00,0.271680342,
+    Until: 17:00,0.135840171,
+    Until: 19:00,0.045280057,
+    Until: 24:00,0.05,       
+    For: WinterDesignDay,    
+    Until: 24:00,0,          
+    For: Friday Holidays AllOtherDays, 
+    Until: 6:00,0.05,        
+    Until: 18:00,0.045280057,
+    Until: 24:00,0.05;
+Schedule:Compact,
+    BLDG_EQUIP_SCH,          
+    Fraction,                
+    Through: 12/31,          
+    For: Sunday Monday Tuesday Wednesday Thursday,           
+    Until: 06:00,0.2947764352, 
+    Until: 08:00,0.3796573052, 
+    Until: 12:00,0.8542289367, 
+    Until: 13:00,0.7593146104, 
+    Until: 17:00,0.8542289367, 
+    Until: 18:00,0.4745716315, 
+    Until: 24:00,0.3796573052, 
+    For: SummerDesignDay,    
+    Until: 24:00,1.0,        
+    For: Saturday,           
+    Until: 06:00,0.2210823264, 
+    Until: 08:00,0.3796573052, 
+    Until: 12:00,0.4745716315, 
+    Until: 17:00,0.33220014205, 
+    Until: 19:00,0.2847429789, 
+    Until: 24:00,0.2210823264, 
+    For: WinterDesignDay,    
+    Until: 24:00,0.0,        
+    For: Friday Holidays AllOtherDays, 
+    Until: 06:00,0.2210823264, 
+    Until: 18:00,0.2847429789, 
+    Until: 24:00,0.2210823264;
+Schedule:Compact,
+    BLDG_OCC_SCH_wo_SB,      
+    Fraction,                
+    Through: 12/31,          
+    For: Sunday Monday Tuesday Wednesday Thursday,           
+    Until: 01:00,0,          
+    Until: 02:00,0,          
+    Until: 03:00,0,          
+    Until: 04:00,0,          
+    Until: 05:00,0,          
+    Until: 06:00,0,          
+    Until: 07:00,0.1,        
+    Until: 08:00,0.2,        
+    Until: 09:00,0.95,       
+    Until: 10:00,0.95,       
+    Until: 11:00,0.993313428402066, 
+    Until: 12:00,0.95,       
+    Until: 13:00,0.522796541264245, 
+    Until: 14:00,0.95,       
+    Until: 15:00,0.993313428402066, 
+    Until: 16:00,0.95,       
+    Until: 17:00,0.95,       
+    Until: 18:00,0.3,        
+    Until: 19:00,0.1,        
+    Until: 20:00,0.1,        
+    Until: 21:00,0.1,        
+    Until: 22:00,0.1,        
+    Until: 23:00,0.05,       
+    Until: 24:00,0.05,       
+    For: Saturday,           
+    Until: 01:00,0,          
+    Until: 02:00,0,          
+    Until: 03:00,0,          
+    Until: 04:00,0,          
+    Until: 05:00,0,          
+    Until: 06:00,0,          
+    Until: 07:00,0.1,        
+    Until: 08:00,0.1,        
+    Until: 09:00,0.3,        
+    Until: 10:00,0.3,        
+    Until: 11:00,0.313677924758547, 
+    Until: 12:00,0.3,        
+    Until: 13:00,0.104559308252849, 
+    Until: 14:00,0.1,        
+    Until: 15:00,0.104559308252849, 
+    Until: 16:00,0.1,        
+    Until: 17:00,0.1,        
+    Until: 18:00,0.05,       
+    Until: 19:00,0.05,       
+    Until: 20:00,0,          
+    Until: 21:00,0,          
+    Until: 22:00,0,          
+    Until: 23:00,0,          
+    Until: 24:00,0,          
+    For: SummerDesignDay,    
+    Until: 06:00,0.000000001,
+    Until: 22:00,1.0,        
+    Until: 24:00,0.05,       
+    For: WinterDesignDay,    
+    Until: 24:00,0.0,        
+    For:Friday Holidays AllOtherDays, 
+    Until: 06:00,0.0,        
+    Until: 18:00,0.05,       
+    Until: 24:00,0.0;
+Schedule:Compact,
+    ACTIVITY_SCH,            
+    Any Number,              
+    Through: 12/31,          
+    For: AllDays,            
+    Until: 24:00,120.;
+Schedule:Compact,
+    INFIL_SCH_PNNL,          
+    fraction,                
+    Through: 12/31,          
+    For: Sunday Monday Tuesday Wednesday Thursday SummerDesignDay, 
+    Until: 06:00,1.0,        
+    Until: 22:00,0.25,       
+    Until: 24:00,1.0,        
+    For: Saturday WinterDesignDay, 
+    Until: 06:00,1.0,        
+    Until: 18:00,0.25,       
+    Until: 24:00,1.0,        
+    For: Friday Holidays AllOtherDays, 
+    Until: 24:00,1.0;
+Schedule:Compact,
+    HTGSETP_SCH_YES_OPTIMUM, 
+    Temperature,             
+    Through: 12/31,          
+    For: WinterDesignDay,    
+    Until: 05:00,15.6,       
+    Until: 06:00,17.6,       
+    Until: 07:00,19.6,       
+    Until: 22:00,21.0,       
+    Until: 24:00,15.6,       
+    For: Sunday Monday Tuesday Wednesday Thursday,           
+    Until: 04:00,15.6,       
+    Until: 05:00,17.8,       
+    Until: 06:00,20.0,       
+    Until: 22:00,21.0,       
+    Until: 24:00,15.6,       
+    For SummerDesignDay,     
+    Until: 24:00,15.6,       
+    For: Saturday,           
+    Until: 04:00,15.6,       
+    Until: 05:00,17.8,       
+    Until: 06:00,20.0,       
+    Until: 17:00,21.0,       
+    Until: 24:00,15.6,       
+    For: Friday Holidays AllOtherDays, 
+    Until: 24:00,15.6;
+Schedule:Compact,
+    CLGSETP_SCH_YES_OPTIMUM, 
+    Temperature,             
+    Through: 12/31,          
+    For: SummerDesignDay,    
+    Until: 05:00,26.7,       
+    Until: 06:00,25.7,       
+    Until: 07:00,25.0,       
+    Until: 22:00,24.0,       
+    Until: 24:00,26.7,       
+    For: Sunday Monday Tuesday Wednesday Thursday,           
+    Until: 04:00,26.7,       
+    Until: 05:00,25.6,       
+    Until: 06:00,25.0,       
+    Until: 22:00,24.0,       
+    Until: 24:00,26.7,       
+    For: Saturday,           
+    Until: 04:00,26.7,       
+    Until: 05:00,25.6,       
+    Until: 06:00,25.0,       
+    Until: 17:00,24.0,       
+    Until: 24:00,26.7,       
+    For WinterDesignDay,     
+    Until: 24:00,26.7,       
+    For: Friday Holidays AllOtherDays, 
+    Until: 24:00,26.7;
+Schedule:Constant,AlwaysOn,,1;
+
+Schedule:Constant,SAT_Sched,,12.8;
+
+People,Perim_S_People,Perim_S,BLDG_OCC_SCH_wo_SB,Area/Person,,,18.5787942465724,0.3,autocalculate,ACTIVITY_SCH;
+
+Lights,Perim_S_Lights,Perim_S,BLDG_LIGHT_SCH,Watts/Area,,6.888902667,,0.0,0.7,0.2,1.0,Lights;
+
+ElectricEquipment,Perim_S_Plugs,Perim_S,BLDG_EQUIP_SCH,Watts/Area,,8.0699,,0.0,0.5,0.0,Plugs;
+
+ZoneInfiltration:DesignFlowRate,Perim_S_Infil,Perim_S,INFIL_SCH_PNNL,Flow/ExteriorArea,,,0.00056896,,0,0,0.224,0;
+
+People,Perim_E_People,Perim_E,BLDG_OCC_SCH_wo_SB,Area/Person,,,18.5787942465724,0.3,autocalculate,ACTIVITY_SCH;
+
+Lights,Perim_E_Lights,Perim_E,BLDG_LIGHT_SCH,Watts/Area,,6.888902667,,0.0,0.7,0.2,1.0,Lights;
+
+ElectricEquipment,Perim_E_Plugs,Perim_E,BLDG_EQUIP_SCH,Watts/Area,,8.0699,,0.0,0.5,0.0,Plugs;
+
+ZoneInfiltration:DesignFlowRate,Perim_E_Infil,Perim_E,INFIL_SCH_PNNL,Flow/ExteriorArea,,,0.00056896,,0,0,0.224,0;
+
+People,Perim_N_People,Perim_N,BLDG_OCC_SCH_wo_SB,Area/Person,,,18.5787942465724,0.3,autocalculate,ACTIVITY_SCH;
+
+Lights,Perim_N_Lights,Perim_N,BLDG_LIGHT_SCH,Watts/Area,,6.888902667,,0.0,0.7,0.2,1.0,Lights;
+
+ElectricEquipment,Perim_N_Plugs,Perim_N,BLDG_EQUIP_SCH,Watts/Area,,8.0699,,0.0,0.5,0.0,Plugs;
+
+ZoneInfiltration:DesignFlowRate,Perim_N_Infil,Perim_N,INFIL_SCH_PNNL,Flow/ExteriorArea,,,0.00056896,,0,0,0.224,0;
+
+People,Perim_W_People,Perim_W,BLDG_OCC_SCH_wo_SB,Area/Person,,,18.5787942465724,0.3,autocalculate,ACTIVITY_SCH;
+
+Lights,Perim_W_Lights,Perim_W,BLDG_LIGHT_SCH,Watts/Area,,6.888902667,,0.0,0.7,0.2,1.0,Lights;
+
+ElectricEquipment,Perim_W_Plugs,Perim_W,BLDG_EQUIP_SCH,Watts/Area,,8.0699,,0.0,0.5,0.0,Plugs;
+
+ZoneInfiltration:DesignFlowRate,Perim_W_Infil,Perim_W,INFIL_SCH_PNNL,Flow/ExteriorArea,,,0.00056896,,0,0,0.224,0;
+
+People,Core_People,Core,BLDG_OCC_SCH_wo_SB,Area/Person,,,18.5787942465724,0.3,autocalculate,ACTIVITY_SCH;
+
+Lights,Core_Lights,Core,BLDG_LIGHT_SCH,Watts/Area,,6.888902667,,0.0,0.7,0.2,1.0,Lights;
+
+ElectricEquipment,Core_Plugs,Core,BLDG_EQUIP_SCH,Watts/Area,,8.0699,,0.0,0.5,0.0,Plugs;
+
+Daylighting:ReferencePoint,Perim_S_DayRef1,Perim_S,71.428,1.524,88.300;
+
+Daylighting:ReferencePoint,Perim_S_DayRef2,Perim_S,71.428,3.048,88.300;
+
+Daylighting:Controls,Perim_S_DaylCtrl,Perim_S,SplitFlux,,ContinuousOff,0.2,0.2,3,1.0,Perim_S_DayRef1,180,22,,Perim_S_DayRef1,0.3857,377,Perim_S_DayRef2,0.1385,377;
+
+Daylighting:ReferencePoint,Perim_E_DayRef1,Perim_E,141.333,71.428,88.300;
+
+Daylighting:ReferencePoint,Perim_E_DayRef2,Perim_E,139.809,71.428,88.300;
+
+Daylighting:Controls,Perim_E_DaylCtrl,Perim_E,SplitFlux,,ContinuousOff,0.2,0.2,3,1.0,Perim_E_DayRef1,180,22,,Perim_E_DayRef1,0.3857,377,Perim_E_DayRef2,0.1385,377;
+
+Daylighting:ReferencePoint,Perim_N_DayRef1,Perim_N,71.428,141.333,88.300;
+
+Daylighting:ReferencePoint,Perim_N_DayRef2,Perim_N,71.428,139.809,88.300;
+
+Daylighting:Controls,Perim_N_DaylCtrl,Perim_N,SplitFlux,,ContinuousOff,0.2,0.2,3,1.0,Perim_N_DayRef1,180,22,,Perim_N_DayRef1,0.3857,377,Perim_N_DayRef2,0.1385,377;
+
+Daylighting:ReferencePoint,Perim_W_DayRef1,Perim_W,1.524,71.428,88.300;
+
+Daylighting:ReferencePoint,Perim_W_DayRef2,Perim_W,3.048,71.428,88.300;
+
+Daylighting:Controls,Perim_W_DaylCtrl,Perim_W,SplitFlux,,ContinuousOff,0.2,0.2,3,1.0,Perim_W_DayRef1,180,22,,Perim_W_DayRef1,0.3857,377,Perim_W_DayRef2,0.1385,377;
+
+HVACTemplate:Thermostat,Office_Tstat,HTGSETP_SCH_YES_OPTIMUM,,CLGSETP_SCH_YES_OPTIMUM,;
+
+Sizing:Parameters,1.25,1.15;
+
+HVACTemplate:Zone:VAV,Perim_S,VAV_Floor,Office_Tstat,autosize,,,Constant,0.3,,,Flow/Area,0,0.000431773,0,Electric,,Reverse,,,35;
+
+HVACTemplate:Zone:VAV,Perim_E,VAV_Floor,Office_Tstat,autosize,,,Constant,0.3,,,Flow/Area,0,0.000431773,0,Electric,,Reverse,,,35;
+
+HVACTemplate:Zone:VAV,Perim_N,VAV_Floor,Office_Tstat,autosize,,,Constant,0.3,,,Flow/Area,0,0.000431773,0,Electric,,Reverse,,,35;
+
+HVACTemplate:Zone:VAV,Perim_W,VAV_Floor,Office_Tstat,autosize,,,Constant,0.3,,,Flow/Area,0,0.000431773,0,Electric,,Reverse,,,35;
+
+HVACTemplate:Zone:VAV,Core,VAV_Floor,Office_Tstat,autosize,,,Constant,0.3,,,Flow/Area,0,0.000431773,0,Electric,,Reverse,,,35;
+
+HVACTemplate:System:VAV,VAV_Floor,HVACOperationSchd,autosize,,0.6084,1314.72,0.936,1.0,ChilledWater,,SAT_Sched,12.8,None,,,,,,None,,,,,,autosize,autosize,FixedMinimum,,NoEconomizer,NoLockout,,,,,,,DrawThrough,VariableSpeedMotor,CycleOnAny,,None,,,None,None,None,,,None,,,,,,NonCoincident,No;
+
+HVACTemplate:Plant:ChilledWaterLoop,CHW_Loop,,Intermittent,Default,,,6.67,ConstantPrimaryVariableSecondary,44834,134284,Default,,SpecifiedSetpoint,,29.4,179352,None,,,,,SinglePump,SinglePump,SinglePump,Yes,No,Yes,No,Water,5.56,,SequentialLoad,SequentialLoad;
+
+HVACTemplate:Plant:Chiller,Chiller_1,ElectricReciprocatingChiller,autosize,2.96,AirCooled,1,1.0,0.1,1.0,1.0,0.25;
+
+Output:VariableDictionary,IDF;
+Output:SQLite,SimpleAndTabular;
+
+OutputControl:Table:Style,HTML;
+
+Output:Table:SummaryReports,AllSummary;
+
+Output:Table:Monthly,ZoneCoolingSummaryMonthly,2,Zone Air System Sensible Cooling Energy,SumOrAverage,Zone Air System Sensible Cooling Rate,Maximum;
+
+Output:Meter:MeterFileOnly,Electricity:Facility,Hourly;
+
+Output:Meter:MeterFileOnly,Cooling:Electricity,Hourly;
+
+Output:Meter:MeterFileOnly,Fans:Electricity,Hourly;
+
+Output:Variable,*,Zone Air Temperature,Hourly;
+
+Output:Variable,*,Zone Air System Sensible Cooling Rate,Hourly;
+
+Output:Variable,*,Zone Air System Latent Cooling Rate,Hourly;
+
+Output:Variable,*,Surface Outside Face Temperature,Hourly;
+
+Output:Variable,*,Surface Inside Face Conduction Heat Transfer Rate per Area,Hourly;
+
+Output:Variable,*,Surface Window Transmitted Solar Radiation Rate,Hourly;
+
+Output:Variable,*,Surface Outside Face Incident Solar Radiation Rate per Area,Hourly;
+
+Output:Variable,*,Daylighting Lighting Power Multiplier,Hourly;
+
+Output:Variable,*,Chiller COP,Hourly;
+
+Output:Variable,*,Site Outdoor Air Drybulb Temperature,Hourly;
+
+Output:Diagnostics,DisplayExtraWarnings;

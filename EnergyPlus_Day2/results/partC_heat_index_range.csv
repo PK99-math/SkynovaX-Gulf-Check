@@ -1,0 +1,13 @@
+tower,era,place,T_max_C,HI_max_x1_C,category_x1,HI_max_x10_C,category_x10,RH_max_x1,RH_max_x10
+residential,existing,typical floor,34.5,62.6,Extreme danger,39.3,Extreme caution,100.0,63.6
+residential,existing,top floor,36.3,69.3,Extreme danger,54.9,Extreme danger,99.3,83.0
+residential,new,typical floor,31.5,49.7,Danger,33.0,Extreme caution,100.0,55.7
+residential,new,top floor,32.6,60.5,Extreme danger,42.1,Danger,100.0,78.6
+skynovax,existing,typical floor,35.9,62.6,Extreme danger,36.3,Extreme caution,100.0,53.3
+skynovax,existing,top floor,36.9,72.6,Extreme danger,40.9,Danger,100.0,67.7
+skynovax,new,typical floor,32.8,48.6,Danger,31.3,Caution,100.0,50.5
+skynovax,new,top floor,33.3,61.8,Extreme danger,33.1,Extreme caution,100.0,61.8
+slender_glass,existing,typical floor,41.2,71.6,Extreme danger,42.9,Danger,100.0,48.9
+slender_glass,existing,top floor,41.2,77.9,Extreme danger,47.0,Danger,100.0,63.7
+slender_glass,new,typical floor,36.4,56.6,Extreme danger,35.2,Extreme caution,98.4,46.8
+slender_glass,new,top floor,36.3,68.2,Extreme danger,36.6,Extreme caution,100.0,58.1

@@ -1,0 +1,10 @@
+tower,quantile,saving_GWh,tCO2_lowGF,tCO2_midGF,tCO2_highGF
+residential,P5,0.1363,64.72,77.39,122.9
+residential,P50,0.1951,92.67,110.8,176
+residential,P95,0.4167,197.9,236.7,375.9
+skynovax,P5,1.295,615.2,735.6,1168
+skynovax,P50,2.324,1104,1320,2096
+skynovax,P95,3.76,1786,2136,3392
+slender_glass,P5,0.2969,141,168.7,267.8
+slender_glass,P50,0.6488,308.2,368.5,585.2
+slender_glass,P95,1.004,477,570.3,905.7

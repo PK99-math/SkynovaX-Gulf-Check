@@ -1,0 +1,76 @@
+model,grouping,group,n,MAE,bias
+straight line (adopted),all,all,372,1.0032772052661068,0.035295829998881444
+straight line (adopted),air system,cooling-only,192,1.231039326168963,0.1666243049785845
+straight line (adopted),air system,electric reheat,180,0.7603309429697274,-0.10478787664613515
+straight line (adopted),base unmet cooling hours,150-300 h,221,1.0096103601354411,0.03479108928659153
+straight line (adopted),base unmet cooling hours,>300 h,104,1.0628658512353415,-0.06064962919028511
+straight line (adopted),base unmet cooling hours,<=150 h,47,0.8416421753315697,0.2499740311284431
+straight line (adopted),city,Dubai,60,1.0919156853426666,0.03483676346137203
+straight line (adopted),city,Muscat,64,0.8004170031553752,0.20270154039415636
+straight line (adopted),city,Bahrain,64,1.2294691073081057,-0.24003382079219354
+straight line (adopted),city,Riyadh,64,0.9890837753667028,-0.12699998923043965
+straight line (adopted),city,Kuwait,62,0.9138976375594857,0.1521227457865418
+straight line (adopted),city,Doha,58,0.9970422933898605,0.20906030981652593
+straight line (adopted),climate,today,186,0.9008523717048983,0.017005868535159292
+straight line (adopted),climate,future,186,1.1057020388273155,0.053585791462603546
+straight line (adopted),floor plate,middle third,124,0.8297629325595368,0.34630008384007627
+straight line (adopted),floor plate,small third,124,1.4485797694506544,-0.553440092146991
+straight line (adopted),floor plate,large third,124,0.7314889137881294,0.313027498303559
+straight line (adopted),glass change (dSHGC x glass share),middle third,124,0.7569454483274719,-0.157653114989061
+straight line (adopted),glass change (dSHGC x glass share),large third,124,1.1606180749286552,-0.6137403845437915
+straight line (adopted),glass change (dSHGC x glass share),small third,124,1.092268092542194,0.8772809895294967
+straight line (adopted),building energy use (EUI),low third,124,0.7578288361333717,0.2949710206486183
+straight line (adopted),building energy use (EUI),high third,124,1.383867013793866,-0.270127723696375
+straight line (adopted),building energy use (EUI),middle third,124,0.868135765871083,0.08104419304440111
+straight line (adopted),sample,original 150 buildings,300,0.9890783591378348,0.07380846575518984
+straight line (adopted),sample,active-learning buildings,72,1.0624390641339074,-0.12517348565240347
+hybrid neural net (best that obeys physics),all,all,372,0.6286338185829458,-0.014298268899882534
+hybrid neural net (best that obeys physics),air system,cooling-only,192,0.6015462855228405,-0.03171173769179514
+hybrid neural net (best that obeys physics),air system,electric reheat,180,0.6575271871803914,0.004276097811490947
+hybrid neural net (best that obeys physics),base unmet cooling hours,150-300 h,221,0.6099377542417327,-0.019651245629897326
+hybrid neural net (best that obeys physics),base unmet cooling hours,>300 h,104,0.650614251578538,0.008506723281804544
+hybrid neural net (best that obeys physics),base unmet cooling hours,<=150 h,47,0.6679075459843599,-0.039589999316099175
+hybrid neural net (best that obeys physics),city,Dubai,60,0.5278344918926163,-0.10133675099703095
+hybrid neural net (best that obeys physics),city,Muscat,64,0.41780661470349334,0.05648601282370303
+hybrid neural net (best that obeys physics),city,Bahrain,64,0.6262556157942984,-0.06821193128180694
+hybrid neural net (best that obeys physics),city,Riyadh,64,0.7701238263808967,-0.12085689748473766
+hybrid neural net (best that obeys physics),city,Kuwait,62,0.8744306954179587,-0.046449520974323116
+hybrid neural net (best that obeys physics),city,Doha,58,0.5492948317784369,0.20907619913474923
+hybrid neural net (best that obeys physics),climate,today,186,0.6402787059656585,-0.024820501840273474
+hybrid neural net (best that obeys physics),climate,future,186,0.6169889312002331,-0.0037760359594915605
+hybrid neural net (best that obeys physics),floor plate,middle third,124,0.5732728551779662,-0.159617773375411
+hybrid neural net (best that obeys physics),floor plate,small third,124,0.7739516601741842,-0.027883754536748115
+hybrid neural net (best that obeys physics),floor plate,large third,124,0.5386769403966868,0.1446067212125116
+hybrid neural net (best that obeys physics),glass change (dSHGC x glass share),middle third,124,0.4646112663574136,-0.20414149719135036
+hybrid neural net (best that obeys physics),glass change (dSHGC x glass share),large third,124,0.8352630413715264,-0.19995409066854672
+hybrid neural net (best that obeys physics),glass change (dSHGC x glass share),small third,124,0.5860271480198973,0.36120078116024956
+hybrid neural net (best that obeys physics),building energy use (EUI),low third,124,0.5738281869330885,0.06142632402046372
+hybrid neural net (best that obeys physics),building energy use (EUI),high third,124,0.7180516527332227,0.07891567100760044
+hybrid neural net (best that obeys physics),building energy use (EUI),middle third,124,0.5940216160825262,-0.18323680172771173
+hybrid neural net (best that obeys physics),sample,original 150 buildings,300,0.6214653739155847,-0.006375782737498478
+hybrid neural net (best that obeys physics),sample,active-learning buildings,72,0.6585023380302838,-0.04730862790981597
+Gaussian process (most accurate),all,all,372,0.4129599017564869,0.0255910812992211
+Gaussian process (most accurate),air system,cooling-only,192,0.3951118632027108,-0.0005469960982988654
+Gaussian process (most accurate),air system,electric reheat,180,0.43199780954718137,0.05347169718990905
+Gaussian process (most accurate),base unmet cooling hours,150-300 h,221,0.41398101090229034,0.02905184153773572
+Gaussian process (most accurate),base unmet cooling hours,>300 h,104,0.39420580171347086,-0.014293514673709843
+Gaussian process (most accurate),base unmet cooling hours,<=150 h,47,0.44965695033629766,0.09757342105396759
+Gaussian process (most accurate),city,Dubai,60,0.4604586648572158,-0.01190018270940404
+Gaussian process (most accurate),city,Muscat,64,0.48714313367586615,0.06091101299640887
+Gaussian process (most accurate),city,Bahrain,64,0.47409267074230277,-0.012994046048741353
+Gaussian process (most accurate),city,Riyadh,64,0.33214466133966053,-0.02555193848147737
+Gaussian process (most accurate),city,Kuwait,62,0.408620383541025,0.0444128123634797
+Gaussian process (most accurate),city,Doha,58,0.3083232754126816,0.1042920175431479
+Gaussian process (most accurate),climate,today,186,0.3888302694314287,0.028559547893290533
+Gaussian process (most accurate),climate,future,186,0.437089534081545,0.02262261470515167
+Gaussian process (most accurate),floor plate,middle third,124,0.3304615315720096,-0.06492273994120963
+Gaussian process (most accurate),floor plate,small third,124,0.5351772206660826,0.11807352834725143
+Gaussian process (most accurate),floor plate,large third,124,0.37324095303136834,0.023622455491621504
+Gaussian process (most accurate),glass change (dSHGC x glass share),middle third,124,0.4098944402785187,-0.04715349122300598
+Gaussian process (most accurate),glass change (dSHGC x glass share),large third,124,0.4631977316050876,0.057680725172702486
+Gaussian process (most accurate),glass change (dSHGC x glass share),small third,124,0.3657875333858541,0.06624600994796677
+Gaussian process (most accurate),building energy use (EUI),low third,124,0.41166582954697917,0.06438043485696109
+Gaussian process (most accurate),building energy use (EUI),high third,124,0.4748965274168967,0.05263189954565308
+Gaussian process (most accurate),building energy use (EUI),middle third,124,0.3523173483055847,-0.04023909050495087
+Gaussian process (most accurate),sample,original 150 buildings,300,0.3898262389488505,0.04668458937014013
+Gaussian process (most accurate),sample,active-learning buildings,72,0.5093501634549715,-0.06229853566294155

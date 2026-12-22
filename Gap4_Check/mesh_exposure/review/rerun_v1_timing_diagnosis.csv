@@ -1,0 +1,7 @@
+timing,sky,N_diff_pct,E_diff_pct,S_diff_pct,W_diff_pct,all_four_diff_pct
+A run-1 (label - 30 min),isotropic,0.44,23.08,-0.34,-19.48,0.01
+A run-1 (label - 30 min),perez,-7.67,32.45,4.74,-16.96,3.68
+B fixed (label + 30 min),isotropic,-0.02,-0.02,0.0,-0.01,-0.01
+B fixed (label + 30 min),perez,-7.95,4.46,5.37,8.07,4.19
+C Part 0 (file hour - 0.5),isotropic,-0.02,-0.02,0.0,-0.01,-0.01
+C Part 0 (file hour - 0.5),perez,-7.95,4.46,5.37,8.07,4.19

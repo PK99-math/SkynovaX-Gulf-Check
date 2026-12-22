@@ -1,0 +1,4 @@
+case,amine_capacity_kg_per_kg,sorbent_needed_per_panel_kg,panel_density_needed_kg_m3,foam_density_kg_m3,CO2_a_foam_panel_can_hold_kg,share_of_claim_pct
+bad,0.1,400.0,2000.0,50.0,1.0,2.5
+likely,0.18,222.22,1111.11,100.0,3.6,9.0
+good,0.26,150.94,754.72,200.0,10.6,26.5

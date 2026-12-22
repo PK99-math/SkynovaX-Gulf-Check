@@ -1,0 +1,6 @@
+building,EUI,unit,source
+"Saudi office (measured, 2019)",232.4,kWh/m2/yr electricity,Buildings 2022 12(11):1900 doi:10.3390/buildings12111900
+Saudi office (study cited in same paper),315,kWh/m2/yr,"same paper, ref [21]"
+UAE office (study cited in same paper),252.5,kWh/m2/yr,"same paper, ref [25]"
+Kuwait office buildings (local practical range),315-410,kWh/m2/yr,"ResearchGate 316738614 (Kuwait existing building study), citing ref [18]"
+"Qatar compound villas (measured, residential)",119-161,kWh/m2/yr,Sustainability 2024 16:9569 doi:10.3390/su16219569

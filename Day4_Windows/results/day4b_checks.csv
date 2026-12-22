@@ -1,0 +1,9 @@
+check,value,must_reach,pass,if_fails,note
+Accuracy on unseen buildings: R2,0.7617131532342892,>= 0.95,FAIL,more runs (active learning); still failing -> no surrogate results used,mean of 3 repeats; worst repeat 0.754; 95 % interval 0.710-0.804
+Accuracy on unseen buildings: mean error (points),1.0105336130981104,<= 0.3,FAIL,same,mean of 3 repeats; best/worst repeat 1.003/1.024; 95 % interval 0.899-1.122
+Leave-one-city-out mean error (points),1.0215921862589217,<= 0.5,FAIL,model reported for seen cities only,
+Beats linear baseline (error vs linear),1.0,<= 0.70,FAIL,simpler model used,
+"Physics rules broken (steps), adopted model",0.0,= 0,PASS,constrained model adopted; all rates reported,
+90 % interval coverage (%),91.0394265232975,85-95,PASS,"recalibrated, stated",
+Learning curve: error falls (MAE 100 % / MAE 25 %),0.7364000929374752,<= 0.75,PASS,more runs,
+Learning curve: flattens (last step improves < 10 %),0.9410908943343812,>= 0.90,PASS,more runs,

@@ -1,0 +1,18 @@
+id,low,likely,high,unit,kind,source,note
+tariff_commercial_above_5000kWh,32.0,32.0,32.0,fils/kWh,SOURCE,"EWA tariff page https://www.ewa.bh/en/tariff (non-domestic/commercial, 2026)","first 5,000 kWh/month at 22 fils - negligible for a tower"
+tariff_commercial_2025,29.0,29.0,29.0,fils/kWh,SOURCE,News of Bahrain 29 Dec 2025: non-subsidised rate rises 29 -> 32 fils from Jan 2026,for comparison
+ewa_cost_generation,21.7,21.7,21.7,fils/kWh,SOURCE,Minister Humaidan via GDN Online / News of Bahrain (2024): purchase cost 21.7 fils/kWh,
+ewa_cost_transmission_distribution,7.5,7.5,7.5,fils/kWh,SOURCE,same: +7.5 fils/kWh for transmission and distribution,
+ewa_full_cost_of_supply,29.2,29.2,29.2,fils/kWh,SOURCE,"21.7 + 7.5 (EWA, 2023-24); total sector cost BD550.8m in 2024 (GDN Online 1392671)","cost to the country, with Bahrain gas at its domestic price"
+economic_cost_of_electricity,29.2,32.0,40.0,fils/kWh,ASSUMPTION,low = EWA cost of supply; likely = tariff; high = ASSUMPTION +~35% if gas were valued at export/import prices,no published unsubsidised value found
+usd_per_bhd,2.6596,2.6596,2.6596,USD/BHD,SOURCE,fixed peg 1 USD = 0.376 BHD (Central Bank of Bahrain),
+film_cost_exterior_spectrally_selective,8.0,12.9,15.05,USD/ft2 installed,SOURCE,"likely: GSA/LBNL 2025 field test of 3M Prestige 40 Exterior, $12.90/ft2 installed (US, excl. lifts/cranes); low/high: Architect magazine $8-14/ft2 high-end films (+$1.15 exterior premium, GSA)","US prices; local Bahrain quote PENDING (Pratham, call Sunday)"
+film_cost_interior_spectrally_selective,8.0,11.85,14.0,USD/ft2 installed,SOURCE,"likely: GSA/LBNL 2025, interior film $11.85/ft2; range Architect magazine $8-14/ft2",US prices
+film_cost_interior_reflective_standard,4.0,5.0,6.0,USD/ft2 installed,SOURCE,Buildings.com: standard window film $4-6/ft2 installed,US prices
+film_lifetime_interior,10.0,15.0,15.0,years,SOURCE,3M Prestige commercial warranty 15 years; GSA uses 15-year technology lifespan; low = ASSUMPTION,
+film_lifetime_exterior,7.0,10.0,15.0,years,ASSUMPTION,15-year GSA lifespan is for Denver; Gulf sun and dust are harsher on exterior films - ASSUMPTION 10 (7-15),
+new_glass_cost,300.0,500.0,1000.0,USD/m2 installed,ASSUMPTION,"NO reliable source found for replacing insulating glass units in an occupied tower; curtain-wall replacement is $75-200/ft2 (latestcost.com, low-quality source)",ask a Bahrain glazing contractor
+new_glass_lifetime,20.0,25.0,30.0,years,ASSUMPTION,typical insulating-glass seal life,
+discount_rate,3.0,6.0,10.0,%/yr,ASSUMPTION,real discount rate for payback/NPV,
+grid_factor_bahrain,0.475,0.568,0.902,kg CO2/kWh,SOURCE,"low: IFI Dataset of Default Grid Factors v2.0 (2019), Bahrain 475 g/kWh (energy-efficiency column); likely: 0.568 = Bahrain BTR1 (UNFCCC 2025) Figure 24, 2022 gas use 0.285 million Nm3/GWh x 35.5 MJ/Nm3 (ASSUMPTION) x IPCC 56.1 g CO2/MJ (results/grid_factor_bahrain_from_btr1.csv, range 0.507-0.636); high: Ember via Our World in Data 2024, 902 g CO2e/kWh LIFECYCLE","doc 00 used 0.902 (Ember lifecycle, top end). Bahrain official data give about 0.57 at the plant in 2022. Report all three."
+grid_factor_inventory_check,13730.0,,,Gg CO2e (2022),SOURCE,"Bahrain BTR1 (UNFCCC 2025) Table 4: energy industries 1.A.1 = 13,729.5 Gg CO2e in 2022 (includes the refinery, excludes Alba own power)",cannot be turned into g/kWh without official generation data

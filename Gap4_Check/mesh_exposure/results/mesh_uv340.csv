@@ -1,0 +1,25 @@
+aerosol,orientation,tilt_case,tilt,uv340_dose_Wh_m2nm_year,peak_W_m2nm,test_dose_Wh_m2nm,test_equals_days_of_bahrain_sun,days_if_1000h_continuous_0p89,days_if_1000h_continuous_0p35_xenon
+weather file,N,bad,45.0,845.7,0.487,593.3,256.1,384.1,151.1
+weather file,N,likely,40.0,874.9,0.442,593.3,247.5,371.3,146.0
+weather file,N,good,35.0,900.1,0.467,593.3,240.6,360.9,141.9
+weather file,E,bad,45.0,984.6,0.494,593.3,219.9,329.9,129.7
+weather file,E,likely,40.0,1013.4,0.511,593.3,213.7,320.6,126.1
+weather file,E,good,35.0,1038.8,0.524,593.3,208.5,312.7,123.0
+weather file,S,bad,45.0,1089.8,0.528,593.3,198.7,298.1,117.2
+weather file,S,likely,40.0,1114.7,0.538,593.3,194.3,291.4,114.6
+weather file,S,good,35.0,1133.9,0.549,593.3,191.0,286.5,112.7
+weather file,W,bad,45.0,983.0,0.515,593.3,220.3,330.5,130.0
+weather file,W,likely,40.0,1011.0,0.524,593.3,214.2,321.3,126.4
+weather file,W,good,35.0,1036.6,0.534,593.3,208.9,313.4,123.2
+dusty (sensitivity),N,bad,45.0,697.1,0.389,593.3,310.7,466.0,183.3
+dusty (sensitivity),N,likely,40.0,740.8,0.411,593.3,292.3,438.5,172.5
+dusty (sensitivity),N,good,35.0,789.0,0.432,593.3,274.5,411.7,161.9
+dusty (sensitivity),E,bad,45.0,812.7,0.442,593.3,266.5,399.7,157.2
+dusty (sensitivity),E,likely,40.0,843.8,0.456,593.3,256.7,385.0,151.4
+dusty (sensitivity),E,good,35.0,873.2,0.468,593.3,248.0,372.0,146.3
+dusty (sensitivity),S,bad,45.0,953.4,0.457,593.3,227.2,340.7,134.0
+dusty (sensitivity),S,likely,40.0,977.5,0.469,593.3,221.5,332.3,130.7
+dusty (sensitivity),S,good,35.0,997.1,0.48,593.3,217.2,325.8,128.1
+dusty (sensitivity),W,bad,45.0,841.8,0.455,593.3,257.3,385.9,151.8
+dusty (sensitivity),W,likely,40.0,873.9,0.47,593.3,247.8,371.7,146.2
+dusty (sensitivity),W,good,35.0,902.7,0.483,593.3,239.9,359.9,141.5

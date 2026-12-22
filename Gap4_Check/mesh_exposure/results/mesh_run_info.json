@@ -1,0 +1,29 @@
+{
+ "METHOD": {
+  "sky_model": "Perez (pvlib get_total_irradiance)",
+  "ground_albedo": 0.2,
+  "times": "weather hour N covers N-1..N; pvlib labels it N-1 (start) -> sun position at label + 30 min (mid-hour)",
+  "uv_method": "SPECTRL2 clear-sky spectrum gives the 340-nm share of plane-of-array sun each hour; x measured-sky POA (Perez)",
+  "pw_source": "Gueymard 1994 (pvlib gueymard94_pw) from air temperature and humidity (file precipitable-water field unreliable)",
+  "ozone_atm_cm": 0.3,
+  "aod_cases": {
+   "weather file": null,
+   "dusty (sensitivity)": 0.5
+  },
+  "wire_axis": "horizontal wires in the tilted mesh: half of the wire surface faces the sky, half the ground (both cases)",
+  "shortwave_on_wire": "absorbed = alpha x POA / pi per unit wire surface (projected / surface area of a cylinder)",
+  "longwave": "sky from the file horizontal infrared (IR_h); ground at air temperature; wire sees 0.5 sky + 0.5 ground",
+  "convection": "Churchill-Bernstein (1977) cylinder; air k 0.0263 W/m.K, nu 1.6e-5 m2/s, Pr 0.71; speed floor 0.2 m/s",
+  "latent_heat": "condensation heat on the wire ignored for its temperature (thin films; first order)",
+  "plate_validation": "flat condenser 30 deg, emissivity 0.95, back insulated, h = 5.7 + 3.8 V (McAdams), sky view (1+cos)/2",
+  "dew_night": "a night (sun below horizon) counts if the surface is at or below the dew point for >= 1 hour",
+  "wash": "Monte Carlo 10,000 years: rain days per month ~ Poisson(normal), on random days; a rain day washes the salt",
+  "salt_capture": "mesh catches the wet-candle chloride deposition rate x 1 (ASSUMPTION); 1 mg/m2 = 0.1 ug/cm2",
+  "w15_rule": "Rule B (Pratham 15 Dec 20:11): for the likely wire, each case \"survives\" if median time to failure > 25 yr and P(fail within 25 yr) < 0.10, \"fails\" if median < 15 yr. RIGHT if BOTH cases survive, WRONG if BOTH fail, otherwise PARTLY. Both cases always reported. (Replaces a draft threshold rule on salt dose, which was not from a source.)",
+  "mc_draws": 10000,
+  "seed": 20261215
+ },
+ "pvlib": "0.16.1",
+ "numpy": "1.26.4",
+ "pandas": "2.1.4"
+}

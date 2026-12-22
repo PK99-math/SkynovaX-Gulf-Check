@@ -1,0 +1,3 @@
+model,median_longest_dry_days,p90_days,likely_dose_ug_cm2_median,likely_dose_p90
+"Poisson count, random days (as script)",205.0,243.0,369.0,437.4
+daily Bernoulli (different model),204.0,242.0,367.2,435.6

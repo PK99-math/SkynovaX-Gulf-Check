@@ -1,0 +1,7 @@
+city,comparison,DNI_kWh_m2,DHI_kWh_m2,mean_sky_IR_W_m2,mean_DB_C,JJA_mean_DB_C,JJA_mean_daily_max_C,max_DB_C,mean_dewpoint_C,JJA_mean_w_g_per_kg,CDD18_3,GHI_kWh_m2,hours_above_46_11C
+Bahrain,FWG present-day minus TMYx 2011-2025,-258.971,250.916,55.393,0.000,0.000,0.000,0.000,0.004,0.009,0.000,0.000,0
+Doha,FWG present-day minus TMYx 2011-2025,-199.532,214.592,47.720,0.000,0.000,0.000,0.000,0.001,0.003,0.000,0.000,0
+Dubai,FWG present-day minus TMYx 2011-2025,-251.617,213.502,40.652,0.000,0.000,0.000,0.000,0.010,0.015,0.000,0.000,0
+Kuwait,FWG present-day minus TMYx 2011-2025,-211.148,198.242,35.395,0.000,0.000,0.000,0.000,0.025,0.009,0.000,0.000,0
+Muscat,FWG present-day minus TMYx 2011-2025,-262.859,251.288,42.607,0.000,0.000,0.000,0.000,0.002,0.010,0.000,0.000,0
+Riyadh,FWG present-day minus TMYx 2011-2025,-137.455,156.648,11.633,0.000,0.000,0.000,0.000,0.032,0.010,0.000,0.000,0

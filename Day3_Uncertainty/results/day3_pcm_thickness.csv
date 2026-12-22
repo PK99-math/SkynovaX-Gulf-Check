@@ -1,0 +1,10 @@
+pcm_position,melting_range_C,thickness_mm,grid,saved_GWh,saved_pct_electricity,summer_aft_cut_pct,pcm_full_cycle_pct_MayOct,pcm_stuck_melted_pct_MayOct
+inner,22-26,10,normal (3),0.0737,0.0531,0.0801,0.0,87.7717
+inner,22-26,20,normal (3),0.0567,0.0408,0.1312,0.0,89.538
+inner,25-29,10,normal (3),0.3028,0.2181,0.0771,0.0,0.0
+inner,25-29,20,fine (0.5),0.4017,0.2892,0.0854,0.0,0.0
+inner,25-29,20,normal (3),0.3921,0.2824,0.0638,0.0,0.0
+outer,22-26,10,normal (3),0.0199,0.0143,0.0223,1.087,96.4674
+outer,22-26,20,normal (3),0.0125,0.009,0.0337,0.5435,96.7391
+outer,25-29,10,normal (3),0.0144,0.0104,0.0223,1.4946,82.2011
+outer,25-29,20,normal (3),0.0162,0.0117,0.0337,1.4946,85.462

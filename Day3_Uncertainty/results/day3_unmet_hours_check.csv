@@ -1,0 +1,7 @@
+tower,samples,n,saved_pct_P5,saved_pct_P50,saved_pct_P95
+residential,all samples,30,2.337,3.632,6.751
+residential,only samples with <= 300 unmet h,19,2.718,4.207,7.247
+skynovax,all samples,120,0.92,1.59,2.646
+skynovax,only samples with <= 300 unmet h,120,0.92,1.59,2.646
+slender_glass,all samples,50,2.276,4.415,7.36
+slender_glass,only samples with <= 300 unmet h,50,2.276,4.415,7.36

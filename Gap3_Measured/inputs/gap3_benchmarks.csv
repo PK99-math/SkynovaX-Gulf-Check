@@ -1,0 +1,14 @@
+building,floors,area_m2,EUI_kWh_m2_yr,measured,source,note
+"Office - Government, Kuwait City",24,33000,424,yes (annual electricity),"Al-Anzi (2007), Table 5 in M. Krarti (2014), UN-ESCWA case study: Kuwait, Analysis of economical and environmental benefits of promoting energy efficiency in buildings",conditioned area
+"Multi-use - Private, Kuwait City",19,29519,293,yes,same,
+"Office - Private, Kuwait City",12,16855,251,yes,same,
+"Bank HQ - Private, Kuwait City",10,22695,234,yes,same,
+"Bank HQ - Private, Kuwait City",32,13310,632,yes,same,
+"Office - Private, Kuwait City",20,11545,403,yes,same,
+"Office - Government, Kuwait City",10,31267,432,yes,same,
+"Office - Government, Kuwait City",6,13238,404,yes,same,
+"Office - Private, Kuwait City",18,46230,372,yes,same,
+"Saudi office (2019)",,,232.4,yes,"Buildings 2022, 12(11):1900, doi:10.3390/buildings12111900",already in Day4_Windows/inputs/benchmarks_measured.csv
+"Typical UAE office (model)",,,257.1,"model checked against 4 measured offices, within 5.4 %","Sustainability 2018, 10(5):1404, doi:10.3390/su10051404",site electricity
+"10 Qatar commercial buildings (average)",,,181,"no - simulated baseline","Buildings 2015, 5(2):700, doi:10.3390/buildings5020700",context only
+"Typical US high-rise office",,,375,"survey (1996)","Todesco (1996), quoted in Krarti (2014)",context only

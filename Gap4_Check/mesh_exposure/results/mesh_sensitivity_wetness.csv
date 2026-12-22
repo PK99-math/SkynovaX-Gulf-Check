@@ -1,0 +1,12 @@
+input,side,value,dew_on_wire_h,mgcl2_liquid_h,nacl_liquid_h
+(all likely),likely,,0,8760,1789
+tilt,bad,45.0,0,8760,1793
+tilt,good,35.0,0,8760,1782
+D,bad,0.1,0,8760,1787
+D,good,0.25,0,8760,1788
+wf,bad,0.3,0,8760,1790
+wf,good,1.2,0,8760,1787
+a,bad,0.6,0,8760,1777
+a,good,0.4,0,8760,1799
+e,bad,0.9,0,8760,1819
+e,good,0.3,0,8760,1764

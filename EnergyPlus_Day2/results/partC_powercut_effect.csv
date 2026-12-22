@@ -1,0 +1,127 @@
+tower,era,layer,place,change_T_after_4h,change_T_after_8h,change_T_max,change_HI_max,change_h_danger
+residential,existing,check_humidity_cap10,typical floor,0.0,-0.1,0.0,-23.3,-7
+residential,existing,check_humidity_cap10,top floor,0.0,0.0,0.0,-14.4,-1
+residential,existing,check_humidity_cap10,typical floor core,0.0,0.0,0.0,0.0,0
+residential,existing,coat_roof_new,typical floor,0.0,0.0,0.0,0.0,0
+residential,existing,coat_roof_new,top floor,-0.3,-0.4,-0.4,-0.6,0
+residential,existing,coat_roof_new,typical floor core,0.0,0.0,0.0,0.0,0
+residential,existing,coat_walls_new,typical floor,0.0,-0.3,-0.1,-0.2,0
+residential,existing,coat_walls_new,top floor,0.0,-0.1,-0.1,-0.1,0
+residential,existing,coat_walls_new,typical floor core,0.0,-0.1,-0.1,-0.1,0
+residential,existing,full_stack_new,typical floor,-1.0,-1.2,-1.3,-2.3,0
+residential,existing,full_stack_new,top floor,-1.2,-1.2,-1.4,-1.9,0
+residential,existing,full_stack_new,typical floor core,-0.1,-0.2,-0.2,-0.3,0
+residential,existing,pcm_inner,typical floor,-0.1,-0.1,-0.1,-0.2,0
+residential,existing,pcm_inner,top floor,-0.1,0.0,-0.1,-0.2,0
+residential,existing,pcm_inner,typical floor core,0.0,0.0,0.0,-0.1,0
+residential,existing,pcm_outer,typical floor,0.1,0.0,0.1,0.1,0
+residential,existing,pcm_outer,top floor,0.0,0.1,0.1,0.0,0
+residential,existing,pcm_outer,typical floor core,0.0,0.0,0.0,0.0,0
+residential,existing,window_upgrade,typical floor,-0.9,-1.0,-1.2,-2.1,0
+residential,existing,window_upgrade,top floor,-0.8,-0.6,-0.9,-1.3,0
+residential,existing,window_upgrade,typical floor core,-0.1,-0.2,-0.2,-0.3,0
+residential,new,check_humidity_cap10,typical floor,0.0,0.0,0.0,-16.7,-5
+residential,new,check_humidity_cap10,top floor,0.0,0.0,0.0,-18.4,-3
+residential,new,check_humidity_cap10,typical floor core,0.0,0.0,0.0,0.1,0
+residential,new,coat_roof_new,typical floor,0.0,0.0,0.0,0.0,0
+residential,new,coat_roof_new,top floor,-0.1,-0.1,-0.1,-0.4,0
+residential,new,coat_roof_new,typical floor core,0.0,0.0,0.0,0.0,0
+residential,new,coat_walls_new,typical floor,-0.1,-0.2,-0.1,-0.3,0
+residential,new,coat_walls_new,top floor,0.0,-0.1,-0.1,-0.4,0
+residential,new,coat_walls_new,typical floor core,0.0,-0.1,-0.1,0.0,0
+residential,new,full_stack_new,typical floor,-0.7,-0.7,-0.8,-1.9,0
+residential,new,full_stack_new,top floor,-0.6,-0.6,-0.7,-3.7,0
+residential,new,full_stack_new,typical floor core,-0.1,-0.1,-0.1,-0.1,0
+residential,new,pcm_inner,typical floor,-0.1,-0.1,-0.1,-0.3,0
+residential,new,pcm_inner,top floor,-0.1,-0.1,-0.1,-0.5,0
+residential,new,pcm_inner,typical floor core,0.0,0.0,0.0,0.0,0
+residential,new,pcm_outer,typical floor,0.0,0.0,0.1,0.1,0
+residential,new,pcm_outer,top floor,0.0,0.0,0.1,0.2,0
+residential,new,pcm_outer,typical floor core,0.0,0.0,0.0,0.0,0
+residential,new,window_upgrade,typical floor,-0.6,-0.6,-0.7,-1.8,0
+residential,new,window_upgrade,top floor,-0.5,-0.4,-0.6,-3.0,0
+residential,new,window_upgrade,typical floor core,0.0,-0.1,-0.1,-0.1,0
+skynovax,existing,check_humidity_cap10,typical floor,-0.9,-0.7,-0.8,-26.3,-6
+skynovax,existing,check_humidity_cap10,top floor,-1.3,-1.2,-1.3,-31.7,-4
+skynovax,existing,check_humidity_cap10,typical floor core,-0.5,-0.6,-0.6,-1.1,0
+skynovax,existing,coat_roof_new,typical floor,0.0,0.0,0.1,0.0,0
+skynovax,existing,coat_roof_new,top floor,-0.3,-0.5,-0.4,-0.6,0
+skynovax,existing,coat_roof_new,typical floor core,0.0,0.0,0.0,0.0,0
+skynovax,existing,coat_walls_new,typical floor,-0.1,-0.2,-0.1,-0.2,0
+skynovax,existing,coat_walls_new,top floor,0.0,-0.2,-0.2,-0.2,0
+skynovax,existing,coat_walls_new,typical floor core,0.1,0.0,0.0,0.0,0
+skynovax,existing,full_stack_new,typical floor,-1.6,-1.6,-1.9,-3.9,0
+skynovax,existing,full_stack_new,top floor,-1.6,-1.6,-2.1,-3.3,0
+skynovax,existing,full_stack_new,typical floor core,0.1,0.0,0.0,0.0,0
+skynovax,existing,pcm_inner,typical floor,-0.3,-0.1,-0.2,-0.4,0
+skynovax,existing,pcm_inner,top floor,-0.2,-0.1,-0.2,-0.3,0
+skynovax,existing,pcm_inner,typical floor core,0.0,0.0,0.0,0.0,0
+skynovax,existing,pcm_outer,typical floor,0.0,0.1,0.2,0.2,0
+skynovax,existing,pcm_outer,top floor,0.0,0.1,0.0,0.0,0
+skynovax,existing,pcm_outer,typical floor core,0.1,0.0,0.0,0.0,0
+skynovax,existing,window_upgrade,typical floor,-1.5,-1.4,-1.8,-3.6,0
+skynovax,existing,window_upgrade,top floor,-1.3,-1.1,-1.7,-2.6,0
+skynovax,existing,window_upgrade,typical floor core,0.0,0.0,0.0,0.0,0
+skynovax,new,check_humidity_cap10,typical floor,-1.6,-1.4,-1.5,-17.3,-5
+skynovax,new,check_humidity_cap10,top floor,-2.0,-1.9,-2.0,-28.7,-6
+skynovax,new,check_humidity_cap10,typical floor core,-1.0,-1.0,-1.0,-1.6,0
+skynovax,new,coat_roof_new,typical floor,0.0,0.0,0.0,0.0,0
+skynovax,new,coat_roof_new,top floor,-0.1,-0.1,-0.1,-0.3,0
+skynovax,new,coat_roof_new,typical floor core,0.0,0.0,0.0,0.0,0
+skynovax,new,coat_walls_new,typical floor,0.0,-0.1,-0.1,-0.1,0
+skynovax,new,coat_walls_new,top floor,-0.1,-0.1,-0.1,-0.3,0
+skynovax,new,coat_walls_new,typical floor core,0.0,0.1,0.1,0.0,0
+skynovax,new,full_stack_new,typical floor,-0.9,-0.9,-1.2,-2.3,-1
+skynovax,new,full_stack_new,top floor,-0.9,-0.9,-1.1,-5.2,0
+skynovax,new,full_stack_new,typical floor core,0.0,0.1,0.0,0.0,0
+skynovax,new,pcm_inner,typical floor,-0.2,-0.1,-0.2,-0.3,0
+skynovax,new,pcm_inner,top floor,-0.2,-0.1,-0.2,-0.5,0
+skynovax,new,pcm_inner,typical floor core,0.0,0.0,0.0,0.0,0
+skynovax,new,pcm_outer,typical floor,0.0,0.1,0.1,0.2,0
+skynovax,new,pcm_outer,top floor,0.0,0.0,0.0,0.1,0
+skynovax,new,pcm_outer,typical floor core,0.0,0.0,0.0,0.0,0
+skynovax,new,window_upgrade,typical floor,-0.8,-0.8,-1.1,-2.1,-1
+skynovax,new,window_upgrade,top floor,-0.8,-0.6,-1.0,-4.4,0
+skynovax,new,window_upgrade,typical floor core,0.0,0.0,0.0,0.0,0
+slender_glass,existing,check_humidity_cap10,typical floor,-0.8,-0.7,-0.7,-28.7,-3
+slender_glass,existing,check_humidity_cap10,top floor,-1.1,-1.0,-1.0,-30.9,-2
+slender_glass,existing,check_humidity_cap10,typical floor core,-0.9,-0.9,-0.9,-1.5,0
+slender_glass,existing,coat_roof_new,typical floor,0.0,0.0,0.0,0.0,0
+slender_glass,existing,coat_roof_new,top floor,-0.3,-0.5,-0.3,-0.4,0
+slender_glass,existing,coat_roof_new,typical floor core,0.0,0.0,0.0,0.0,0
+slender_glass,existing,coat_walls_new,typical floor,-0.1,-0.2,-0.1,-0.2,0
+slender_glass,existing,coat_walls_new,top floor,0.0,-0.2,-0.1,-0.1,0
+slender_glass,existing,coat_walls_new,typical floor core,0.0,0.0,0.0,0.0,0
+slender_glass,existing,full_stack_new,typical floor,-2.4,-2.2,-2.9,-4.0,0
+slender_glass,existing,full_stack_new,top floor,-2.5,-2.1,-2.8,-3.3,0
+slender_glass,existing,full_stack_new,typical floor core,-0.2,-0.2,-0.2,-0.2,0
+slender_glass,existing,pcm_inner,typical floor,-0.3,-0.1,-0.2,-0.3,0
+slender_glass,existing,pcm_inner,top floor,-0.2,0.0,-0.1,-0.1,0
+slender_glass,existing,pcm_inner,typical floor core,0.0,0.0,0.0,0.0,0
+slender_glass,existing,pcm_outer,typical floor,0.1,0.1,0.2,0.2,0
+slender_glass,existing,pcm_outer,top floor,0.0,0.1,0.1,0.2,0
+slender_glass,existing,pcm_outer,typical floor core,0.0,0.0,0.0,0.1,0
+slender_glass,existing,window_upgrade,typical floor,-2.3,-2.1,-2.9,-4.0,0
+slender_glass,existing,window_upgrade,top floor,-2.1,-1.6,-2.5,-2.9,0
+slender_glass,existing,window_upgrade,typical floor core,-0.1,-0.2,-0.2,-0.2,0
+slender_glass,new,check_humidity_cap10,typical floor,-1.6,-1.5,-1.6,-21.4,-5
+slender_glass,new,check_humidity_cap10,top floor,-1.9,-1.8,-1.9,-31.6,-7
+slender_glass,new,check_humidity_cap10,typical floor core,-1.9,-1.9,-1.9,-2.6,0
+slender_glass,new,coat_roof_new,typical floor,0.0,0.0,0.0,0.0,0
+slender_glass,new,coat_roof_new,top floor,0.0,-0.1,-0.1,-0.1,-1
+slender_glass,new,coat_roof_new,typical floor core,0.0,0.0,0.0,0.0,0
+slender_glass,new,coat_walls_new,typical floor,0.0,-0.1,-0.1,-0.2,0
+slender_glass,new,coat_walls_new,top floor,0.0,-0.1,-0.1,-0.1,-1
+slender_glass,new,coat_walls_new,typical floor core,0.0,0.0,0.0,0.0,0
+slender_glass,new,full_stack_new,typical floor,-1.2,-1.2,-1.6,-2.9,0
+slender_glass,new,full_stack_new,top floor,-1.3,-1.1,-1.6,-2.8,-1
+slender_glass,new,full_stack_new,typical floor core,0.0,-0.1,-0.1,0.0,0
+slender_glass,new,pcm_inner,typical floor,-0.1,0.0,-0.2,-0.3,0
+slender_glass,new,pcm_inner,top floor,-0.2,-0.1,-0.2,-0.2,-1
+slender_glass,new,pcm_inner,typical floor core,0.0,0.0,0.0,0.0,0
+slender_glass,new,pcm_outer,typical floor,0.1,0.1,0.1,0.1,0
+slender_glass,new,pcm_outer,top floor,0.0,0.0,0.0,0.1,-1
+slender_glass,new,pcm_outer,typical floor core,0.0,0.0,0.0,0.0,0
+slender_glass,new,window_upgrade,typical floor,-1.2,-1.2,-1.6,-2.9,0
+slender_glass,new,window_upgrade,top floor,-1.1,-1.0,-1.5,-2.6,-1
+slender_glass,new,window_upgrade,typical floor core,0.0,-0.1,-0.1,-0.1,0

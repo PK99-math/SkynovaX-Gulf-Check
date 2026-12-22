@@ -1,0 +1,4 @@
+claim,samples,samples_meeting_claim,best_sample,P50,needed
+Coating cuts cooling electricity >= 20 % (doc 00 B4),120,0,4.552,2.593,20.0
+Saves >= 20.1 GWh/yr on the reference tower (doc 00 B4),120,0,4.331,2.324,20.1
+"Total >= 21.1 GWh/yr (doc 00 E2; capture + water add < 0.2 GWh, Part 0)",120,0,4.331,2.324,21.1

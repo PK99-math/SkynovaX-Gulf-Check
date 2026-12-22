@@ -1,0 +1,8 @@
+case,tow_air_h,tow_wire_h,dew_on_wire_h,dew_nights_pct,nacl_liquid_h,mgcl2_liquid_h,mgcl2_liquid_h_dry_season,mean_wire_T_when_nacl_liquid_C,wire_minus_air_night_mean_C,h_median_W_m2K
+"bad inputs, N-facing",702,806,0,0.0,1811,8760,4416,25.4,-0.12,433.5
+"bad inputs, S-facing",702,784,0,0.0,1785,8760,4416,25.5,-0.12,433.5
+"likely inputs, N-facing",702,802,0,0.0,1789,8760,4416,25.5,-0.07,511.0
+"likely inputs, S-facing",702,789,0,0.0,1769,8760,4416,25.5,-0.07,511.0
+"good inputs, N-facing",702,796,0,0.0,1765,8760,4416,25.4,-0.04,481.7
+"good inputs, S-facing",702,790,0,0.0,1758,8760,4416,25.5,-0.04,481.7
+air (no wire physics),702,702,0,0.0,1741,8760,4416,25.5,0.0,

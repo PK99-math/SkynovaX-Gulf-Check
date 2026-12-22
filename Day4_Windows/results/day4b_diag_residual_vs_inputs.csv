@@ -1,0 +1,91 @@
+model,input,spearman_abs_error
+straight line (adopted),plate_m,-0.3377642429326976
+straight line (adopted),wwr,0.010443312801259428
+straight line (adopted),clg_setpoint,-0.08278283516148334
+straight line (adopted),plug_mult,0.0040118172613766686
+straight line (adopted),light_mult,-0.04838377496437063
+straight line (adopted),occ_mult,0.048872372813286706
+straight line (adopted),infil_mult,0.0024793543516561448
+straight line (adopted),chiller_COP,-0.06945782073412639
+straight line (adopted),wall_insul_m,-0.09897882817054365
+straight line (adopted),wall_solar_abs,0.025658380357915744
+straight line (adopted),roof_solar_abs,0.058742702068441316
+straight line (adopted),reheat,-0.3116180364939655
+straight line (adopted),base_U,-0.004147953303250229
+straight line (adopted),base_SHGC,-0.0636496604270688
+straight line (adopted),base_VT,-0.08271926821349723
+straight line (adopted),new_U,-0.0035455979398918733
+straight line (adopted),new_SHGC,-0.07681368397518935
+straight line (adopted),new_VT,-0.10158693085206391
+straight line (adopted),w_CDD18_3,0.11525732065518363
+straight line (adopted),w_JJA_mean_daily_max_C,0.033752255743128116
+straight line (adopted),w_JJA_mean_w_g_per_kg,0.145783772105828
+straight line (adopted),w_GHI_kWh_m2,-0.13723627228945343
+straight line (adopted),w_DNI_kWh_m2,-0.14494915202103148
+straight line (adopted),w_DHI_kWh_m2,0.11218529289483155
+straight line (adopted),w_mean_DB_C,0.12278057769262211
+straight line (adopted),H_vert_kWh_m2,0.044609089084559475
+straight line (adopted),DH24_kKh,0.12428494886952735
+straight line (adopted),unmet_base_h,0.038844155820865256
+straight line (adopted),base_EUI_kWh_m2,0.27093389477963564
+straight line (adopted),phys_kWh_m2,0.16595223215232713
+hybrid neural net (best that obeys physics),plate_m,-0.11484473789999274
+hybrid neural net (best that obeys physics),wwr,0.07536155600208835
+hybrid neural net (best that obeys physics),clg_setpoint,-0.1267990675221844
+hybrid neural net (best that obeys physics),plug_mult,-0.029569494245851695
+hybrid neural net (best that obeys physics),light_mult,-0.045901623296785585
+hybrid neural net (best that obeys physics),occ_mult,-0.1973142736774383
+hybrid neural net (best that obeys physics),infil_mult,-0.09259628565941681
+hybrid neural net (best that obeys physics),chiller_COP,-0.12142262630682173
+hybrid neural net (best that obeys physics),wall_insul_m,-0.09593907819446278
+hybrid neural net (best that obeys physics),wall_solar_abs,0.033633061851913185
+hybrid neural net (best that obeys physics),roof_solar_abs,0.06852071989794195
+hybrid neural net (best that obeys physics),reheat,0.016480040830495844
+hybrid neural net (best that obeys physics),base_U,0.0889807548213022
+hybrid neural net (best that obeys physics),base_SHGC,-0.015372649687318177
+hybrid neural net (best that obeys physics),base_VT,-0.05114893248058079
+hybrid neural net (best that obeys physics),new_U,-0.06592294583862866
+hybrid neural net (best that obeys physics),new_SHGC,-0.1583113167962887
+hybrid neural net (best that obeys physics),new_VT,-0.2209450434816743
+hybrid neural net (best that obeys physics),w_CDD18_3,-0.09256027815332869
+hybrid neural net (best that obeys physics),w_JJA_mean_daily_max_C,0.17859316870167968
+hybrid neural net (best that obeys physics),w_JJA_mean_w_g_per_kg,-0.1415765769609779
+hybrid neural net (best that obeys physics),w_GHI_kWh_m2,-0.037317255803145995
+hybrid neural net (best that obeys physics),w_DNI_kWh_m2,0.07009979696817742
+hybrid neural net (best that obeys physics),w_DHI_kWh_m2,-0.06972965907382864
+hybrid neural net (best that obeys physics),w_mean_DB_C,-0.1043271603113387
+hybrid neural net (best that obeys physics),H_vert_kWh_m2,0.013987826286845332
+hybrid neural net (best that obeys physics),DH24_kKh,0.03414971611926794
+hybrid neural net (best that obeys physics),unmet_base_h,-0.020206369193584536
+hybrid neural net (best that obeys physics),base_EUI_kWh_m2,0.046705811570645565
+hybrid neural net (best that obeys physics),phys_kWh_m2,0.18856968493006668
+Gaussian process (most accurate),plate_m,-0.13527306990949206
+Gaussian process (most accurate),wwr,-0.09201957235874011
+Gaussian process (most accurate),clg_setpoint,-0.014702692522344525
+Gaussian process (most accurate),plug_mult,-0.1804674384955852
+Gaussian process (most accurate),light_mult,0.04912413124688849
+Gaussian process (most accurate),occ_mult,-0.10350488534351805
+Gaussian process (most accurate),infil_mult,0.03303909843634155
+Gaussian process (most accurate),chiller_COP,0.08633076419798263
+Gaussian process (most accurate),wall_insul_m,-0.12841778100637963
+Gaussian process (most accurate),wall_solar_abs,-0.08514423602480382
+Gaussian process (most accurate),roof_solar_abs,-0.011827517966747789
+Gaussian process (most accurate),reheat,0.022741454519893962
+Gaussian process (most accurate),base_U,-0.025404757047028013
+Gaussian process (most accurate),base_SHGC,-0.017173188706892457
+Gaussian process (most accurate),base_VT,-0.06803322264623934
+Gaussian process (most accurate),new_U,-0.055064697841247755
+Gaussian process (most accurate),new_SHGC,-0.1704469706543102
+Gaussian process (most accurate),new_VT,-0.22091052183911805
+Gaussian process (most accurate),w_CDD18_3,0.09934851372549101
+Gaussian process (most accurate),w_JJA_mean_daily_max_C,-0.08896807237426246
+Gaussian process (most accurate),w_JJA_mean_w_g_per_kg,0.16057889599567882
+Gaussian process (most accurate),w_GHI_kWh_m2,-0.08072602389278263
+Gaussian process (most accurate),w_DNI_kWh_m2,-0.11365615316458279
+Gaussian process (most accurate),w_DHI_kWh_m2,0.05972157410906013
+Gaussian process (most accurate),w_mean_DB_C,0.10556215984084248
+Gaussian process (most accurate),H_vert_kWh_m2,0.001981697269049634
+Gaussian process (most accurate),DH24_kKh,0.03719617283896944
+Gaussian process (most accurate),unmet_base_h,-0.01017037792785737
+Gaussian process (most accurate),base_EUI_kWh_m2,0.06659684330981361
+Gaussian process (most accurate),phys_kWh_m2,0.15688622949910172

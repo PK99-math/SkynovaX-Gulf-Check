@@ -1,0 +1,4 @@
+timing,ghi_centroid_minus_solar_noon_min_mean,ghi_centroid_minus_solar_noon_min_sd,iso_N,iso_E,iso_S,iso_W,iso_all,perez_N,perez_E,perez_S,perez_W,perez_all
+"file hour - 0.5 (= pvlib label + 30 min, run 2)",31.0,6.3,-0.02,-0.01,0.02,0.0,0.0,-7.77,4.82,5.67,7.96,4.37
+"file hour - 1.5 (= pvlib label - 30 min, run 1)",-29.0,6.3,0.19,21.74,-0.49,-19.47,-0.41,-7.68,30.99,4.65,-16.84,3.31
+file hour + 0.0 (end of hour),61.0,6.3,1.24,-10.13,-0.81,10.68,0.52,-6.39,-7.58,4.26,19.25,4.32

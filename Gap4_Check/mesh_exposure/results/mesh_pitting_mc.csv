@@ -1,0 +1,7 @@
+case,wire_case,wire_d_mm,fail_depth_um,spearman_n,spearman_d5,median_years_to_failure,P_fail_within_15yr,P_fail_within_25yr
+anchored power law,bad,0.1,50.0,-0.947,-0.314,77.6,0.0,0.005
+severe-site plateau,bad,0.1,50.0,0.942,,1.5,1.0,1.0
+anchored power law,likely,0.15,75.0,-0.97,-0.239,211.7,0.0,0.0
+severe-site plateau,likely,0.15,75.0,0.397,,4.2,1.0,1.0
+anchored power law,good,0.25,125.0,,,never,0.0,0.0
+severe-site plateau,good,0.25,125.0,,,never,0.0,0.0

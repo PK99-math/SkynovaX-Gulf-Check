@@ -1,0 +1,5 @@
+timing,aerosol,dose_route_a,uv_days_route_a,dose_route_b,uv_days_route_b,peak_route_a
+run 2 timing (file hour - 0.5),weather file AOD,1114.2,194.4,1088.5,199.0,0.538
+run 2 timing (file hour - 0.5),dusty AOD 0.5,977.2,221.6,923.7,234.5,0.469
+data-centred timing (file hour - 1.0),weather file AOD,1121.1,193.2,1107.1,195.6,0.542
+data-centred timing (file hour - 1.0),dusty AOD 0.5,982.5,220.4,950.4,227.9,0.468

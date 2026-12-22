@@ -1,0 +1,13 @@
+# Not kept in git (too big, duplicates or generated). Big inputs are fingerprinted in the MANIFEST_*.sha256 files instead.
+EnergyPlus_Day1/weather_future/
+*.zip
+__pycache__/
+*.pyc
+*:Zone.Identifier
+
+# Papers received privately (copyrighted): read and cite, never publish
+Gap4_Check/mesh_exposure/sources_received/
+*.pdf.private
+
+# Clean public copy (its own git repository)
+public_release/

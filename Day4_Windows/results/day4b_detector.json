@@ -1,0 +1,5 @@
+{
+ "distance_threshold": 6.0378042466774025,
+ "spread_threshold": 0.6773394304327385,
+ "rule": "flag if distance > 95th percentile OR model spread > 95th percentile of ordinary held-out buildings (CV, repeat 0)"
+}

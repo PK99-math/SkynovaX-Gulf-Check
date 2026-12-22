@@ -1,0 +1,6 @@
+facade,annual_mean_kWh_m2_day,worst_month_kWh_m2_day,worst_month
+S,3.347,1.741,6.0
+E,2.746,1.925,12.0
+W,3.221,2.187,12.0
+N,1.417,0.845,12.0
+all four (area-weighted),2.68275,2.4178849454999436,12.0

@@ -1,0 +1,13 @@
+case,facade,worst_month_sun_Wh_m2_day,PV_needed_per_node_cm2,share_of_node_patch_pct,night_storage_Wh
+bad,S,1741,287.19,2.87,1.4
+bad,E,1925,259.74,2.6,1.4
+bad,W,2187,228.62,2.29,1.4
+bad,N,845,591.72,5.92,1.4
+likely,S,1741,196.93,0.98,1.4
+likely,E,1925,178.11,0.89,1.4
+likely,W,2187,156.77,0.78,1.4
+likely,N,845,405.75,2.03,1.4
+good,S,1741,114.88,0.38,1.4
+good,E,1925,103.9,0.35,1.4
+good,W,2187,91.45,0.3,1.4
+good,N,845,236.69,0.79,1.4

@@ -1,0 +1,7 @@
+case,wire,fail_depth_um,median_grid,median_mc,P25_grid,P15_grid
+anchored power law,bad,50.0,77.6,77.3,0.0059,0.0
+severe-site plateau,bad,50.0,1.5,1.5,1.0,1.0
+anchored power law,likely,75.0,213.8,212.6,0.0,0.0
+severe-site plateau,likely,75.0,4.2,4.2,1.0,1.0
+anchored power law,good,125.0,inf,inf,0.0,0.0
+severe-site plateau,good,125.0,inf,inf,0.0,0.0

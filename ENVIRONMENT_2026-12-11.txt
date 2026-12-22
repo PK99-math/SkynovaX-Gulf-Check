@@ -1,0 +1,36 @@
+SkynovaX - software environment, recorded 2026-12-11T15:47:00+03:00
+
+== Operating system
+Ubuntu 24.04.5 LTS
+Linux 6.18.58.1-microsoft-standard-WSL2 x86_64
+
+== Computer
+CPU(s):                                  14
+Model name:                              Intel(R) Core(TM) Ultra 7 255U
+               total        used        free      shared  buff/cache   available
+Mem:            11Gi       550Mi        10Gi       4.1Mi       149Mi        10Gi
+
+== EnergyPlus
+EnergyPlus, Version 26.2.0-4bd7a1f26f
+
+== Python
+Python 3.12.3
+
+== Python packages (version used by the scripts)
+numpy        1.26.4
+pandas       2.1.4
+scipy        1.11.4
+matplotlib   3.6.3
+SALib        ?
+sklearn      not installed
+pvlib        not installed
+
+== Other tools
+git version 2.43.0
+sha256sum (GNU coreutils) 9.4
+
+== Weather data (not in git; fingerprinted in MANIFEST files)
+Bahrain + 5 Gulf cities: climate.onebuilding.org TMYx 2011-2025 (EnergyPlus_Day1/weather, weather_gulf)
+Future: Future Weather Generator, CMIP6 ensemble, SSP1-2.6/2-4.5/3-7.0/5-8.5, 2050s/2080s (EnergyPlus_Day1/weather_future)
+SALib (exact) 1.5.1
+SALib (exact) 1.5.1

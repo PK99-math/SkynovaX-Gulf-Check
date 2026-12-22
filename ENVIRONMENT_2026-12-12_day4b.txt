@@ -1,0 +1,10 @@
+SkynovaX - Day 4B software additions, recorded 2026-12-12 16:09 (Bahrain), from Pratham's terminal screenshot.
+Everything in ENVIRONMENT_2026-12-11.txt is unchanged (numpy 1.26.4, pandas 2.1.4, scipy 1.11.4 confirmed below).
+
+venv: ~/skynovax-venv (python3 -m venv --clear --system-site-packages; needed apt package python3.12-venv)
+pins file ~/skynovax-pins.txt: numpy==1.26.4 pandas==2.1.4 scipy==1.11.4 matplotlib==3.6.3
+command: pip install -c ~/skynovax-pins.txt scikit-learn==1.5.2 shap==0.46.0
+
+installed: scikit-learn 1.5.2, shap 0.46.0, numba 0.68.1, llvmlite 0.50.0, joblib 1.6.0, threadpoolctl 3.8.0,
+           cloudpickle 3.1.3, slicer 0.0.8, tqdm 4.70.1
+check:     python -c "import numpy, pandas, scipy, sklearn, shap; print(...)" -> 1.26.4 2.1.4 1.11.4 1.5.2 0.46.0

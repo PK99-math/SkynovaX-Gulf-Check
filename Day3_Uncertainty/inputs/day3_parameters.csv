@@ -1,0 +1,20 @@
+name,towers,low,high,unit,group,type,source,note
+clg_setpoint,office,22.5,25.0,C,building,PUBLISHED + ASSUMPTION,"ASHRAE 90.1-2019 prototype 24 C; Gulf offices often over-cooled to ~22.5 C (Day 2 EXISTING assumption, Qatar field studies)",Occupied cooling setpoint
+clg_setpoint,residential,23.0,25.5,C,building,PUBLISHED + ASSUMPTION,DOE/PNNL high-rise apartment prototype 24.4 C,Constant setpoint
+plug_mult,all,0.7,1.3,x prototype,building,ASSUMPTION,+/-30 % around the DOE/PNNL 90.1-2019 prototype plug loads,
+light_mult,all,0.6,1.56,x prototype,building,PUBLISHED + ASSUMPTION,"0.6 = efficient LED; 1.56 x 6.89 = 10.76 W/m2 = DOE 2004 reference office",
+occ_mult,all,0.7,1.3,x prototype density,building,ASSUMPTION,+/-30 % people density,
+infil_mult,all,0.5,2.5,x 90.1 prototype leakage,building,ASSUMPTION,"new tower 1.0; Day 2 existing tower 2.0",
+chiller_COP,all,2.6,3.4,W/W,building,PUBLISHED + ASSUMPTION,"ASHRAE 90.1-2004 2.80, 90.1-2019 2.96 (air-cooled); 3.4 = good current air-cooled product (ASSUMPTION)",
+wall_insul_m,all,0.020,0.080,m XPS,building,PUBLISHED,"0.025 m ~ Bahrain 1999 order (U 0.75); 0.040 m ~ EWA 2019 (U 0.57); 0.080 m = better than code",
+win_SHGC,all,0.20,0.45,-,building,PUBLISHED + ASSUMPTION,"new tower 0.22 (90.1-2019 CZ0); existing tinted/reflective 0.40",Glass of the building BEFORE SkynovaX
+wwr,skynovax,0.30,0.60,-,building,ASSUMPTION,doc 00 tower; Day 2 used 0.40,
+wwr,slender_glass,0.45,0.75,-,building,ASSUMPTION,glass curtain-wall tower; Day 2 used 0.60,
+wwr,residential,0.25,0.50,-,building,ASSUMPTION,Day 2 used 0.35,
+wall_solar_abs,all,0.50,0.85,-,building,ASSUMPTION,"light stone/render to dark cladding; Day 2 baseline 0.70",Wall BEFORE coating
+roof_solar_abs,all,0.45,0.75,-,building,PUBLISHED + ASSUMPTION,"0.45 = 90.1-2019 cool roof (aged SR 0.55); 0.70-0.75 = ordinary roof",Roof BEFORE coating
+coat_walls_abs,all,0.25,0.50,-,skynovax,PUBLISHED + PROJECT,"new SRI 80-90 coating 0.28-0.35 (doc 00 B1); aged 3 years 0.47 (UAE study, Buildings 2022)",Covers new to aged
+coat_walls_emit,all,0.85,0.95,-,skynovax,PROJECT + ASSUMPTION,doc 01 0.95; 0.85 allows for dirt/ageing,
+coat_roof_abs,all,0.25,0.55,-,skynovax,PUBLISHED + PROJECT,"new 0.30; aged roof 0.52 (UAE study, flat racks)",
+win_SHGC_mult,all,0.65,0.85,x baseline SHGC,skynovax,PUBLISHED + ASSUMPTION,"spectrally selective window films cut SHGC ~15-35 % on typical glass (GSA/LBNL film data); Day 2 used 0.75",
+win_VT_mult,all,0.75,0.95,x baseline VT,skynovax,ASSUMPTION,"selective films keep most daylight; Day 2 used 0.85",

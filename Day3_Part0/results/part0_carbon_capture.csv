@@ -1,0 +1,4 @@
+case,capacity_mmol_g,cycles_per_day,capture_t_per_yr,capture_kg_per_m2_facade,share_of_tower_emissions_pct,regen_heat_GJ_per_t,x_times_commercial_DAC,regen_heat_MWh_per_yr,emissions_if_heat_from_grid_t,net_removal_if_heat_from_grid_t,sorbent_t,embodied_sorbent_t,embodied_per_yr_t,net_removal_if_free_solar_heat_t,years_to_repay_sorbent,cassette_life_yr,solar_collector_m2_per_tile,collector_share_of_tile_pct
+bad,0.03,1.0,13.253,0.133,0.011,302.961,43.28,1115.278,1006.248,-1552.162,27.5,1677.5,559.167,-545.914,126.58,3.0,0.091,4.556
+likely,0.09,2.0,79.515,0.795,0.063,75.74,10.82,1672.917,1509.372,-1516.207,27.5,431.75,86.35,-6.835,5.43,5.0,0.098,4.881
+good,0.5,6.0,1325.251,13.253,1.058,9.089,1.298,3345.833,3018.745,-1706.929,27.5,94.05,13.436,1311.815,0.071,7.0,0.137,6.834

@@ -1,0 +1,4 @@
+case,CO2_to_store_t,conversion,CaOH2_needed_t,CO2_released_making_lime_process_t,CO2_released_kiln_fuel_t,net_CO2_lime_route_t,MgO_needed_t,CO2_released_making_MgO_process_only_t,net_CO2_MgO_route_process_only_t,CaCO3_formed_t_per_yr,solid_added_over_life_t
+bad,79.52,0.5,267.73,159.07,159.07,238.62,145.64,159.04,79.52,180.83,15734.81
+likely,79.52,0.7,191.24,113.62,75.75,109.85,104.03,113.6,34.08,180.83,11910.07
+good,79.52,0.9,148.74,88.37,37.87,46.73,80.91,88.35,8.84,180.83,9785.22

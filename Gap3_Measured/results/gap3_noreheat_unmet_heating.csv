@@ -1,0 +1,13 @@
+tower,case,air_boxes,unmet_heating_h_median,unmet_heating_h_max
+skynovax,H250,electric reheat,0.0,0.0
+skynovax,H250,cooling-only,2642.2,3319.0
+skynovax,H400,electric reheat,0.0,0.0
+skynovax,H400,cooling-only,1748.5,2588.5
+skynovax,Day 4A,electric reheat,0.0,1.0
+skynovax,Day 4A,cooling-only,1898.7,2930.0
+slender_glass,H250,electric reheat,0.0,0.0
+slender_glass,H250,cooling-only,2890.7,3512.8
+slender_glass,H400,electric reheat,0.0,0.0
+slender_glass,H400,cooling-only,2199.0,2898.2
+slender_glass,Day 4A,electric reheat,0.0,0.8
+slender_glass,Day 4A,cooling-only,1866.4,2771.3

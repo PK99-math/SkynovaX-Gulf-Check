@@ -1,0 +1,39 @@
+headline,value,unit,from_file
+runs finished without error,696,runs,day4a_runs.csv
+PR70 on tinted glass: saving median / min / max,1.19 / 0.76 / 1.88,% of electricity,day4a_product_ranking.csv
+PR70: likely payback median,57.7,years,day4a_product_ranking.csv
+PR70: cases too dark (DA300 at 3 m < 50 %),0,of 12,day4a_product_ranking.csv
+PR70X on tinted glass: saving median / min / max,2.57 / 1.94 / 3.81,% of electricity,day4a_product_ranking.csv
+PR70X: likely payback median,27.9,years,day4a_product_ranking.csv
+PR70X: cases too dark (DA300 at 3 m < 50 %),0,of 12,day4a_product_ranking.csv
+PR40X on tinted glass: saving median / min / max,3.17 / 2.24 / 4.42,% of electricity,day4a_product_ranking.csv
+PR40X: likely payback median,23.6,years,day4a_product_ranking.csv
+PR40X: cases too dark (DA300 at 3 m < 50 %),0,of 12,day4a_product_ranking.csv
+SP18 on tinted glass: saving median / min / max,2.89 / 2.16 / 4.18,% of electricity,day4a_product_ranking.csv
+SP18: likely payback median,9.8,years,day4a_product_ranking.csv
+SP18: cases too dark (DA300 at 3 m < 50 %),6,of 12,day4a_product_ranking.csv
+S15X on tinted glass: saving median / min / max,3.70 / 0.77 / 4.86,% of electricity,day4a_product_ranking.csv
+S15X: likely payback median,22.2,years,day4a_product_ranking.csv
+S15X: cases too dark (DA300 at 3 m < 50 %),6,of 12,day4a_product_ranking.csv
+SN4023 on tinted glass: saving median / min / max,5.01 / 3.90 / 6.53,% of electricity,day4a_product_ranking.csv
+SN4023: likely payback median,56.4,years,day4a_product_ranking.csv
+SN4023: cases too dark (DA300 at 3 m < 50 %),0,of 12,day4a_product_ranking.csv
+SNX6227 on tinted glass: saving median / min / max,4.48 / 3.40 / 5.89,% of electricity,day4a_product_ranking.csv
+SNX6227: likely payback median,64.0,years,day4a_product_ranking.csv
+SNX6227: cases too dark (DA300 at 3 m < 50 %),0,of 12,day4a_product_ranking.csv
+future base cases with > 300 unmet cooling hours (AC sized for today),40,of 96,day4a_climate.csv
+same cases with Prestige 70 Exterior,0,of 96,day4a_climate.csv
+"FWG present-day file (NO warming) base cases with > 300 unmet hours - part of the future failures comes from FWG sun/sky processing, not warming",2,of 12,day4a_climate.csv
+"today (TMYx) base unmet cooling hours: min / max (little spare AC capacity even today, sizing factor 1.15)",132 / 248,hours,day4a_climate.csv
+"film saving, future climates, rebased: min / median / max",1.97 / 2.79 / 4.90,% of electricity,day4a_climate.csv
+"base electricity change by 2080s SSP5-8.5, rebased: min / max",7.5 / 15.4,%,day4a_climate.csv
+"film saving, FWG present-day minus TMYx (sun processing): min / max",-0.16 / 0.91,percentage points,day4a_climate.csv
+power cut: film lowers hottest operative temperature by min / max,3.0 / 5.1,C,day4a_powercut.csv
+"power cut: hottest operative temperature without film, min / max",37.2 / 47.5,C,day4a_powercut.csv
+chiller curves extended to 55 C: largest change in electricity,2.09,%,day4a_chiller55.csv
+skynovax PR70X saving: electric reheat vs cooling-only (median of cities),2.34 vs 2.34,%,day4a_noreheat.csv
+slender_glass PR70X saving: electric reheat vs cooling-only (median of cities),3.17 vs 5.74,%,day4a_noreheat.csv
+"model energy use per m2, skynovax, dual_clear glass: min / median / max",169 / 185 / 193,kWh/m2/yr,day4a_benchmark.csv
+"model energy use per m2, skynovax, dual_tint glass: min / median / max",164 / 180 / 188,kWh/m2/yr,day4a_benchmark.csv
+"model energy use per m2, slender_glass, dual_clear glass: min / median / max",255 / 268 / 273,kWh/m2/yr,day4a_benchmark.csv
+"model energy use per m2, slender_glass, dual_tint glass: min / median / max",228 / 243 / 249,kWh/m2/yr,day4a_benchmark.csv

@@ -1,0 +1,49 @@
+tower,case,air_boxes,end_use,base_kWh_m2,PR40X_change_kWh_m2
+skynovax,"AC 24/7, ~250",electric reheat,Cooling,101.98,-2.15
+skynovax,"AC 24/7, ~250",electric reheat,Fans,12.01,-0.96
+skynovax,"AC 24/7, ~250",electric reheat,Heating,11.76,2.26
+skynovax,"AC 24/7, ~250",electric reheat,Pumps,2.95,-0.03
+skynovax,"AC 24/7, ~250",cooling-only,Cooling,100.47,-2.28
+skynovax,"AC 24/7, ~250",cooling-only,Fans,11.47,-0.9
+skynovax,"AC 24/7, ~250",cooling-only,Heating,0.0,0.0
+skynovax,"AC 24/7, ~250",cooling-only,Pumps,2.93,-0.03
+skynovax,"AC 24/7, high",electric reheat,Cooling,128.18,-2.43
+skynovax,"AC 24/7, high",electric reheat,Fans,18.09,-1.1
+skynovax,"AC 24/7, high",electric reheat,Heating,11.72,1.92
+skynovax,"AC 24/7, high",electric reheat,Pumps,3.73,-0.03
+skynovax,"AC 24/7, high",cooling-only,Cooling,126.75,-2.54
+skynovax,"AC 24/7, high",cooling-only,Fans,17.55,-1.06
+skynovax,"AC 24/7, high",cooling-only,Heating,0.0,0.0
+skynovax,"AC 24/7, high",cooling-only,Pumps,3.72,-0.03
+skynovax,Day 4A model,electric reheat,Cooling,79.66,-4.67
+skynovax,Day 4A model,electric reheat,Fans,8.29,-0.84
+skynovax,Day 4A model,electric reheat,Heating,4.67,0.11
+skynovax,Day 4A model,electric reheat,Pumps,2.78,-0.07
+skynovax,Day 4A model,cooling-only,Cooling,78.68,-4.49
+skynovax,Day 4A model,cooling-only,Fans,8.14,-0.81
+skynovax,Day 4A model,cooling-only,Heating,0.0,0.0
+skynovax,Day 4A model,cooling-only,Pumps,2.77,-0.06
+slender_glass,"AC 24/7, ~250",electric reheat,Cooling,151.15,-9.36
+slender_glass,"AC 24/7, ~250",electric reheat,Fans,20.08,-4.18
+slender_glass,"AC 24/7, ~250",electric reheat,Heating,43.96,13.9
+slender_glass,"AC 24/7, ~250",electric reheat,Pumps,4.52,-0.1
+slender_glass,"AC 24/7, ~250",cooling-only,Cooling,146.07,-9.97
+slender_glass,"AC 24/7, ~250",cooling-only,Fans,18.99,-3.72
+slender_glass,"AC 24/7, ~250",cooling-only,Heating,0.0,0.0
+slender_glass,"AC 24/7, ~250",cooling-only,Pumps,4.48,-0.1
+slender_glass,"AC 24/7, high",electric reheat,Cooling,177.09,-10.56
+slender_glass,"AC 24/7, high",electric reheat,Fans,25.61,-4.75
+slender_glass,"AC 24/7, high",electric reheat,Heating,42.67,11.92
+slender_glass,"AC 24/7, high",electric reheat,Pumps,5.29,-0.12
+slender_glass,"AC 24/7, high",cooling-only,Cooling,172.24,-10.95
+slender_glass,"AC 24/7, high",cooling-only,Fans,24.47,-4.37
+slender_glass,"AC 24/7, high",cooling-only,Heating,0.0,0.0
+slender_glass,"AC 24/7, high",cooling-only,Pumps,5.24,-0.11
+slender_glass,Day 4A model,electric reheat,Cooling,125.45,-12.64
+slender_glass,Day 4A model,electric reheat,Fans,16.07,-3.81
+slender_glass,Day 4A model,electric reheat,Heating,12.15,7.76
+slender_glass,Day 4A model,electric reheat,Pumps,4.21,-0.16
+slender_glass,Day 4A model,cooling-only,Cooling,124.07,-12.91
+slender_glass,Day 4A model,cooling-only,Fans,15.74,-3.69
+slender_glass,Day 4A model,cooling-only,Heating,0.0,0.0
+slender_glass,Day 4A model,cooling-only,Pumps,4.21,-0.17

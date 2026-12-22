@@ -1,0 +1,400 @@
+item,check,verdict,our_value_in_file,your_value,details
+C01,A1,OK,likely=2.59; best=4.55; x_off=7.71/4.39; rating=WRONG,"2.593 / 4.552 % of cooling (P50 / max of 120 SkynovaX-tower samples, day3_pairs.csv)",
+C01,A2,MISMATCH,20-30 % of cooling,,"doc 00 B4 and README say 20-30 % of cooling (matches). doc 01 8.4 says ""20-30 % reduction in annual building ENERGY loads"", not cooling electricity. Rating unaffected (doc 01 version vs 1.59 % of electricity is ~12.6x off), but the quote for doc 01 is not exact."
+C01,A3,OK,WRONG,WRONG,Rule re-applied: same rating.
+C01,A4,OK,MODELLED (EnergyPlus),,No modelled/calculated value labelled measured.
+C02,A1,OK,likely=2.32; best=4.33; x_off=8.65/4.64; rating=WRONG,"2.324 / 4.331 GWh/yr (P50 / max, day3_pairs.csv)",
+C02,A2,OK,20.1-30.1 GWh/yr,,"Number, unit and section found in the cited document(s)."
+C02,A3,OK,WRONG,WRONG,Rule re-applied: same rating.
+C02,A4,OK,MODELLED (EnergyPlus),,No modelled/calculated value labelled measured.
+C03,A1,OK,likely=scales with C02; best=; x_off=8.65/4.64; rating=WRONG,follows C02: 2.324 / 4.331 GWh,
+C03,A2,OK,"18,118-27,178 t/yr",,"Number, unit and section found in the cited document(s)."
+C03,A3,OK,WRONG,WRONG,Rule re-applied: same rating.
+C03,A4,OK,MODELLED (EnergyPlus),,No modelled/calculated value labelled measured.
+C04,A1,OK,likely=scales with C02; best=; x_off=8.65/4.64; rating=WRONG,follows C02,
+C04,A2,OK,US$1.71-2.56 M/yr,,"Number, unit and section found in the cited document(s)."
+C04,A3,OK,WRONG,WRONG,Rule re-applied: same rating.
+C04,A4,OK,MODELLED (EnergyPlus),,No modelled/calculated value labelled measured.
+C05,A1,OK,likely=11.2; best=11.2; x_off=17.93/17.93; rating=WRONG,partD_verdict row 3 text: black->coated walls 1.12 GWh = 11.2 kWh/m2 (text matches). Day 3 per-m2 saving of the SkynovaX stack: P50 23.24 / max 43.31 kWh/m2,Number matches its evidence text; see A2/A3 for why this is the wrong evidence for this claim.
+C05,A2,MISMATCH,200.8-301.2 kWh/m2,,"doc 00 B4 gives 200.8-301.2 kWh/m2 as the 20-30 % cooling saving divided by 100,000 m2 facade. B4 does NOT compare with a black wall (that is B3, and B3 is heat, not electricity). ""(compared with a black wall)"" is added by the table."
+C05,A3,DISAGREE,WRONG,WRONG (unchanged); x off 8.65 not 17.93,"The B4 per-m2 figure is just C02 / 100,000 m2, so by detail 9 it should follow C02 (8.65x; Day 3 per-m2 P50 23.24 kWh/m2 gives the same 8.64x). The 11.2 kWh/m2 black-wall model value tests a different comparison."
+C05,A4,OK,MODELLED (EnergyPlus),,No modelled/calculated value labelled measured.
+C06,A1,OK,likely=375; best=412; x_off=1.47/1.34; rating=PARTLY,(0.70-0.317) x 979.2 = 375.0; (0.70-0.2797) x 979.2 = 411.6,979.2 = 2.68275 kWh/m2/day x 365 from part0_vertical_sun.csv
+C06,A2,OK,553-622 kWh/m2/yr,,"Number, unit and section found in the cited document(s)."
+C06,A3,DISAGREE,PARTLY,"RIGHT as worded, or reword the claim","The row quotes the claim as ""vs a black wall (absorptance 0.95)"". With that same baseline and our own wall sun: (0.95-0.317) x 979.2 = 620 kWh/m2/yr, inside 553-622 -> RIGHT. The PARTLY rates a different claim (vs a 0.70 real wall). Either drop ""vs a black wall"" from the claim text and keep PARTLY, or rate RIGHT and add a note that black walls are not the real baseline."
+C06,A4,OK,CALCULATION (published inputs),,No modelled/calculated value labelled measured.
+C07,A1,OK,likely=66.7; best=32.6; x_off=7.95/3.88; rating=WRONG,likely 66.7 months (US$11 / (23.24 kWh/m2 x 0.0851)); best 32.6 months (US$10 / (43.31 x 0.0851)),
+C07,A2,OK,4.7-8.4 months,,"Number, unit and section found in the cited document(s)."
+C07,A3,OK,WRONG,WRONG,Rule re-applied: same rating.
+C07,A4,OK,CALCULATION (published inputs) from MODELLED (EnergyPlus),,No modelled/calculated value labelled measured.
+C08,A1,OK,likely=-; best=; x_off=/; rating=NOT TESTED,no evidence file (NOT TESTED row); nothing to recompute,Checked that the reason is given.
+C08,A2,OK,64.6-72.0 %,,"Number, unit and section found in the cited document(s)."
+C08,A3,OK,NOT TESTED,NOT TESTED,Agree for the SRI itself; the SRI->reflectance arithmetic reproduces (alpha 0.2797/0.3543).
+C08,A4,OK,-,,No modelled/calculated value labelled measured.
+C09,A1,OK,likely=-; best=; x_off=/; rating=NOT TESTED,no evidence file (NOT TESTED row); nothing to recompute,Checked that the reason is given.
+C09,A2,OK,"SRI 80+, clear",,"Number, unit and section found in the cited document(s)."
+C09,A3,OK,NOT TESTED,NOT TESTED,NOT TESTED accepted.
+C09,A4,OK,-,,No modelled/calculated value labelled measured.
+C10,A1,OK,likely=-; best=; x_off=/; rating=NOT TESTED,no evidence file (NOT TESTED row); nothing to recompute,Checked that the reason is given.
+C10,A2,OK,15-33 C,,"Number, unit and section found in the cited document(s)."
+C10,A3,OK,NOT TESTED,NOT TESTED,Agree that it was not tested; the doc 00 B2 energy-balance arithmetic reproduces (87.3 / 54.0-57.8 C).
+C10,A4,OK,-,,No modelled/calculated value labelled measured.
+C11,A1,OK,likely=-; best=; x_off=/; rating=NOT TESTED,no evidence file (NOT TESTED row); nothing to recompute,Checked that the reason is given.
+C11,A2,OK,<= 58 C,,"Number, unit and section found in the cited document(s)."
+C11,A3,OK,NOT TESTED,NOT TESTED,Agree; arithmetic reproduces 57.8 C.
+C11,A4,OK,-,,No modelled/calculated value labelled measured.
+C12,A1,OK,likely=-; best=; x_off=/; rating=NOT TESTED,no evidence file (NOT TESTED row); nothing to recompute,Checked that the reason is given.
+C12,A2,OK,-,,"Number, unit and section found in the cited document(s)."
+C12,A3,OK,NOT TESTED,NOT TESTED,NOT TESTED accepted.
+C12,A4,OK,-,,No modelled/calculated value labelled measured.
+C13,A1,OK,likely=-; best=; x_off=/; rating=NOT TESTED,no evidence file (NOT TESTED row); nothing to recompute,Checked that the reason is given.
+C13,A2,OK,-,,"Number, unit and section found in the cited document(s)."
+C13,A3,OK,NOT TESTED,NOT TESTED,NOT TESTED accepted.
+C13,A4,OK,-,,No modelled/calculated value labelled measured.
+C14,A1,OK,likely=-; best=; x_off=/; rating=NOT TESTED,no evidence file (NOT TESTED row); nothing to recompute,Checked that the reason is given.
+C14,A2,OK,-,,"Number, unit and section found in the cited document(s)."
+C14,A3,OK,NOT TESTED,NOT TESTED,NOT TESTED accepted.
+C14,A4,OK,-,,No modelled/calculated value labelled measured.
+C15,A1,OK,likely=-; best=; x_off=/; rating=NOT TESTED,no evidence file (NOT TESTED row); nothing to recompute,Checked that the reason is given.
+C15,A2,OK,-,,"Number, unit and section found in the cited document(s)."
+C15,A3,OK,NOT TESTED,NOT TESTED,NOT TESTED accepted.
+C15,A4,OK,-,,No modelled/calculated value labelled measured.
+C16,A1,OK,likely=-; best=; x_off=/; rating=NOT TESTED,no evidence file (NOT TESTED row); nothing to recompute,Checked that the reason is given.
+C16,A2,OK,-,,"Number, unit and section found in the cited document(s)."
+C16,A3,OK,NOT TESTED,NOT TESTED,NOT TESTED accepted.
+C16,A4,OK,-,,No modelled/calculated value labelled measured.
+C17,A1,OK,likely=-; best=; x_off=/; rating=NOT TESTED,no evidence file (NOT TESTED row); nothing to recompute,Checked that the reason is given.
+C17,A2,OK,-,,"Number, unit and section found in the cited document(s)."
+C17,A3,OK,NOT TESTED,NOT TESTED,NOT TESTED accepted.
+C17,A4,OK,-,,No modelled/calculated value labelled measured.
+C18,A1,OK,likely=-; best=; x_off=/; rating=NOT TESTED,no evidence file (NOT TESTED row); nothing to recompute,Checked that the reason is given.
+C18,A2,OK,-,,"Number, unit and section found in the cited document(s)."
+C18,A3,OK,NOT TESTED,NOT TESTED,NOT TESTED accepted.
+C18,A4,OK,-,,No modelled/calculated value labelled measured.
+C19,A1,OK,likely=-; best=; x_off=/; rating=NOT TESTED,no evidence file (NOT TESTED row); nothing to recompute,Checked that the reason is given.
+C19,A2,OK,-,,"Number, unit and section found in the cited document(s)."
+C19,A3,OK,NOT TESTED,NOT TESTED,NOT TESTED accepted.
+C19,A4,OK,-,,No modelled/calculated value labelled measured.
+C20,A1,OK,likely=-; best=; x_off=/; rating=NOT TESTED,no evidence file (NOT TESTED row); nothing to recompute,Checked that the reason is given.
+C20,A2,OK,-,,"Number, unit and section found in the cited document(s)."
+C20,A3,OK,NOT TESTED,NOT TESTED,NOT TESTED accepted.
+C20,A4,OK,-,,No modelled/calculated value labelled measured.
+C21,A1,OK,likely=-; best=; x_off=/; rating=NOT TESTED,no evidence file (NOT TESTED row); nothing to recompute,Checked that the reason is given.
+C21,A2,OK,US$10-12/m2,,"Number, unit and section found in the cited document(s)."
+C21,A3,OK,NOT TESTED,NOT TESTED,NOT TESTED accepted.
+C21,A4,OK,-,,No modelled/calculated value labelled measured.
+W01,A1,UNCLEAR,likely=100; best=100; x_off=1.35/1.35; rating=PARTLY,"Finding 01 text: weather-file median ~100 W/m2 (flat), standard sky formula ~62 W/m2, ""real value somewhere in that range""; doc 02 formula reproduces 97.8 W/m2","100 is the TOP of the 62-100 range the evidence gives, not a central (likely) value; mid-range ~81. W01 rating stays PARTLY either way (135/81 = 1.67x)."
+W01,A2,OK,150 W/m2,,"Number, unit and section found in the cited document(s)."
+W01,A3,OK,PARTLY,PARTLY,Rule re-applied: same rating.
+W01,A4,OK,CALCULATION (published inputs),,No modelled/calculated value labelled measured.
+W02,A1,UNCLEAR,likely=100; best=100; x_off=1.00/1.00; rating=RIGHT,same as W01: 62-100 W/m2 flat surface; vertical facade gets roughly half,"100 used as ""likely"" is the upper end of the evidence range; see A3."
+W02,A2,OK,98 W/m2,,"Number, unit and section found in the cited document(s)."
+W02,A3,DISAGREE,RIGHT,PARTLY (borderline),"""Likely"" 100 W/m2 is the top of the evidence range (62-100, Finding 01). Mid-range ~81 -> 88.2/81 = 1.09x -> PARTLY. Also doc 00 C1 applies the 98 W/m2 to the vertical facade, which Finding 01 says sees about half the sky. Finding 01 does say ""98 W/m2 was about the right size"", so RIGHT is defensible only for a flat roof surface."
+W02,A4,OK,CALCULATION (published inputs),,No modelled/calculated value labelled measured.
+W03,A1,OK,likely=0.1; best=20.9; x_off=3708.00/17.74; rating=WRONG,"Finding 01: facade 0.1 L/m2/yr likely (0.0-0.4), roof 30 deg 5.7 (1.5-20.9); tower ~7 m3/yr (1-43)","0.1 is rounded (7 m3 / 100,000 m2 = 0.07); x-off would be larger, rating unchanged."
+W03,A2,OK,412 L/m2/yr,,"Number, unit and section found in the cited document(s)."
+W03,A3,OK,WRONG,WRONG,Rule re-applied: same rating.
+W03,A4,OK,"MODELLED (hourly physics, 1,000 simulated years)",,No modelled/calculated value labelled measured.
+W04,A1,OK,"likely=dew forms, but 0.1 L/m2/yr on a facade; 5.7 on a tilted roof; best=; x_off=/; rating=PARTLY","Finding 01: facade 0.1, roof 5.7 L/m2/yr; doc 00 A2 night gaps reproduce 1.26-3.11 C",
+W04,A2,OK,dew mode realistic,,"Number, unit and section found in the cited document(s)."
+W04,A3,OK,PARTLY,PARTLY,Agree.
+W04,A4,OK,MODELLED,,No modelled/calculated value labelled measured.
+W05,A1,OK,likely=scales with W03; best=; x_off=3708.00/17.74; rating=WRONG,follows W03,
+W05,A2,OK,144-185 MWh/yr,,"Number, unit and section found in the cited document(s)."
+W05,A3,OK,WRONG,WRONG,Rule re-applied: same rating.
+W05,A4,OK,"MODELLED (hourly physics, 1,000 simulated years)",,No modelled/calculated value labelled measured.
+W06,A1,OK,likely=scales with W03; best=; x_off=3708.00/17.74; rating=WRONG,follows W03,
+W06,A2,OK,8.62 GWh/yr,,"Number, unit and section found in the cited document(s)."
+W06,A3,OK,WRONG,WRONG,Rule re-applied: same rating.
+W06,A4,OK,"MODELLED (hourly physics, 1,000 simulated years)",,No modelled/calculated value labelled measured.
+W07,A1,OK,likely=0.173; best=0.72; x_off=13.89/3.33; rating=WRONG,0.12 x 0.1 g/m3 x 2 m/s x 2 m2 = 0.1728 L/h likely; 0.25 x 0.2 x 2 x 2 = 0.72 L/h best (part0_inputs_and_sources.csv),
+W07,A2,OK,2.4-2.8 L/h,,"Number, unit and section found in the cited document(s)."
+W07,A3,OK,WRONG,WRONG,Rule re-applied: same rating.
+W07,A4,OK,CALCULATION (published inputs),,No modelled/calculated value labelled measured.
+W08,A1,OK,likely=1.38; best=5.76; x_off=22.79/5.47; rating=WRONG,0.0864 L/m2/h x 16 h = 1.38; 0.36 x 16 = 5.76 L/m2/day,
+W08,A2,OK,35 L/m2/day,,"Number, unit and section found in the cited document(s)."
+W08,A3,OK,WRONG,WRONG,Rule re-applied: same rating.
+W08,A4,OK,CALCULATION (published inputs) + airport records,,No modelled/calculated value labelled measured.
+W09,A1,OK,likely=0.74; best=3.08; x_off=675.68/162.34; rating=WRONG,0.64 + 0.1 = 0.74; 2.68 + 0.4 = 3.08 L/m2/yr (part0_claims_vs_evidence row 20; Finding 01),
+W09,A2,OK,"500-2,000 L/m2/yr",,"Number, unit and section found in the cited document(s)."
+W09,A3,OK,WRONG,WRONG,Rule re-applied: same rating.
+W09,A4,OK,MODELLED + airport records,,No modelled/calculated value labelled measured.
+W10,A1,OK,likely=0.00234; best=0.0144; x_off=6418.29/1044.84; rating=WRONG,"15 % x 7/44,928 = 0.00234 %; 15 % x 43/44,928 = 0.0144 %",
+W10,A2,OK,15-20 %,,"Number, unit and section found in the cited document(s)."
+W10,A3,OK,WRONG,WRONG,Rule re-applied: same rating.
+W10,A4,OK,CALCULATION (published inputs),,No modelled/calculated value labelled measured.
+W11,A1,OK,likely=scales with W10; best=; x_off=6418.29/1044.84; rating=WRONG,follows W10; whole-stack check 2.324e6 kWh x 0.902 / 1e5 m2 = 20.96 kg/m2,
+W11,A2,OK,100-150 kg/m2/yr,,"Number, unit and section found in the cited document(s)."
+W11,A3,OK,WRONG,WRONG,Rule re-applied: same rating.
+W11,A4,OK,CALCULATION (published inputs),,No modelled/calculated value labelled measured.
+W12,A1,OK,likely=-; best=; x_off=/; rating=NOT TESTED,no evidence file (NOT TESTED row); nothing to recompute,Checked that the reason is given.
+W12,A2,OK,< US$0.05/L,,"Number, unit and section found in the cited document(s)."
+W12,A3,OK,NOT TESTED,NOT TESTED,NOT TESTED accepted.
+W12,A4,OK,-,,No modelled/calculated value labelled measured.
+W13,A1,OK,likely=-; best=; x_off=/; rating=NOT TESTED,no evidence file (NOT TESTED row); nothing to recompute,Checked that the reason is given.
+W13,A2,OK,-,,"Quoted correctly, but note doc 02 4.2 says the coating ""Passed"" these tests and kept >80 % ""after 1 full year of field operation"" - a statement that tests were done (see A3)."
+W13,A3,DISAGREE,NOT TESTED,WRONG or flag,"doc 02 4.2 says the TiO2 mesh coating ""Passed >1000 hours"" UV, ""Passed >=1000 hours"" ASTM B117 and kept >80 % ""after 1 full year of field operation"". The README says ""No layer material has been made or tested yet"". The statement that tests were passed is contradicted by the project's own README; NOT TESTED hides this. At minimum add this to the reason."
+W13,A4,OK,-,,No modelled/calculated value labelled measured.
+W14,A1,OK,likely=-; best=; x_off=/; rating=NOT TESTED,no evidence file (NOT TESTED row); nothing to recompute,Checked that the reason is given.
+W14,A2,OK,-,,"Number, unit and section found in the cited document(s)."
+W14,A3,OK,NOT TESTED,NOT TESTED,NOT TESTED accepted.
+W14,A4,OK,-,,No modelled/calculated value labelled measured.
+W15,A1,OK,likely=-; best=; x_off=/; rating=NOT TESTED,no evidence file (NOT TESTED row); nothing to recompute,Checked that the reason is given.
+W15,A2,OK,-,,"Number, unit and section found in the cited document(s)."
+W15,A3,OK,NOT TESTED,NOT TESTED,NOT TESTED accepted.
+W15,A4,OK,-,,No modelled/calculated value labelled measured.
+W16,A1,OK,likely=-; best=; x_off=/; rating=NOT TESTED,no evidence file (NOT TESTED row); nothing to recompute,Checked that the reason is given.
+W16,A2,OK,-,,"Number, unit and section found in the cited document(s)."
+W16,A3,OK,NOT TESTED,NOT TESTED,NOT TESTED accepted.
+W16,A4,OK,-,,No modelled/calculated value labelled measured.
+W17,A1,OK,likely=-; best=; x_off=/; rating=NOT TESTED,no evidence file (NOT TESTED row); nothing to recompute,Checked that the reason is given.
+W17,A2,OK,-,,"Number, unit and section found in the cited document(s)."
+W17,A3,DISAGREE,NOT TESTED,NOT TESTED (reason wrong),"Reason says ""lab/material property - no sample"". It is a calculation: 0.0005 x 2 x 0.01 = 1e-5 kg/s = 0.036 kg/h reproduces, but the units do not work (kg/m2.s x m2 x kg/m3 is not kg/s), so the formula as written is dimensionally wrong."
+W17,A4,OK,-,,No modelled/calculated value labelled measured.
+P01,A1,MISMATCH,likely=10 mm: 0.42; 20 mm: 0.84 kWh/m2; best=; x_off=/; rating=PARTLY,"10 mm: 0.425; 20 mm: 0.850 kWh/m2 (850 kg/m3, 180 kJ/kg); 14.1-23.5 mm needed for 0.6-1.0",Trivial: table says 20 mm = 0.84; same inputs give 0.85. Rating unaffected.
+P01,A2,OK,0.6-1.0 kWh/m2,,"Number, unit and section found in the cited document(s)."
+P01,A3,OK,PARTLY,PARTLY,Agree: 0.425-0.85 kWh/m2 for 10-20 mm; only thicker panels reach 0.6-1.0.
+P01,A4,OK,CALCULATION (published inputs),,No modelled/calculated value labelled measured.
+P02,A1,OK,likely=full melt-refreeze cycle on 1 % of wall-days; best=; x_off=/; rating=WRONG,"partD row 6 text: full cycle on 1 % of wall-days, stuck liquid 96 %",Text only; underlying model output not in upload.
+P02,A2,OK,60-100 MWh/day,,"Number, unit and section found in the cited document(s)."
+P02,A3,OK,WRONG,WRONG,Agree: storage exists on paper but is cycled on ~1 % of summer wall-days.
+P02,A4,OK,MODELLED (EnergyPlus),,No modelled/calculated value labelled measured.
+P03,A1,OK,likely=0; best=0.04; x_off=inf/83.25; rating=WRONG,partD rows 4/9 text: summer 12-18 h 0.01-0.04 MW; hottest day PCM alone -0.057 to +0.015 MW,"Text only; partC_peak_hottest_day.csv (named in partD row 9) is NOT in the upload, so the raw number could not be recomputed."
+P03,A2,OK,3.33-5.56 MW,,"Number, unit and section found in the cited document(s)."
+P03,A3,OK,WRONG,WRONG,Rule re-applied: same rating.
+P03,A4,OK,MODELLED (EnergyPlus),,No modelled/calculated value labelled measured.
+P04,A1,OK,likely=full cycle on 1 % of wall-days; best=; x_off=/; rating=WRONG,partD row 6 text,Text only.
+P04,A2,OK,daily cycle,,"Number, unit and section found in the cited document(s)."
+P04,A3,OK,WRONG,WRONG,Agree.
+P04,A4,OK,MODELLED (EnergyPlus),,No modelled/calculated value labelled measured.
+P05,A1,OK,likely=0 of 184 May-Oct nights reach 22 C; best=; x_off=/; rating=WRONG,partD row 7 text: 0 of 184 May-Oct nights reach 22 C,"Text only; weather file not in upload, not recomputed."
+P05,A2,UNCLEAR,works most nights,,"doc 03 6 only states the trigger rule (T_ext <= T_int - 2 C); ""works most nights"" is the table's paraphrase."
+P05,A3,DISAGREE,WRONG,PARTLY (borderline),"Detail 6: PARTLY ""if only under some conditions"". The rule fails on all May-Oct nights (when the PCM needs it) but works on cool-season nights. WRONG is defensible only if the claim is read as ""in summer""; say so in the reason."
+P05,A4,OK,WEATHER DATA (TMYx typical year),,No modelled/calculated value labelled measured.
+P06,A1,OK,likely=hottest room after 8 h: -0.1 to +0.1 C; best=; x_off=/; rating=WRONG,partD row 10 text: -0.1 to +0.1 C,Text only; partC_powercut_effect.csv is NOT in the upload.
+P06,A2,OK,noticeable delay,,"Number, unit and section found in the cited document(s)."
+P06,A3,OK,WRONG,WRONG,"Agree, with the caveat that ""delay of 6-12 h"" was tested only through a power-cut room-temperature proxy."
+P06,A4,OK,MODELLED (EnergyPlus),,No modelled/calculated value labelled measured.
+P07,A1,OK,likely=-; best=; x_off=/; rating=NOT TESTED,no evidence file (NOT TESTED row); nothing to recompute,Checked that the reason is given.
+P07,A2,OK,0.86-1.72 GWh/yr,,"Number, unit and section found in the cited document(s)."
+P07,A3,OK,NOT TESTED,NOT TESTED,NOT TESTED accepted.
+P07,A4,OK,-,,No modelled/calculated value labelled measured.
+P08,A1,OK,likely=-; best=; x_off=/; rating=NOT TESTED,no evidence file (NOT TESTED row); nothing to recompute,Checked that the reason is given.
+P08,A2,OK,67-141 %,,"Number, unit and section found in the cited document(s)."
+P08,A3,OK,NOT TESTED,NOT TESTED,NOT TESTED accepted.
+P08,A4,OK,-,,No modelled/calculated value labelled measured.
+P09,A1,OK,likely=-; best=; x_off=/; rating=NOT TESTED,no evidence file (NOT TESTED row); nothing to recompute,Checked that the reason is given.
+P09,A2,OK,>= 90 %,,"Number, unit and section found in the cited document(s)."
+P09,A3,OK,NOT TESTED,NOT TESTED,NOT TESTED accepted.
+P09,A4,OK,-,,No modelled/calculated value labelled measured.
+P10,A1,OK,likely=-; best=; x_off=/; rating=NOT TESTED,no evidence file (NOT TESTED row); nothing to recompute,Checked that the reason is given.
+P10,A2,OK,-,,"Number, unit and section found in the cited document(s)."
+P10,A3,OK,NOT TESTED,NOT TESTED,NOT TESTED accepted.
+P10,A4,OK,-,,No modelled/calculated value labelled measured.
+K01,A1,OK,likely=79.5 t/yr with the doc's own inputs (range 13-1325); best=; x_off=/; rating=NOT TESTED,"part0_carbon_capture.csv likely 79.515 t/yr (bad 13.25, good 1325.3); doc 00 E1 arithmetic reproduces 79.52",
+K01,A2,OK,79.5 t/yr,,"Number, unit and section found in the cited document(s)."
+K01,A3,OK,NOT TESTED,NOT TESTED,Agree.
+K01,A4,OK,CALCULATION (published inputs),,No modelled/calculated value labelled measured.
+K02,A1,OK,likely=0.06 % of the tower's own electricity CO2; best=; x_off=/; rating=WRONG,part0_carbon_capture.csv likely share_of_tower_emissions 0.063 %,
+K02,A2,UNCLEAR,meaningful,,"No sentence in doc 00 E or H1 says capture is ""meaningful""; doc 00 only adds 79.52 t into H1. The README itself says DAC is about 0.4 % of the total. The claim is inferred, not quoted."
+K02,A3,OK,WRONG,WRONG,"Agree on the substance (0.063 %), but see A2: the claim is inferred."
+K02,A4,OK,CALCULATION (published inputs),,No modelled/calculated value labelled measured.
+K03,A1,OK,likely=76 GJ/t = 10.8x commercial DAC; best=; x_off=/; rating=WRONG,regen_heat_GJ_per_t likely 75.74; x_times_commercial_DAC 10.82,
+K03,A2,OK,reasonable,,"Number, unit and section found in the cited document(s)."
+K03,A3,DISAGREE,WRONG,PARTLY (borderline),"Our likely 75.7 GJ/t lies INSIDE the doc's own 50-101 MJ/kg; doc 04 calls it ""large but not unexpected ... at prototype scale"". WRONG (10.8x commercial DAC) is defensible, but the claim is hedged; mark borderline for Pratham."
+K03,A4,OK,CALCULATION (published inputs) + PUBLISHED,,No modelled/calculated value labelled measured.
+K04,A1,OK,likely=holds only with wind-driven flow or a tiny sorbent face; best=; x_off=/; rating=PARTLY,"part0_claims_vs_evidence row 4 text: 11-75 W per m2 sorbent face; my check 0.15x45/0.6 = 11.3, 0.25x90/0.3 = 75 W/m2",
+K04,A2,OK,< 0.20 W,,"Number, unit and section found in the cited document(s)."
+K04,A3,OK,PARTLY,PARTLY,Agree.
+K04,A4,OK,CALCULATION (published inputs),,No modelled/calculated value labelled measured.
+K05,A1,OK,likely=grid heat: -1516 t/yr (adds CO2); free solar heat: about zero (-7 t/yr); best=; x_off=/; rating=WRONG,net_removal_if_heat_from_grid -1516.2 t; free solar -6.8 t (range -546 to +1312),
+K05,A2,OK,net removal,,"Number, unit and section found in the cited document(s)."
+K05,A3,OK,WRONG,WRONG,"Agree by detail 5 (likely -7 t/yr, zero within uncertainty)."
+K05,A4,OK,CALCULATION (published inputs),,No modelled/calculated value labelled measured.
+K06,A1,MISMATCH,likely=0.115; best=0.09; x_off=1.15/1.00; rating=PARTLY,"part0_carbon_capture.csv LIKELY row: solar_collector_m2_per_tile = 0.098 (bad 0.091, good 0.137)","Table uses 0.115 = midpoint of the 0.09-0.14 text range, which mixes the bad case (1 cycle/day) and good case (6 cycles/day). The likely case (doc design, 2 cycles/day) is 0.098 m2 (I reproduce 0.33 MJ/day / (0.35 x 9.658 MJ/m2/day) = 0.0976)."
+K06,A2,OK,0.05-0.10 m2,,"Number, unit and section found in the cited document(s)."
+K06,A3,DISAGREE,PARTLY,RIGHT (by rule),"Evidence file likely = 0.098 m2/tile, inside 0.05-0.10 -> RIGHT. If the team wants PARTLY because of night-cycle heat storage and 85-95 C heat, that is a judgement (detail 6) and how_rated must say so."
+K06,A4,OK,CALCULATION (published inputs),,No modelled/calculated value labelled measured.
+K07,A1,OK,likely=-; best=; x_off=/; rating=NOT TESTED,no evidence file (NOT TESTED row); nothing to recompute,Checked that the reason is given.
+K07,A2,OK,-,,"Number, unit and section found in the cited document(s)."
+K07,A3,OK,NOT TESTED,NOT TESTED,NOT TESTED accepted.
+K07,A4,OK,-,,No modelled/calculated value labelled measured.
+K08,A1,OK,likely=-; best=; x_off=/; rating=NOT TESTED,no evidence file (NOT TESTED row); nothing to recompute,Checked that the reason is given.
+K08,A2,OK,-,,"Number, unit and section found in the cited document(s)."
+K08,A3,OK,NOT TESTED,NOT TESTED,NOT TESTED accepted.
+K08,A4,OK,-,,No modelled/calculated value labelled measured.
+K09,A1,OK,likely=-; best=; x_off=/; rating=NOT TESTED,no evidence file (NOT TESTED row); nothing to recompute,Checked that the reason is given.
+K09,A2,OK,0.26-0.51 m3/h,,"Number, unit and section found in the cited document(s)."
+K09,A3,OK,NOT TESTED,NOT TESTED,"Agree; arithmetic reproduces 0.255-0.511 m3/h, but doc 04 design flow (0.15-0.25 m/s face velocity) is far larger, so ""wind alone is enough"" is doubtful."
+K09,A4,OK,-,,No modelled/calculated value labelled measured.
+S01,A1,OK,likely=0.594; best=0.594; x_off=1.00/1.00; rating=RIGHT,44.01/74.092 = 0.594,
+S01,A2,OK,0.59 t,,"Number, unit and section found in the cited document(s)."
+S01,A3,OK,RIGHT,RIGHT,Rule re-applied: same rating.
+S01,A4,OK,CALCULATION (published inputs),,No modelled/calculated value labelled measured.
+S02,A1,OK,likely=0.594; best=0.594; x_off=1.23/1.23; rating=PARTLY,0.594,
+S02,A2,OK,0.44 t,,"Number, unit and section found in the cited document(s)."
+S02,A3,OK,PARTLY,PARTLY,Rule re-applied: same rating.
+S02,A4,OK,CALCULATION (published inputs),,No modelled/calculated value labelled measured.
+S03,A1,OK,likely=1.09; best=1.09; x_off=1.00/1.00; rating=RIGHT,44.01/40.304 = 1.092; 133.87 t Ca(OH)2; 72.82 t MgO; ratio 1.84,
+S03,A2,OK,1.092 t per t,,"Number, unit and section found in the cited document(s)."
+S03,A3,OK,RIGHT,RIGHT,Rule re-applied: same rating.
+S03,A4,OK,CALCULATION (published inputs),,No modelled/calculated value labelled measured.
+S04,A1,MISMATCH,likely=making the lime emits 189 t to lock up 80 t: net +110 t/yr; best=; x_off=/; rating=WRONG,part0 likely: process 113.7 + kiln fuel 75.7 = 189.5 t; net +110.0 t,"Trivial rounding: 189.5 rounds to 190, table says 189. Net +110 correct."
+S04,A2,OK,net storage,,"Number, unit and section found in the cited document(s)."
+S04,A3,OK,WRONG,WRONG,Agree (net +110 t/yr).
+S04,A4,OK,CALCULATION (published inputs),,No modelled/calculated value labelled measured.
+S05,A1,OK,likely=converts the capsules to CaCO3 in the factory; best=; x_off=/; rating=WRONG,text row 10,
+S05,A2,OK,design step,,"Number, unit and section found in the cited document(s)."
+S05,A3,OK,WRONG,WRONG,Agree.
+S05,A4,OK,CALCULATION (published inputs),,No modelled/calculated value labelled measured.
+S06,A1,OK,likely=releases the stored CO2 again; best=; x_off=/; rating=WRONG,text row 11,
+S06,A2,OK,closed loop,,"Number, unit and section found in the cited document(s)."
+S06,A3,OK,WRONG,WRONG,Agree.
+S06,A4,OK,CALCULATION (published inputs),,No modelled/calculated value labelled measured.
+S07,A1,OK,likely=3.6; best=10.6; x_off=10.00/3.40; rating=WRONG,"part0_storage_foam_panels.csv likely 3.6 kg, good 10.6 kg",
+S07,A2,OK,40 kg,,"Number, unit and section found in the cited document(s)."
+S07,A3,OK,WRONG,WRONG,Rule re-applied: same rating.
+S07,A4,OK,CALCULATION (published inputs) + PUBLISHED,,No modelled/calculated value labelled measured.
+S08,A1,OK,likely=417-655 kg/m3 when fully carbonated; best=; x_off=/; rating=RIGHT,2710 x 0.44 x 0.35-0.55 = 417-655 kg/m3 (mid 536),
+S08,A2,OK,250 kg/m3,,"Number, unit and section found in the cited document(s)."
+S08,A3,DISAGREE,RIGHT,PARTLY,"A number claim (250 kg/m3) must be rated by the rule, not by judgement. Our value is higher: 417/275 = 1.52x, mid 536/275 = 1.95x -> PARTLY (detail 1: ""or the other way round if likely is higher""). Also S05 (rated WRONG) says the capsules arrive already carbonated, i.e. ~0 usable capacity for the building's CO2 - rating S08 RIGHT contradicts S05."
+S08,A4,OK,CALCULATION (published inputs),,No modelled/calculated value labelled measured.
+S09,A1,OK,likely=-; best=; x_off=/; rating=NOT TESTED,no evidence file (NOT TESTED row); nothing to recompute,Checked that the reason is given.
+S09,A2,OK,-,,"Number, unit and section found in the cited document(s)."
+S09,A3,OK,NOT TESTED,NOT TESTED,NOT TESTED accepted.
+S09,A4,OK,-,,No modelled/calculated value labelled measured.
+G01,A1,OK,likely=188; best=91.5; x_off=1.81/1.00; rating=PARTLY,part0_graphene_power.csv likely S197/E178/W157/N406 -> median 187.5 cm2; best 91.45,"Likely uses worst-month sun and 7 % net PV efficiency; with the doc 00 annual-mean basis it would be ~90 cm2. Defensible choice, but it decides the rating."
+G01,A2,OK,94 cm2,,"Number, unit and section found in the cited document(s)."
+G01,A3,OK,PARTLY,PARTLY,"Agree by rule; note the rating depends on the worst-month, 7 %-efficiency ""likely""; annual-mean sun with the doc's 10 % gives ~90 cm2 (RIGHT)."
+G01,A4,OK,CALCULATION (published inputs),,No modelled/calculated value labelled measured.
+G02,A1,OK,likely=44; best=44; x_off=1.00/1.00; rating=RIGHT,"50,000 nodes x 0.1 W x 8760 h = 43.8 MWh/yr (part0 text: 44)",
+G02,A2,OK,29.2-87.6 MWh/yr,,"Number, unit and section found in the cited document(s)."
+G02,A3,OK,RIGHT,RIGHT,Rule re-applied: same rating.
+G02,A4,OK,CALCULATION (published inputs),,No modelled/calculated value labelled measured.
+G03,A1,OK,likely=sensors yes; edge computers and actuators not in the budget; best=; x_off=/; rating=PARTLY,text row 15,
+G03,A2,OK,self-sustained,,"Number, unit and section found in the cited document(s)."
+G03,A3,OK,PARTLY,PARTLY,Agree.
+G03,A4,OK,CALCULATION (published inputs),,No modelled/calculated value labelled measured.
+G04,A1,OK,likely=MXene oxidises in humid air within weeks-months; best=; x_off=/; rating=PARTLY,text row 16,
+G04,A2,MISMATCH,15-25 yr facade,,"doc 06 section 1 names GO/MXene sensors but gives no lifetime; ""15-25 yr facade"" does not appear in doc 06 (15-25 yr is the doc 02 mesh life). The claimed value is misattributed."
+G04,A3,OK,PARTLY,PARTLY (borderline),Agree it is borderline PARTLY/WRONG; but see A2 (no lifetime number in doc 06).
+G04,A4,OK,PUBLISHED,,No modelled/calculated value labelled measured.
+G05,A1,OK,likely=-; best=; x_off=/; rating=NOT TESTED,no evidence file (NOT TESTED row); nothing to recompute,Checked that the reason is given.
+G05,A2,OK,-,,"Number, unit and section found in the cited document(s)."
+G05,A3,OK,NOT TESTED,NOT TESTED,NOT TESTED accepted.
+G05,A4,OK,-,,No modelled/calculated value labelled measured.
+H01,A1,OK,likely=2.32; best=4.33; x_off=9.08/4.87; rating=WRONG,2.324 / 4.331 GWh (day3_pairs.csv),
+H01,A2,OK,21.1-32.0 GWh/yr,,"Number, unit and section found in the cited document(s)."
+H01,A3,DISAGREE,WRONG,WRONG (unchanged),"Working says only capture and water must be added (<0.2 GWh), but doc 00 H1 also includes D5 sky-panel free cooling 0.862-1.724 GWh, which was not modelled (P07 NOT TESTED). Even crediting it in full: 21.1/(2.32+0.86) = 6.6x (WRONG); best 21.1/(4.33+1.72) = 3.5x. Rating stands, working is incomplete."
+H01,A4,OK,MODELLED (EnergyPlus),,No modelled/calculated value labelled measured.
+H02,A1,OK,likely=scales with H01; best=; x_off=9.08/4.87; rating=WRONG,follows H01,
+H02,A2,OK,"19,106-28,980 t/yr",,"Number, unit and section found in the cited document(s)."
+H02,A3,OK,WRONG,WRONG,Rule re-applied: same rating.
+H02,A4,OK,MODELLED (EnergyPlus),,No modelled/calculated value labelled measured.
+H03,A1,OK,likely=scales with H01; best=; x_off=9.08/4.87; rating=WRONG,follows H01,
+H03,A2,OK,US$1.88-2.81 M/yr,,"Number, unit and section found in the cited document(s)."
+H03,A3,OK,WRONG,WRONG,Rule re-applied: same rating.
+H03,A4,OK,MODELLED (EnergyPlus),,No modelled/calculated value labelled measured.
+H04,A1,OK,likely=scales with H01; best=; x_off=9.08/4.87; rating=WRONG,follows H01,
+H04,A2,OK,12-18 towers,,"Number, unit and section found in the cited document(s)."
+H04,A3,OK,WRONG,WRONG,Rule re-applied: same rating.
+H04,A4,OK,MODELLED (EnergyPlus),,No modelled/calculated value labelled measured.
+I01,A1,OK,likely=388; best=232; x_off=2.15/1.29; rating=PARTLY,median of the 10 measured=yes EUIs in gap3_benchmarks.csv = 387.5; lowest (closest to claim) 232.4,
+I01,A2,OK,164 kWh/m2/yr,,"Number, unit and section found in the cited document(s)."
+I01,A3,OK,PARTLY,PARTLY,Rule re-applied: same rating.
+I01,A4,OK,PUBLISHED (measured offices),,No modelled/calculated value labelled measured.
+I02,A1,OK,likely=59.3; best=; x_off=1.00/; rating=RIGHT,"(cooling+fans+pumps+heating)/total over the 12 dual_tint base runs: median 59.29 %, range 48.7-66.4 %","The 12 runs are two very different towers: SkynovaX 48.7-55.4 %, slender glass 63.2-66.3 %; the pooled median sits between the two groups. See A3."
+I02,A2,OK,60 %,,"Number, unit and section found in the cited document(s)."
+I02,A3,UNCLEAR,RIGHT,RIGHT or PARTLY,"Pooled median 59.3 % of two different towers (SkynovaX 48.7-55.4 %, slender 63.2-66.3 %). SkynovaX tower alone: median 53.6 % -> 54/53.6 = 1.01x -> PARTLY by a hair; SkynovaX tower in Bahrain 55.4 % -> RIGHT. Without electric reheat counted as AC the pooled median is 54.5 %. Borderline; state which tower/city is used."
+I02,A4,OK,MODELLED (EnergyPlus),,No modelled/calculated value labelled measured.
+I03,A1,OK,likely=0.568; best=0.902; x_off=1.43/1.00; rating=PARTLY,"economics_and_grid.csv grid_factor_bahrain likely 0.568, high 0.902",
+I03,A2,OK,0.902 kg/kWh,,"Number, unit and section found in the cited document(s)."
+I03,A3,OK,PARTLY,PARTLY,Rule re-applied: same rating.
+I03,A4,OK,PUBLISHED,,No modelled/calculated value labelled measured.
+I04,A1,MISMATCH,likely=979; best=979; x_off=1.00/1.00; rating=RIGHT,2.68275 x 365 = 979.2 kWh/m2/yr,"Value is right, but the working says ""checked against pvlib (part0_check_vertical_sun_vs_pvlib.csv)"". That file is not in the upload and part0_summary.md says ""pvlib not installed (check skipped)"". The pvlib cross-check claim is unsupported."
+I04,A2,OK,928 kWh/m2/yr,,"Number, unit and section found in the cited document(s)."
+I04,A3,OK,RIGHT,RIGHT,Rule re-applied: same rating.
+I04,A4,OK,CALCULATION (published inputs) (weather file),,No modelled/calculated value labelled measured.
+I05,A1,OK,likely=-; best=; x_off=/; rating=NOT TESTED,no evidence file (NOT TESTED row); nothing to recompute,Checked that the reason is given.
+I05,A2,OK,-,,"Number, unit and section found in the cited document(s)."
+I05,A3,OK,NOT TESTED,NOT TESTED,NOT TESTED accepted.
+I05,A4,OK,-,,No modelled/calculated value labelled measured.
+I06,A1,OK,likely=-; best=; x_off=/; rating=NOT TESTED,no evidence file (NOT TESTED row); nothing to recompute,Checked that the reason is given.
+I06,A2,OK,"2,639 h",,"Number, unit and section found in the cited document(s)."
+I06,A3,DISAGREE,NOT TESTED,RIGHT (arithmetic check),"Pure astronomy arithmetic, like A01-A05: I reproduce 230 nights (day 104-333), 2,639.3 h, nights 10.36-13.51 h with doc 00 C2 formula. The physics problem (night hours are not dew hours) belongs to W03, not here."
+I06,A4,OK,-,,No modelled/calculated value labelled measured.
+A01,A1,OK,likely=22.91-33.40 C; best=; x_off=/; rating=RIGHT,22.915 / 33.402 C,
+A01,A2,OK,22.9-33.4 C,,"Number, unit and section found in the cited document(s)."
+A01,A3,OK,RIGHT,RIGHT,Agree.
+A01,A4,OK,CALCULATION (published inputs),,No modelled/calculated value labelled measured.
+A02,A1,OK,likely=19.39-35.38 g/m3; best=; x_off=/; rating=RIGHT,19.394 / 35.378 g/m3,
+A02,A2,OK,19.4-35.4 g/m3,,"Number, unit and section found in the cited document(s)."
+A02,A3,OK,RIGHT,RIGHT,Agree.
+A02,A4,OK,CALCULATION (published inputs),,No modelled/calculated value labelled measured.
+A03,A1,OK,likely=0.711; best=0.711; x_off=1.00/1.00; rating=RIGHT,0.7108 g/m3,
+A03,A2,OK,0.711 g/m3,,"Number, unit and section found in the cited document(s)."
+A03,A3,OK,RIGHT,RIGHT,Rule re-applied: same rating.
+A03,A4,OK,CALCULATION (published inputs),,No modelled/calculated value labelled measured.
+A04,A1,OK,likely=18.3; best=18.3; x_off=1.00/1.00; rating=RIGHT,"18.31 C (a=17.62, b=243.12)",
+A04,A2,OK,18 C,,"Number, unit and section found in the cited document(s)."
+A04,A3,OK,RIGHT,RIGHT,Rule re-applied: same rating.
+A04,A4,OK,CALCULATION (published inputs),,No modelled/calculated value labelled measured.
+A05,A1,OK,"likely=1,440 / 2,304 / 72 kg; best=; x_off=/; rating=RIGHT","1,440 / 2,304 / 72 kg",
+A05,A2,OK,"1,440 / 2,300 / 72 kg",,"Number, unit and section found in the cited document(s)."
+A05,A3,OK,RIGHT,RIGHT,Agree.
+A05,A4,OK,CALCULATION (published inputs),,No modelled/calculated value labelled measured.
+E01,A1,OK,"likely=2,592; best=2,592; x_off=1.00/1.00; rating=RIGHT","2,592 rows",
+E01,A2,OK,"2,592",,"Number, unit and section found in the cited document(s)."
+E01,A3,OK,RIGHT,RIGHT,Rule re-applied: same rating.
+E01,A4,OK,MEASURED (own sensor data),,Own sensor data (software/SkynovaX_Baseline.csv): correctly MEASURED.
+E02,A1,OK,likely=3.45; best=3.45; x_off=1.00/1.00; rating=RIGHT,min gap 3.448 C at 2026-11-12 19:21:45 (Magnus 17.62/243.12),
+E02,A2,OK,+3.4 C,,"Number, unit and section found in the cited document(s)."
+E02,A3,OK,RIGHT,RIGHT,Rule re-applied: same rating.
+E02,A4,OK,MEASURED (own sensor data),,Own sensor data (software/SkynovaX_Baseline.csv): correctly MEASURED.
+E03,A1,OK,likely=48; best=48; x_off=1.00/1.00; rating=RIGHT,"48 readings with |dT| > 2 C (19:24:31-19:27:57), max 2.20 C",
+E03,A2,OK,48,,"Number, unit and section found in the cited document(s)."
+E03,A3,OK,RIGHT,RIGHT,Rule re-applied: same rating.
+E03,A4,OK,MEASURED (own sensor data),,Own sensor data (software/SkynovaX_Baseline.csv): correctly MEASURED.
+E04,A1,OK,likely=78.4; best=78.4; x_off=1.00/1.00; rating=RIGHT,max outside RH 78.4 % at 19:21:45,
+E04,A2,OK,78.4 %,,"Number, unit and section found in the cited document(s)."
+E04,A3,OK,RIGHT,RIGHT,Rule re-applied: same rating.
+E04,A4,OK,MEASURED (own sensor data),,Own sensor data (software/SkynovaX_Baseline.csv): correctly MEASURED.
+H01,C,OK,6-21 % (about 5-17x),"17 %, 21 %, 6 %, 19 % (rows 1,2,3,8) -> 6-21 %; 1/0.21-1/0.06 = 4.8-16.7x","MATCH. Wording: ""Every doc 00 / doc 03 energy claim"" is too strong - partD row 4 (doc 00 D3 PCM peak) reached ~0 %, not 6-21 %. Also partD row 8 cites ""doc 00 E2""; the total is doc 00 H1."
+H02,C,OK,0 of 120; 2.59; 2.32; 4.55; 4.33,0 of 120 meet >=20 % / >=20.1 GWh / >=21.1 GWh; P50 2.593 % / 2.324 GWh; max 4.552 % / 4.331 GWh (same sample 45),"MATCH. day3_claims.csv labels the total as ""doc 00 E2""; should be H1."
+H03,C,OK,0.92/1.59/2.65; 2.28/4.42/7.36; 2.34/3.63/6.75,SkynovaX 0.920/1.590/2.646; slender 2.276/4.415/7.360; residential 2.337/3.632/6.751 (numpy linear percentiles),MATCH. 
+H04,C,OK,38 rows of day4a_headlines.csv,"All 38 rows reproduced. Recomputed from day4a_runs.csv (b_products, today, 2 towers x 6 cities, base = ..._dual_tint__none or ..._dual_clear__none; new_glass compared with dual_tint__none): PR70X 2.569/1.937/3.810; PR40X 3.166/2.238/4.416; SN4023 5.013/3.900/6.528 - all 18 product rows of day4a_product_ranking.csv match to 0.0005 points, too-dark counts match. 696 runs; future 40/96 base >300 h, 0/96 with PR70X; FWG present 2/12; today unmet 131.5/247.5; future rebased saving 1.975/2.788/4.896; SSP5-8.5 2080s rebased 7.53/15.36; FWG-TMYx -0.157/0.913; power cut 2.963/5.089 and 37.19/47.49; noreheat 2.337 vs 2.342 and 3.171 vs 5.744; EUI 168.9/184.9/192.7, 163.6/180.1/187.9, 255.3/267.5/272.6, 228.1/242.7/249.3",MATCH. day4a_chiller55.csv (named as from_file for the 2.09 % row) is NOT in the upload; I recomputed it from the d_chiller55 runs vs matching a_climate/b_products runs: max change 2.087 % (slender_glass Kuwait ssp585_2080 base) - matches. Paybacks checked against day4a_product_ranking.csv only (cost model not recomputed).
+H05,C,OK,0.01-11.5 % (P5 0.81; median 3.84; P95 9.52),"Original 150 LHS samples (sample_id 0-149, 300 pairs): min 0.007, P5 0.806, median 3.836, P95 9.520, max 11.502","MATCH. day4b_pairs.csv now holds 372 LHS pairs: 72 extra active-learning pairs (d4bal1-3, ids 1000-3011). Over all 372: P5 0.559, median 3.774, P95 9.569. The headline is right only if limited to the first 150 samples - say so."
+H06,C,OK,"linear 1.011 (0.762); GP 0.409 (0.957, LOCO 0.579); hybrid NN 0.636",day4b_models.csv: linear 1.0105 / 0.7617; gp 0.4088 / 0.9566 / loco 0.5794; nn_hybrid 0.6359,MATCH. Checked against the file only; I did not re-fit the models (cross-validation not re-run).
+H07,C,OK,21 of 30 (70 %) -> FAIL,"day4b_confirmation_check.csv: 30 designs, 70.0 %, must reach 85 -> FAIL; 0.70 x 30 = 21","MATCH. Per-design data not in the file, so the 21 is inferred from 70 %, not recounted."
+H08,C,OK,22/96; 10/84,22 of 96 PR70X+PR40X rows with |delta| <= 0.5 (0.229); 10 of 84 without slender_glass L250,MATCH. 
+H09,C,OK,1.24-3.61,"route L, PR70X+PR40X: 1.243-3.609 (summary medians reproduce from gap3_comparison.csv and from gap3_runs.csv)","MATCH. The 3.61 is slender_glass L250, which needed no added equipment (plugs 10.76 W/m2, identical to Day 4A, delta 0). For towers actually matched by adding equipment the range is 1.24-3.37."
+H10,C,OK,-0.12 to 0.96,route H: -0.116 to 0.962,MATCH. 
+H11,C,OK,1.45 / 1.14; 5.34 / 4.28,"PR40X cooling-only, median of 6 cities: SkynovaX H250 1.448, H400 1.141; slender H250 5.343, H400 4.276",MATCH. 
+H12,C,OK,1749-2891 (0 with reheat),"base-run median unmet heating h: 1748.5, 2642.2, 2890.7, 2199.0; with reheat 0 (max 0)",MATCH. 1748.5 shown as 1749 (round half up) - fine.
+H13,C,OK,244-408; 4 of 8,"reached EUI 244.1-407.5; 4 of 8 ""matched"" and 4 of 8 within +/-5 % (slender L400 is -5.4 %)",MATCH. 
+H14,C,OK,191777925 and 187220278,"g3repro runs 191,777,925.0 and 187,220,277.78 = day4a_runs.csv values exactly",MATCH. 
+H01-H14,C,UNCLEAR,stated_in documents,,"PROJECT_STATUS_READ_FIRST.md, Day4_Windows/DAY4B_SITTING2_REVIEW.md and Gap3_Measured/GAP3_REVIEW.md are NOT in the upload, so I could not check that the headlines are quoted correctly in those documents; I checked the values against the source files only."
+missing,B,MISSING,doc 03 6 (item 2),"Rooftop sky panels (10-20 % of facade area) ""ensure complete re-solidification during warm summer nights""",Contradicted by doc 00 D5 itself (11-37 % of the refreeze) and by the model (PCM stuck liquid on 96 % of summer wall-days). Likely WRONG. Not in table (P07 only covers the doc 00 GWh number).
+missing,B,MISSING,doc 00 C1,Dew rate 0.156 L/m2/h; 1.87 L/m2 per 12-h night (3.75 L per panel),"Finding 01: physical ceiling ~0.8 L/m2/night, best modelled night 0.59, typical 0.14 L/m2/night. Checkable now; likely WRONG (>5x vs typical)."
+missing,B,MISSING,doc 00 G1,"PV film is ""under 1 % of its patch of wall"" (0.315-0.944 %)","part0_graphene_power.csv likely shares 0.78-2.03 % (north 2.03 %), bad case up to 5.9 % -> PARTLY. Checkable now."
+missing,B,MISSING,doc 00 A4,"Roof sun 2,281 kWh/m2/yr; per-facade N 4.0 / E 9.4 / S 11.9 / W 11.3 MJ/m2/day; facade total 92.8 GWh/yr","part0_vertical_sun.csv gives S 12.0, E 9.9, W 11.6, N 5.1 MJ/m2/day (north 1.28x higher than the doc); roof not checked. Only the average (I04) is in the table."
+missing,B,MISSING,doc 02 6.1,"Benchmark table: CloudFisher Morocco 3-30 L/m2/day ($25-40/m2); Chile 1-10 L ($10-15); ""India (IIT Ropar) 316L SS + Nano-TiO2"" 10-25 L ($30-50); Namibia beetle plate 12-28 L (lab)","Published-benchmark claims, not in the table. part0 inputs already cite Klemm et al. 2012: 3-10 L/m2/day yearly averages at the foggiest sites. I did not search for the IIT Ropar source."
+missing,B,MISSING,README section 1,"Sensor-file details: 2 sessions (1,930 + 662 rows, 11 Nov 22:14-23:45, 12 Nov 18:08-19:30), ~1 reading per 2.5 s; outside 26.5-31.3 C / 55.6-78.4 % RH; surface 26.5-30.8 C / 56.1-68.1 % RH; gap fell from 7.8 to 3.4 C within 30 s; alerts 19:24-19:28; STANDBY on every row; Magnus constants differ by < 0.01 C",All checkable and I reproduce every one (mean step 2.51 s; 7.82 -> 3.45 C between 19:21:15 and 19:21:45; 0 ACTIVE rows; max dew-point difference 0.0053 C). Not in table (only E01-E04).
+missing,B,MISSING,README section 2,"DAC adds 79.5 t, ""about 0.4 % of the total""; "">99 %"" of CO2 is avoided power-plant CO2","79.5/19,106 = 0.42 %, 79.5/28,980 = 0.27 %: holds at the low end only. Not in table."
+missing,B,MISSING,README section 2; doc 00 H2; doc 00 C6; doc 00 B5,Money ~BHD 0.71-1.06 M; CO2 share of Bahrain 0.049-0.074 %; 0.0166 % of municipal water; coating lifetime saving US$342-641 per m2; 140 m3 per fog hour (C4); 55.3-62.2 GWh/yr kept off the building (B3),Conversions - by detail 9 they would follow H01 / W03 / C02 / W07 / C06. Arithmetic reproduces (0.706-1.056 M BHD; 0.0490-0.0743 %; 0.0166 %). Not listed.
+missing,B,MISSING,doc 00 B4 (last line),"""This alone gives 181-272 kg CO2 per m2 ... more than the 100-150 kg/m2 claimed in your Fog document, so that claim holds""",Yes/no claim; would follow C03/W11 -> WRONG. Not listed.
+missing,B,MISSING,doc 00 E5,Regeneration uses only 1.2-2.4 % of the sun on each tile; 3.06-6.11 MWh/day for the building; and states the CCL regenerates at 50-80 C,Arithmetic reproduces (collector 0.048-0.096 m2). Note: 50-80 C is a THIRD regeneration temperature (doc 04 says 40-80 and 85-95 C); K07 only lists doc 04.
+missing,B,MISSING,doc 00 D2,"PCM mass 1,080-2,000 t net, 1,728-3,200 t installed; 21.6-40 kg net per panel; 2-3 modules of <= 30 kg per panel",Arithmetic reproduces (34.56-64 kg installed -> 2-3 modules). Not in table (A05 covers doc 03 9 and D1 only).
+missing,B,MISSING,doc 00 B2,Dark wall peak 87.3 C (exceeds the 80 C coating limit); 596-670 W/m2 kept off the skin,Arithmetic reproduces (87.34 C). Not listed separately.
+missing,B,MISSING,doc 00 E2,Water outnumbers CO2 by mass about 46 to 1 (32.66 vs 0.711 g/m3),Reproduces 45.95. Not listed.
+missing,B,MISSING,doc 04 Eco-friendly section,"Tiles last 10-15 years, sorbent cassettes 3-7 years; ""no toxic amine vapors, no flammable solvents""; ""works in dry solid form (no liquid amines)""; passive airflow minimises fan electricity",Not in table. The amine claim sits uneasily with the EDA/PEI design (doc 04 9 itself plans amine-leaching tests). Would be NOT TESTED.
+missing,B,MISSING,"doc 05 (sections 4, 5 vs extraction table); 05b section 4","Microcapsules: ""Energy Requirement: Low"" vs doc 05 extraction table ""Energy Requirement: High""; 05b ""Parasitic energy load: Low"" although gas is moved by vacuum pumps",Internal contradiction; not in table.
+missing,B,MISSING,doc 05b section 2,"Sizing basis ""100,000 m2 floor area producing 1,000,000 kg CO2 per year""","Conflicts with doc 00 (100,000 m2 is the FACADE; floor area 1,020,408 m2). Not noted anywhere."
+missing,B,MISSING,doc 05 / 05b,"Carbonate ""chemically stable for thousands of years""; foam panels ""double as structural thermal and acoustic insulation""; panels reusable for ""hundreds of cycles""",Not in table (would be NOT TESTED; the carbonate stability is plausible from chemistry).
+missing,B,MISSING,"doc 01 sections 3, 6, 8.1, 8.4","Mechanical flexibility ""without micro-cracking""; high chemical resistance; ""all component materials non-toxic and fully recyclable""; aerogel lowers film conductivity; thermal emissivity 0.95 (used as an input in doc 00 B1-B2); filler budget 55+20+15+2-3+0.3-0.5+<=5 %","Not in table. Note the filler shares add to only 92.3-98.5 %, not 100 %; ""non-toxic"" is questionable for fluoroalkylsilanes. Would be NOT TESTED."
+missing,B,MISSING,doc 01 section 5,Substrate life 10-20 years; topcoat re-application every 3-5 years,Not in table (C18 covers coating life only).
+missing,B,MISSING,doc 02 3.2,"Formula 0.8 x 0.2 g/m3 x 2 m/s x 2 m2 ""+20 %"" gives 2.4 L/h","Doc arithmetic is itself wrong: 2.30 L/h x 1.2 = 2.76 L/h, not 2.4. Covered in spirit by W07 but not noted."
+missing,B,MISSING,doc 02 4.1 / 6.2,"Material table (k 16 vs 167 W/m.K; 8.0 vs 2.7 g/cm3; 304L 10-15 yr, Al 5-10 yr); amortisation over 10-15 yr (6.2) vs 15-25 yr life (4.1)",Not in table; the two lifetimes conflict. I did not check the property values against a handbook.
+missing,B,MISSING,"doc 03 sections 2, 4, 12","""Zero uncontrolled leakage, fire-safe facades""; paraffin 180-200 kJ/kg, salt hydrate 220-280 kJ/kg; Knauf SmartBoard field trials show measurable peak-temperature dampening",Not in table (P09 covers the 80-90 % retention only).
+missing,B,MISSING,doc 04 9,400 ppm = 0.41 mbar at 1 atm,Reproduces 0.405 mbar. Not listed (trivial).
+missing,B,MISSING,README section 1,DHT22 accuracy about +/-0.5 C and +/-2-5 % RH,Published spec; not in table; not checked by me.

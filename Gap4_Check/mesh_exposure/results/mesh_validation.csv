@@ -1,0 +1,5 @@
+check,value,passed
+"V1 pvlib vs Part 0 sun on walls (all four within 5 %, each within 10 %)",4.19 % (all four),True
+V2 flat dew condenser: share of nights with dew in the field range 27-55 %,44.8 %,True
+V3 wire heat balance closes every hour (max residual < 1e-6 W/m2),2.45e-11,True
+V4 chloride model vs measured Gulf values,not applicable: no chloride model was built (measured Gulf ranges used directly),n/a

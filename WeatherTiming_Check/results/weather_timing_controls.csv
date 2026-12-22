@@ -1,0 +1,3 @@
+control,rerun_kWh,committed_kWh,diff_pct,passed
+Day 2 skynovax_new baseline,138861080.55555555,138861080.55555555,0.0,True
+Day 4A skynovax dual_tint base,191777925.0,191777925.0,0.0,True

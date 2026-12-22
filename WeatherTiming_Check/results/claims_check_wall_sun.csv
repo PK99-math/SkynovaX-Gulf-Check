@@ -1,0 +1,6 @@
+id,wall,claimed_MJ_m2_day,official_file,rating_official,x_off_official,corrected_copy,rating_corrected,x_off_corrected
+I07a,N,4.0,5.1,PARTLY,1.159,5.11,PARTLY,1.161
+I07b,E,9.4,9.88,RIGHT,1.0,11.03,PARTLY,1.067
+I07c,S,11.9,12.05,RIGHT,1.0,12.03,RIGHT,1.0
+I07d,W,11.3,11.6,RIGHT,1.0,10.47,RIGHT,1.0
+I04,all four (kWh/m2/yr),928.0,979.0,RIGHT,1.0,979.0,RIGHT,1.0

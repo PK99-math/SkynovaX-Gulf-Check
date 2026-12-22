@@ -1,0 +1,21 @@
+2026-12-12 20:23  sitting 2 started
+2026-12-12 20:24  al1: guide = gp; chose 12 buildings, model spread 0.82-1.23 points (pool median 0.39)
+2026-12-12 20:38  al1: done; CV error now 1.062 points, R2 0.732
+2026-12-12 20:38  STAGE al1 OK (15 min)
+2026-12-12 20:39  al2: guide = gp; chose 12 buildings, model spread 0.74-0.82 points (pool median 0.38)
+2026-12-12 20:53  al2: done; CV error now 1.036 points, R2 0.734
+2026-12-12 20:53  STAGE al2 OK (15 min)
+2026-12-12 20:54  al3: guide = gp; chose 12 buildings, model spread 0.65-0.80 points (pool median 0.36)
+2026-12-12 21:07  al3: done; CV error now 1.011 points, R2 0.762
+2026-12-12 21:07  STAGE al3 OK (14 min)
+2026-12-12 22:00  STAGE models OK (53 min)
+2026-12-12 22:00  explain: vectorised inputs match the slow version (largest difference 0.0e+00)
+2026-12-12 22:01  explain: Sobol vs SHAP Spearman 0.94 (rule >= 0.8); top inputs ['new_SHGC_ratio', 'air_u', 'plate_m', 'new_U_frac']
+2026-12-12 22:01  explain: out-of-range detector flags 26 % of worst-predicted left-out-city cases (rule >= 80 %), false alarms on ordinary buildings 10 %
+2026-12-12 22:01  STAGE explain OK (0 min)
+2026-12-12 22:01  search: 36864 designs checked, 0 blocked as out of range; 3000 trade-off designs on the fronts; 24 designs chosen for EnergyPlus confirmation
+2026-12-12 22:01  STAGE search OK (0 min)
+2026-12-12 22:12  confirm: 30 designs, 70 % inside the model 90 % interval (rule >= 85 %)
+2026-12-12 22:12  STAGE confirm OK (11 min)
+2026-12-12 22:12  summary: results/DAY4B_SITTING2.md written. Sitting 2 FINISHED.
+2026-12-12 22:12  STAGE summary OK (0 min)

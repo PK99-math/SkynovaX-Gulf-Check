@@ -1,0 +1,310 @@
+﻿n,year,month,shhr,indicator,lmw_shr,unit,lwhd,value
+1.0,2018,January,ينايـر,Thunder Storm,العواصف الرعدية,Number,عدد,0
+2.0,2018,February,فبرايـر,Thunder Storm,العواصف الرعدية,Number,عدد,2
+3.0,2018,March,مــارس,Thunder Storm,العواصف الرعدية,Number,عدد,0
+4.0,2018,April,أبريــل,Thunder Storm,العواصف الرعدية,Number,عدد,3
+5.0,2018,May,مايـــو,Thunder Storm,العواصف الرعدية,Number,عدد,0
+6.0,2018,June,يونيــو,Thunder Storm,العواصف الرعدية,Number,عدد,0
+7.0,2018,July,يوليــو,Thunder Storm,العواصف الرعدية,Number,عدد,0
+8.0,2018,August,أغسطـس,Thunder Storm,العواصف الرعدية,Number,عدد,0
+9.0,2018,September,سبتمبـر,Thunder Storm,العواصف الرعدية,Number,عدد,0
+10.0,2018,October,أكتوبـر,Thunder Storm,العواصف الرعدية,Number,عدد,6
+11.0,2018,November,نوفمبـر,Thunder Storm,العواصف الرعدية,Number,عدد,3
+12.0,2018,December,ديسمبــر,Thunder Storm,العواصف الرعدية,Number,عدد,1
+13.0,2018,January,ينايـر,Dust Storm,العواصف الرملية,Number,عدد,1
+14.0,2018,February,فبرايـر,Dust Storm,العواصف الرملية,Number,عدد,1
+15.0,2018,March,مــارس,Dust Storm,العواصف الرملية,Number,عدد,1
+16.0,2018,April,أبريــل,Dust Storm,العواصف الرملية,Number,عدد,0
+17.0,2018,May,مايـــو,Dust Storm,العواصف الرملية,Number,عدد,1
+18.0,2018,June,يونيــو,Dust Storm,العواصف الرملية,Number,عدد,0
+19.0,2018,July,يوليــو,Dust Storm,العواصف الرملية,Number,عدد,0
+20.0,2018,August,أغسطـس,Dust Storm,العواصف الرملية,Number,عدد,0
+21.0,2018,September,سبتمبـر,Dust Storm,العواصف الرملية,Number,عدد,0
+22.0,2018,October,أكتوبـر,Dust Storm,العواصف الرملية,Number,عدد,0
+23.0,2018,November,نوفمبـر,Dust Storm,العواصف الرملية,Number,عدد,0
+24.0,2018,December,ديسمبــر,Dust Storm,العواصف الرملية,Number,عدد,0
+25.0,2018,January,ينايـر,Fog,الضباب,Number,عدد,1
+26.0,2018,February,فبرايـر,Fog,الضباب,Number,عدد,2
+27.0,2018,March,مــارس,Fog,الضباب,Number,عدد,0
+28.0,2018,April,أبريــل,Fog,الضباب,Number,عدد,0
+29.0,2018,May,مايـــو,Fog,الضباب,Number,عدد,0
+30.0,2018,June,يونيــو,Fog,الضباب,Number,عدد,0
+31.0,2018,July,يوليــو,Fog,الضباب,Number,عدد,0
+32.0,2018,August,أغسطـس,Fog,الضباب,Number,عدد,0
+33.0,2018,September,سبتمبـر,Fog,الضباب,Number,عدد,0
+34.0,2018,October,أكتوبـر,Fog,الضباب,Number,عدد,0
+35.0,2018,November,نوفمبـر,Fog,الضباب,Number,عدد,0
+36.0,2018,December,ديسمبــر,Fog,الضباب,Number,عدد,0
+37.0,2019,January,ينايـر,Thunder Storm,العواصف الرعدية,Number,عدد,0
+38.0,2019,February,فبرايـر,Thunder Storm,العواصف الرعدية,Number,عدد,5
+39.0,2019,March,مــارس,Thunder Storm,العواصف الرعدية,Number,عدد,5
+40.0,2019,April,أبريــل,Thunder Storm,العواصف الرعدية,Number,عدد,8
+41.0,2019,May,مايـــو,Thunder Storm,العواصف الرعدية,Number,عدد,0
+42.0,2019,June,يونيــو,Thunder Storm,العواصف الرعدية,Number,عدد,0
+43.0,2019,July,يوليــو,Thunder Storm,العواصف الرعدية,Number,عدد,0
+44.0,2019,August,أغسطـس,Thunder Storm,العواصف الرعدية,Number,عدد,0
+45.0,2019,September,سبتمبـر,Thunder Storm,العواصف الرعدية,Number,عدد,0
+46.0,2019,October,أكتوبـر,Thunder Storm,العواصف الرعدية,Number,عدد,0
+47.0,2019,November,نوفمبـر,Thunder Storm,العواصف الرعدية,Number,عدد,1
+48.0,2019,December,ديسمبــر,Thunder Storm,العواصف الرعدية,Number,عدد,3
+49.0,2019,January,ينايـر,Dust Storm,العواصف الرملية,Number,عدد,1
+50.0,2019,February,فبرايـر,Dust Storm,العواصف الرملية,Number,عدد,0
+51.0,2019,March,مــارس,Dust Storm,العواصف الرملية,Number,عدد,0
+52.0,2019,April,أبريــل,Dust Storm,العواصف الرملية,Number,عدد,1
+53.0,2019,May,مايـــو,Dust Storm,العواصف الرملية,Number,عدد,0
+54.0,2019,June,يونيــو,Dust Storm,العواصف الرملية,Number,عدد,0
+55.0,2019,July,يوليــو,Dust Storm,العواصف الرملية,Number,عدد,0
+56.0,2019,August,أغسطـس,Dust Storm,العواصف الرملية,Number,عدد,0
+57.0,2019,September,سبتمبـر,Dust Storm,العواصف الرملية,Number,عدد,0
+58.0,2019,October,أكتوبـر,Dust Storm,العواصف الرملية,Number,عدد,0
+59.0,2019,November,نوفمبـر,Dust Storm,العواصف الرملية,Number,عدد,0
+60.0,2019,December,ديسمبــر,Dust Storm,العواصف الرملية,Number,عدد,0
+61.0,2019,January,ينايـر,Fog,الضباب,Number,عدد,0
+62.0,2019,February,فبرايـر,Fog,الضباب,Number,عدد,0
+63.0,2019,March,مــارس,Fog,الضباب,Number,عدد,0
+64.0,2019,April,أبريــل,Fog,الضباب,Number,عدد,0
+65.0,2019,May,مايـــو,Fog,الضباب,Number,عدد,0
+66.0,2019,June,يونيــو,Fog,الضباب,Number,عدد,0
+67.0,2019,July,يوليــو,Fog,الضباب,Number,عدد,0
+68.0,2019,August,أغسطـس,Fog,الضباب,Number,عدد,0
+69.0,2019,September,سبتمبـر,Fog,الضباب,Number,عدد,0
+70.0,2019,October,أكتوبـر,Fog,الضباب,Number,عدد,0
+71.0,2019,November,نوفمبـر,Fog,الضباب,Number,عدد,0
+72.0,2019,December,ديسمبــر,Fog,الضباب,Number,عدد,0
+73.0,2020,January,ينايـر,Thunder Storm,العواصف الرعدية,Number,عدد,1
+74.0,2020,February,فبرايـر,Thunder Storm,العواصف الرعدية,Number,عدد,0
+75.0,2020,March,مــارس,Thunder Storm,العواصف الرعدية,Number,عدد,1
+76.0,2020,April,أبريــل,Thunder Storm,العواصف الرعدية,Number,عدد,8
+77.0,2020,May,مايـــو,Thunder Storm,العواصف الرعدية,Number,عدد,2
+78.0,2020,June,يونيــو,Thunder Storm,العواصف الرعدية,Number,عدد,0
+79.0,2020,July,يوليــو,Thunder Storm,العواصف الرعدية,Number,عدد,0
+80.0,2020,August,أغسطـس,Thunder Storm,العواصف الرعدية,Number,عدد,0
+81.0,2020,September,سبتمبـر,Thunder Storm,العواصف الرعدية,Number,عدد,0
+82.0,2020,October,أكتوبـر,Thunder Storm,العواصف الرعدية,Number,عدد,0
+83.0,2020,November,نوفمبـر,Thunder Storm,العواصف الرعدية,Number,عدد,0
+84.0,2020,December,ديسمبــر,Thunder Storm,العواصف الرعدية,Number,عدد,0
+85.0,2020,January,ينايـر,Dust Storm,العواصف الرملية,Number,عدد,0
+86.0,2020,February,فبرايـر,Dust Storm,العواصف الرملية,Number,عدد,1
+87.0,2020,March,مــارس,Dust Storm,العواصف الرملية,Number,عدد,0
+88.0,2020,April,أبريــل,Dust Storm,العواصف الرملية,Number,عدد,0
+89.0,2020,May,مايـــو,Dust Storm,العواصف الرملية,Number,عدد,0
+90.0,2020,June,يونيــو,Dust Storm,العواصف الرملية,Number,عدد,0
+91.0,2020,July,يوليــو,Dust Storm,العواصف الرملية,Number,عدد,0
+92.0,2020,August,أغسطـس,Dust Storm,العواصف الرملية,Number,عدد,0
+93.0,2020,September,سبتمبـر,Dust Storm,العواصف الرملية,Number,عدد,0
+94.0,2020,October,أكتوبـر,Dust Storm,العواصف الرملية,Number,عدد,0
+95.0,2020,November,نوفمبـر,Dust Storm,العواصف الرملية,Number,عدد,0
+96.0,2020,December,ديسمبــر,Dust Storm,العواصف الرملية,Number,عدد,0
+97.0,2020,January,ينايـر,Fog,الضباب,Number,عدد,0
+98.0,2020,February,فبرايـر,Fog,الضباب,Number,عدد,0
+99.0,2020,March,مــارس,Fog,الضباب,Number,عدد,1
+100.0,2020,April,أبريــل,Fog,الضباب,Number,عدد,0
+101.0,2020,May,مايـــو,Fog,الضباب,Number,عدد,0
+102.0,2020,June,يونيــو,Fog,الضباب,Number,عدد,0
+103.0,2020,July,يوليــو,Fog,الضباب,Number,عدد,0
+104.0,2020,August,أغسطـس,Fog,الضباب,Number,عدد,0
+105.0,2020,September,سبتمبـر,Fog,الضباب,Number,عدد,0
+106.0,2020,October,أكتوبـر,Fog,الضباب,Number,عدد,0
+107.0,2020,November,نوفمبـر,Fog,الضباب,Number,عدد,0
+108.0,2020,December,ديسمبــر,Fog,الضباب,Number,عدد,0
+109.0,2021,January,ينايـر,Thunder Storm,العواصف الرعدية,Number,عدد,0
+110.0,2021,February,فبرايـر,Thunder Storm,العواصف الرعدية,Number,عدد,1
+111.0,2021,March,مــارس,Thunder Storm,العواصف الرعدية,Number,عدد,0
+112.0,2021,April,أبريــل,Thunder Storm,العواصف الرعدية,Number,عدد,1
+113.0,2021,May,مايـــو,Thunder Storm,العواصف الرعدية,Number,عدد,2
+114.0,2021,June,يونيــو,Thunder Storm,العواصف الرعدية,Number,عدد,0
+115.0,2021,July,يوليــو,Thunder Storm,العواصف الرعدية,Number,عدد,0
+116.0,2021,August,أغسطـس,Thunder Storm,العواصف الرعدية,Number,عدد,0
+117.0,2021,September,سبتمبـر,Thunder Storm,العواصف الرعدية,Number,عدد,0
+118.0,2021,October,أكتوبـر,Thunder Storm,العواصف الرعدية,Number,عدد,0
+119.0,2021,November,نوفمبـر,Thunder Storm,العواصف الرعدية,Number,عدد,0
+120.0,2021,December,ديسمبــر,Thunder Storm,العواصف الرعدية,Number,عدد,1
+121.0,2021,January,ينايـر,Dust Storm,العواصف الرملية,Number,عدد,0
+122.0,2021,February,فبرايـر,Dust Storm,العواصف الرملية,Number,عدد,0
+123.0,2021,March,مــارس,Dust Storm,العواصف الرملية,Number,عدد,1
+124.0,2021,April,أبريــل,Dust Storm,العواصف الرملية,Number,عدد,0
+125.0,2021,May,مايـــو,Dust Storm,العواصف الرملية,Number,عدد,0
+126.0,2021,June,يونيــو,Dust Storm,العواصف الرملية,Number,عدد,1
+127.0,2021,July,يوليــو,Dust Storm,العواصف الرملية,Number,عدد,0
+128.0,2021,August,أغسطـس,Dust Storm,العواصف الرملية,Number,عدد,0
+129.0,2021,September,سبتمبـر,Dust Storm,العواصف الرملية,Number,عدد,0
+130.0,2021,October,أكتوبـر,Dust Storm,العواصف الرملية,Number,عدد,0
+131.0,2021,November,نوفمبـر,Dust Storm,العواصف الرملية,Number,عدد,0
+132.0,2021,December,ديسمبــر,Dust Storm,العواصف الرملية,Number,عدد,0
+133.0,2021,January,ينايـر,Fog,الضباب,Number,عدد,1
+134.0,2021,February,فبرايـر,Fog,الضباب,Number,عدد,1
+135.0,2021,March,مــارس,Fog,الضباب,Number,عدد,0
+136.0,2021,April,أبريــل,Fog,الضباب,Number,عدد,0
+137.0,2021,May,مايـــو,Fog,الضباب,Number,عدد,0
+138.0,2021,June,يونيــو,Fog,الضباب,Number,عدد,0
+139.0,2021,July,يوليــو,Fog,الضباب,Number,عدد,0
+140.0,2021,August,أغسطـس,Fog,الضباب,Number,عدد,0
+141.0,2021,September,سبتمبـر,Fog,الضباب,Number,عدد,0
+142.0,2021,October,أكتوبـر,Fog,الضباب,Number,عدد,0
+143.0,2021,November,نوفمبـر,Fog,الضباب,Number,عدد,0
+144.0,2021,December,ديسمبــر,Fog,الضباب,Number,عدد,0
+145.0,2022,January,ينايـر,Thunder Storm,العواصف الرعدية,Number,عدد,4
+146.0,2022,February,فبرايـر,Thunder Storm,العواصف الرعدية,Number,عدد,0
+147.0,2022,March,مــارس,Thunder Storm,العواصف الرعدية,Number,عدد,0
+148.0,2022,April,أبريــل,Thunder Storm,العواصف الرعدية,Number,عدد,1
+149.0,2022,May,مايـــو,Thunder Storm,العواصف الرعدية,Number,عدد,1
+150.0,2022,June,يونيــو,Thunder Storm,العواصف الرعدية,Number,عدد,0
+151.0,2022,July,يوليــو,Thunder Storm,العواصف الرعدية,Number,عدد,1
+152.0,2022,August,أغسطـس,Thunder Storm,العواصف الرعدية,Number,عدد,0
+153.0,2022,September,سبتمبـر,Thunder Storm,العواصف الرعدية,Number,عدد,1
+154.0,2022,October,أكتوبـر,Thunder Storm,العواصف الرعدية,Number,عدد,0
+155.0,2022,November,نوفمبـر,Thunder Storm,العواصف الرعدية,Number,عدد,0
+156.0,2022,December,ديسمبــر,Thunder Storm,العواصف الرعدية,Number,عدد,1
+157.0,2022,January,ينايـر,Dust Storm,العواصف الرملية,Number,عدد,0
+158.0,2022,February,فبرايـر,Dust Storm,العواصف الرملية,Number,عدد,0
+159.0,2022,March,مــارس,Dust Storm,العواصف الرملية,Number,عدد,1
+160.0,2022,April,أبريــل,Dust Storm,العواصف الرملية,Number,عدد,0
+161.0,2022,May,مايـــو,Dust Storm,العواصف الرملية,Number,عدد,4
+162.0,2022,June,يونيــو,Dust Storm,العواصف الرملية,Number,عدد,0
+163.0,2022,July,يوليــو,Dust Storm,العواصف الرملية,Number,عدد,0
+164.0,2022,August,أغسطـس,Dust Storm,العواصف الرملية,Number,عدد,0
+165.0,2022,September,سبتمبـر,Dust Storm,العواصف الرملية,Number,عدد,0
+166.0,2022,October,أكتوبـر,Dust Storm,العواصف الرملية,Number,عدد,0
+167.0,2022,November,نوفمبـر,Dust Storm,العواصف الرملية,Number,عدد,0
+168.0,2022,December,ديسمبــر,Dust Storm,العواصف الرملية,Number,عدد,0
+169.0,2022,January,ينايـر,Fog,الضباب,Number,عدد,0
+170.0,2022,February,فبرايـر,Fog,الضباب,Number,عدد,1
+171.0,2022,March,مــارس,Fog,الضباب,Number,عدد,0
+172.0,2022,April,أبريــل,Fog,الضباب,Number,عدد,0
+173.0,2022,May,مايـــو,Fog,الضباب,Number,عدد,0
+174.0,2022,June,يونيــو,Fog,الضباب,Number,عدد,0
+175.0,2022,July,يوليــو,Fog,الضباب,Number,عدد,0
+176.0,2022,August,أغسطـس,Fog,الضباب,Number,عدد,0
+177.0,2022,September,سبتمبـر,Fog,الضباب,Number,عدد,0
+178.0,2022,October,أكتوبـر,Fog,الضباب,Number,عدد,0
+179.0,2022,November,نوفمبـر,Fog,الضباب,Number,عدد,0
+180.0,2022,December,ديسمبــر,Fog,الضباب,Number,عدد,0
+181.0,2023,January,ينايـر,Thunder Storm,العواصف الرعدية,Number,عدد,1
+182.0,2023,February,فبرايـر,Thunder Storm,العواصف الرعدية,Number,عدد,1
+183.0,2023,March,مــارس,Thunder Storm,العواصف الرعدية,Number,عدد,2
+184.0,2023,April,أبريــل,Thunder Storm,العواصف الرعدية,Number,عدد,2
+185.0,2023,May,مايـــو,Thunder Storm,العواصف الرعدية,Number,عدد,1
+186.0,2023,June,يونيــو,Thunder Storm,العواصف الرعدية,Number,عدد,0
+187.0,2023,July,يوليــو,Thunder Storm,العواصف الرعدية,Number,عدد,0
+188.0,2023,August,أغسطـس,Thunder Storm,العواصف الرعدية,Number,عدد,0
+189.0,2023,September,سبتمبـر,Thunder Storm,العواصف الرعدية,Number,عدد,0
+190.0,2023,October,أكتوبـر,Thunder Storm,العواصف الرعدية,Number,عدد,0
+191.0,2023,November,نوفمبـر,Thunder Storm,العواصف الرعدية,Number,عدد,4
+192.0,2023,December,ديسمبــر,Thunder Storm,العواصف الرعدية,Number,عدد,1
+193.0,2023,January,ينايـر,Dust Storm,العواصف الرملية,Number,عدد,0
+194.0,2023,February,فبرايـر,Dust Storm,العواصف الرملية,Number,عدد,0
+195.0,2023,March,مــارس,Dust Storm,العواصف الرملية,Number,عدد,0
+196.0,2023,April,أبريــل,Dust Storm,العواصف الرملية,Number,عدد,0
+197.0,2023,May,مايـــو,Dust Storm,العواصف الرملية,Number,عدد,0
+198.0,2023,June,يونيــو,Dust Storm,العواصف الرملية,Number,عدد,0
+199.0,2023,July,يوليــو,Dust Storm,العواصف الرملية,Number,عدد,0
+200.0,2023,August,أغسطـس,Dust Storm,العواصف الرملية,Number,عدد,0
+201.0,2023,September,سبتمبـر,Dust Storm,العواصف الرملية,Number,عدد,0
+202.0,2023,October,أكتوبـر,Dust Storm,العواصف الرملية,Number,عدد,0
+203.0,2023,November,نوفمبـر,Dust Storm,العواصف الرملية,Number,عدد,1
+204.0,2023,December,ديسمبــر,Dust Storm,العواصف الرملية,Number,عدد,0
+205.0,2023,January,ينايـر,Fog,الضباب,Number,عدد,0
+206.0,2023,February,فبرايـر,Fog,الضباب,Number,عدد,1
+207.0,2023,March,مــارس,Fog,الضباب,Number,عدد,0
+208.0,2023,April,أبريــل,Fog,الضباب,Number,عدد,0
+209.0,2023,May,مايـــو,Fog,الضباب,Number,عدد,0
+210.0,2023,June,يونيــو,Fog,الضباب,Number,عدد,0
+211.0,2023,July,يوليــو,Fog,الضباب,Number,عدد,0
+212.0,2023,August,أغسطـس,Fog,الضباب,Number,عدد,0
+213.0,2023,September,سبتمبـر,Fog,الضباب,Number,عدد,0
+214.0,2023,October,أكتوبـر,Fog,الضباب,Number,عدد,0
+215.0,2023,November,نوفمبـر,Fog,الضباب,Number,عدد,0
+216.0,2023,December,ديسمبــر,Fog,الضباب,Number,عدد,2
+217.0,2024,January,ينايـر,Thunder Storm,العواصف الرعدية,Number,عدد,0
+218.0,2024,February,فبرايـر,Thunder Storm,العواصف الرعدية,Number,عدد,1
+219.0,2024,March,مــارس,Thunder Storm,العواصف الرعدية,Number,عدد,6
+220.0,2024,April,أبريــل,Thunder Storm,العواصف الرعدية,Number,عدد,3
+221.0,2024,May,مايـــو,Thunder Storm,العواصف الرعدية,Number,عدد,3
+222.0,2024,June,يونيــو,Thunder Storm,العواصف الرعدية,Number,عدد,0
+223.0,2024,July,يوليــو,Thunder Storm,العواصف الرعدية,Number,عدد,0
+224.0,2024,August,أغسطـس,Thunder Storm,العواصف الرعدية,Number,عدد,0
+225.0,2024,September,سبتمبـر,Thunder Storm,العواصف الرعدية,Number,عدد,0
+226.0,2024,October,أكتوبـر,Thunder Storm,العواصف الرعدية,Number,عدد,0
+227.0,2024,November,نوفمبـر,Thunder Storm,العواصف الرعدية,Number,عدد,2
+228.0,2024,December,ديسمبــر,Thunder Storm,العواصف الرعدية,Number,عدد,0
+229.0,2024,January,ينايـر,Dust Storm,العواصف الرملية,Number,عدد,0
+230.0,2024,February,فبرايـر,Dust Storm,العواصف الرملية,Number,عدد,0
+231.0,2024,March,مــارس,Dust Storm,العواصف الرملية,Number,عدد,1
+232.0,2024,April,أبريــل,Dust Storm,العواصف الرملية,Number,عدد,0
+233.0,2024,May,مايـــو,Dust Storm,العواصف الرملية,Number,عدد,0
+234.0,2024,June,يونيــو,Dust Storm,العواصف الرملية,Number,عدد,0
+235.0,2024,July,يوليــو,Dust Storm,العواصف الرملية,Number,عدد,0
+236.0,2024,August,أغسطـس,Dust Storm,العواصف الرملية,Number,عدد,0
+237.0,2024,September,سبتمبـر,Dust Storm,العواصف الرملية,Number,عدد,0
+238.0,2024,October,أكتوبـر,Dust Storm,العواصف الرملية,Number,عدد,0
+239.0,2024,November,نوفمبـر,Dust Storm,العواصف الرملية,Number,عدد,0
+240.0,2024,December,ديسمبــر,Dust Storm,العواصف الرملية,Number,عدد,0
+241.0,2024,January,ينايـر,Fog,الضباب,Number,عدد,0
+242.0,2024,February,فبرايـر,Fog,الضباب,Number,عدد,0
+243.0,2024,March,مــارس,Fog,الضباب,Number,عدد,0
+244.0,2024,April,أبريــل,Fog,الضباب,Number,عدد,0
+245.0,2024,May,مايـــو,Fog,الضباب,Number,عدد,0
+246.0,2024,June,يونيــو,Fog,الضباب,Number,عدد,0
+247.0,2024,July,يوليــو,Fog,الضباب,Number,عدد,0
+248.0,2024,August,أغسطـس,Fog,الضباب,Number,عدد,0
+249.0,2024,September,سبتمبـر,Fog,الضباب,Number,عدد,0
+250.0,2024,October,أكتوبـر,Fog,الضباب,Number,عدد,0
+251.0,2024,November,نوفمبـر,Fog,الضباب,Number,عدد,2
+252.0,2024,December,ديسمبــر,Fog,الضباب,Number,عدد,1
+253.0,2025,January,ينايـر,Thunder Storm,العواصف الرعدية,Number,عدد,1
+254.0,2025,February,فبرايـر,Thunder Storm,العواصف الرعدية,Number,عدد,1
+255.0,2025,March,مــارس,Thunder Storm,العواصف الرعدية,Number,عدد,5
+256.0,2025,April,أبريــل,Thunder Storm,العواصف الرعدية,Number,عدد,0
+257.0,2025,May,مايـــو,Thunder Storm,العواصف الرعدية,Number,عدد,0
+258.0,2025,June,يونيــو,Thunder Storm,العواصف الرعدية,Number,عدد,0
+259.0,2025,July,يوليــو,Thunder Storm,العواصف الرعدية,Number,عدد,0
+260.0,2025,August,أغسطـس,Thunder Storm,العواصف الرعدية,Number,عدد,0
+261.0,2025,September,سبتمبـر,Thunder Storm,العواصف الرعدية,Number,عدد,0
+262.0,2025,October,أكتوبـر,Thunder Storm,العواصف الرعدية,Number,عدد,0
+263.0,2025,November,نوفمبـر,Thunder Storm,العواصف الرعدية,Number,عدد,0
+264.0,2025,December,ديسمبــر,Thunder Storm,العواصف الرعدية,Number,عدد,3
+265.0,2025,January,ينايـر,Dust Storm,العواصف الرملية,Number,عدد,0
+266.0,2025,February,فبرايـر,Dust Storm,العواصف الرملية,Number,عدد,0
+267.0,2025,March,مــارس,Dust Storm,العواصف الرملية,Number,عدد,0
+268.0,2025,April,أبريــل,Dust Storm,العواصف الرملية,Number,عدد,2
+269.0,2025,May,مايـــو,Dust Storm,العواصف الرملية,Number,عدد,0
+270.0,2025,June,يونيــو,Dust Storm,العواصف الرملية,Number,عدد,0
+271.0,2025,July,يوليــو,Dust Storm,العواصف الرملية,Number,عدد,0
+272.0,2025,August,أغسطـس,Dust Storm,العواصف الرملية,Number,عدد,0
+273.0,2025,September,سبتمبـر,Dust Storm,العواصف الرملية,Number,عدد,0
+274.0,2025,October,أكتوبـر,Dust Storm,العواصف الرملية,Number,عدد,0
+275.0,2025,November,نوفمبـر,Dust Storm,العواصف الرملية,Number,عدد,0
+276.0,2025,December,ديسمبــر,Dust Storm,العواصف الرملية,Number,عدد,0
+277.0,2025,January,ينايـر,Fog,الضباب,Number,عدد,1
+278.0,2025,February,فبرايـر,Fog,الضباب,Number,عدد,0
+279.0,2025,March,مــارس,Fog,الضباب,Number,عدد,0
+280.0,2025,April,أبريــل,Fog,الضباب,Number,عدد,0
+281.0,2025,May,مايـــو,Fog,الضباب,Number,عدد,0
+282.0,2025,June,يونيــو,Fog,الضباب,Number,عدد,0
+283.0,2025,July,يوليــو,Fog,الضباب,Number,عدد,0
+284.0,2025,August,أغسطـس,Fog,الضباب,Number,عدد,0
+285.0,2025,September,سبتمبـر,Fog,الضباب,Number,عدد,0
+286.0,2025,October,أكتوبـر,Fog,الضباب,Number,عدد,0
+287.0,2025,November,نوفمبـر,Fog,الضباب,Number,عدد,0
+288.0,2025,December,ديسمبــر,Fog,الضباب,Number,عدد,0
+289.0,2019,Total,الإجمالي,Thunder Storm,العواصف الرعدية,Number,عدد,22
+290.0,2019,Total,الإجمالي,Dust Storm,العواصف الرملية,Number,عدد,2
+291.0,2019,Total,الإجمالي,Fog,الضباب,Number,عدد,0
+292.0,2020,Total,الإجمالي,Thunder Storm,العواصف الرعدية,Number,عدد,12
+293.0,2020,Total,الإجمالي,Dust Storm,العواصف الرملية,Number,عدد,1
+294.0,2020,Total,الإجمالي,Fog,الضباب,Number,عدد,1
+295.0,2021,Total,الإجمالي,Thunder Storm,العواصف الرعدية,Number,عدد,5
+296.0,2021,Total,الإجمالي,Dust Storm,العواصف الرملية,Number,عدد,2
+297.0,2021,Total,الإجمالي,Fog,الضباب,Number,عدد,2
+298.0,2022,Total,الإجمالي,Thunder Storm,العواصف الرعدية,Number,عدد,9
+299.0,2022,Total,الإجمالي,Dust Storm,العواصف الرملية,Number,عدد,5
+300.0,2022,Total,الإجمالي,Fog,الضباب,Number,عدد,1
+301.0,2023,Total,الإجمالي,Thunder Storm,العواصف الرعدية,Number,عدد,12
+302.0,2023,Total,الإجمالي,Dust Storm,العواصف الرملية,Number,عدد,1
+303.0,2023,Total,الإجمالي,Fog,الضباب,Number,عدد,3
+304.0,2024,Total,الإجمالي,Thunder Storm,العواصف الرعدية,Number,عدد,15
+305.0,2024,Total,الإجمالي,Dust Storm,العواصف الرملية,Number,عدد,1
+306.0,2024,Total,الإجمالي,Fog,الضباب,Number,عدد,3
+307.0,2025,Total,الإجمالي,Thunder Storm,العواصف الرعدية,Number,عدد,10
+308.0,2025,Total,الإجمالي,Dust Storm,العواصف الرملية,Number,عدد,2
+309.0,2025,Total,الإجمالي,Fog,الضباب,Number,عدد,1
