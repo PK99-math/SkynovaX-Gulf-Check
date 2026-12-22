@@ -2,6 +2,10 @@
 
 **Pratham Khopkar · Manama, Bahrain · December 2026**
 
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25534055.svg)](https://doi.org/10.5281/zenodo.25534055)
+
+**Cite as:** Khopkar, P. S. (2026). *SkynovaX: an honest check of an adaptive facade's claims in Gulf conditions* (v1.0). Zenodo. https://doi.org/10.5281/zenodo.25534055
+
 SkynovaX is an adaptive building facade I designed (2nd place, Junior division, Bahrain Student's Science and Innovation
 Congress 2026). This repository tests the energy, water and CO2 claims in its design documents with the official
 EnergyPlus building simulation program, real weather for six Gulf cities, future climates and real products. Several of my

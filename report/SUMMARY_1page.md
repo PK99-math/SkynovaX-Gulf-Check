@@ -16,4 +16,4 @@
 
 **Next.** Measurements on a real building or test box, Bahrain prices, and lab tests of the coating and mesh.
 
-*Full report, data and scripts: this repository (report/sections_1-3.md and report/sections_4-6.md).*
+*Full report, data and scripts: https://github.com/PK99-math/SkynovaX-Gulf-Check · DOI: https://doi.org/10.5281/zenodo.25534055*
